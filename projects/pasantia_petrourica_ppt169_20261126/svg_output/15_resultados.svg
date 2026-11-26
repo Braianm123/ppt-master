@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" lang="es-VE" data-pptx-page-role="content" font-family="Segoe UI, Arial, sans-serif">
+  <rect id="bg" data-pptx-role="background" x="0" y="0" width="1280" height="720" fill="#F4F6F9"/>
+  <g id="barra-avance" data-pptx-role="decoration" data-pptx-bounds="0 0 915 8">
+    <rect x="0" y="0" width="915" height="8" fill="#1595C9"/>
+  </g>
+  <g id="titulo" data-pptx-bounds="60 40 1160 92" font-weight="bold">
+    <text x="64" y="68" font-size="15" fill="#1595C9" letter-spacing="2">RESULTADOS CONSOLIDADOS</text>
+    <text x="64" y="114" font-size="38" fill="#0E2E4D">La medición confirma el diagnóstico</text>
+  </g>
+  <g id="t1" data-pptx-bounds="60 154 276 170">
+    <rect x="60" y="158" width="276" height="162" rx="12" fill="#0E2E4D"/>
+    <text x="88" y="232" font-size="52" font-weight="bold" fill="#FFFFFF">125,7</text>
+    <text x="88" y="262" font-size="16" fill="#AEC2D6">TCC promedio (d.h.)</text>
+    <text x="88" y="296" font-size="14" fill="#F0B64A">Meta ≤ 30 · 4,2× la ley</text>
+  </g>
+  <g id="t2" data-pptx-bounds="356 154 276 170">
+    <rect x="356" y="158" width="276" height="162" rx="12" fill="#FFFFFF"/>
+    <text x="384" y="232" font-size="52" font-weight="bold" fill="#C8362C">25 %</text>
+    <text x="384" y="262" font-size="16" fill="#4A5A6A">Procesos desiertos</text>
+    <text x="384" y="296" font-size="14" fill="#6B7A89">Meta → 0 % · 1 de 4</text>
+  </g>
+  <g id="t3" data-pptx-bounds="652 154 276 170">
+    <rect x="652" y="158" width="276" height="162" rx="12" fill="#FFFFFF"/>
+    <text x="680" y="232" font-size="52" font-weight="bold" fill="#D08A1E">75 %</text>
+    <text x="680" y="262" font-size="16" fill="#4A5A6A">Eficacia (adjudicados)</text>
+    <text x="680" y="296" font-size="14" fill="#6B7A89">Meta 100 % · 3 de 4</text>
+  </g>
+  <g id="t4" data-pptx-bounds="948 154 272 170">
+    <rect x="948" y="158" width="272" height="162" rx="12" fill="#FFFFFF"/>
+    <text x="976" y="232" font-size="52" font-weight="bold" fill="#C8362C">37,5 %</text>
+    <text x="976" y="262" font-size="16" fill="#4A5A6A">Cumplimiento (ICC)</text>
+    <text x="976" y="296" font-size="14" fill="#6B7A89">Meta 100 % · ICL 22,5 %</text>
+  </g>
+  <g id="t5" data-pptx-bounds="60 344 276 170">
+    <rect x="60" y="348" width="276" height="162" rx="12" fill="#FFFFFF"/>
+    <text x="88" y="422" font-size="52" font-weight="bold" fill="#C8362C">25 %</text>
+    <text x="88" y="452" font-size="16" fill="#4A5A6A">Avance real (AFR)</text>
+    <text x="88" y="486" font-size="14" fill="#6B7A89">al cumplirse el lapso de ley</text>
+  </g>
+  <g id="t6" data-pptx-bounds="356 344 276 170">
+    <rect x="356" y="348" width="276" height="162" rx="12" fill="#FFFFFF"/>
+    <text x="384" y="422" font-size="52" font-weight="bold" fill="#C8362C">33,3 %</text>
+    <text x="384" y="452" font-size="16" fill="#4A5A6A">Recaudos en ≤ 5 d.h.</text>
+    <text x="384" y="486" font-size="14" fill="#6B7A89">CR1 · solo 1 de 3 contratos</text>
+  </g>
+  <g id="t7" data-pptx-bounds="652 344 276 170">
+    <rect x="652" y="348" width="276" height="162" rx="12" fill="#FFFFFF"/>
+    <text x="680" y="422" font-size="52" font-weight="bold" fill="#D08A1E">2,25</text>
+    <text x="680" y="452" font-size="16" fill="#4A5A6A">Reprocesos por proceso</text>
+    <text x="680" y="486" font-size="14" fill="#6B7A89">CR2 · 9 ciclos en total</text>
+  </g>
+  <g id="t8" data-pptx-bounds="948 344 272 170">
+    <rect x="948" y="348" width="272" height="162" rx="12" fill="#FFFFFF"/>
+    <text x="976" y="422" font-size="52" font-weight="bold" fill="#D08A1E">66,7 %</text>
+    <text x="976" y="452" font-size="16" fill="#4A5A6A">Adjudicados oferta única</text>
+    <text x="976" y="486" font-size="14" fill="#6B7A89">CR3 · 2 de 3</text>
+  </g>
+  <g id="remate" data-pptx-bounds="60 538 1160 90">
+    <rect x="60" y="542" width="1160" height="86" rx="12" fill="#1595C9" fill-opacity="0.08"/>
+    <text x="92" y="582" font-size="20" fill="#3C4A5A">Al cumplirse el lapso legal, los procesos adjudicados solo habían avanzado <tspan font-weight="bold" fill="#0E2E4D">14 %, 43 % y 43 %</tspan></text>
+    <text x="92" y="610" font-size="20" fill="#3C4A5A">de sus etapas, frente al <tspan font-weight="bold" fill="#0E2E4D">100 % programado</tspan> por la ley.</text>
+  </g>
+  <g id="pie" data-pptx-role="footer" data-pptx-bounds="60 678 1160 28" fill="#8392A2" font-size="13">
+    <text x="64" y="696">Wilfren Morales · Pasantía E.M. PetroUrica, S.A.</text>
+    <text x="1216" y="696" font-weight="bold" text-anchor="end">15</text>
+  </g>
+</svg>

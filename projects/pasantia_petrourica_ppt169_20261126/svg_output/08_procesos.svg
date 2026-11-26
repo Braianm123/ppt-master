@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" lang="es-VE" data-pptx-page-role="content" font-family="Segoe UI, Arial, sans-serif">
+  <rect id="bg" data-pptx-role="background" x="0" y="0" width="1280" height="720" fill="#F4F6F9"/>
+  <g id="barra-avance" data-pptx-role="decoration" data-pptx-bounds="0 0 488 8">
+    <rect x="0" y="0" width="488" height="8" fill="#1595C9"/>
+  </g>
+  <g id="titulo" data-pptx-bounds="60 40 1160 92" font-weight="bold">
+    <text x="64" y="68" font-size="15" fill="#1595C9" letter-spacing="2">LOS CUATRO PROCESOS ANALIZADOS</text>
+    <text x="64" y="114" font-size="38" fill="#0E2E4D">Ninguno cumplió el lapso de ley</text>
+  </g>
+  <g id="leyenda" data-pptx-bounds="60 150 1160 30">
+    <rect x="64" y="158" width="16" height="16" rx="3" fill="#C8362C"/>
+    <text x="88" y="172" font-size="16" fill="#4A5A6A">Duración real (d.h.)</text>
+    <rect x="260" y="158" width="16" height="16" rx="3" fill="#0E2E4D"/>
+    <text x="284" y="172" font-size="16" fill="#4A5A6A">Tramo dentro del lapso de ley</text>
+  </g>
+  <g id="grafico" data-pptx-bounds="60 192 1160 408">
+    <line x1="522" y1="196" x2="522" y2="566" stroke="#1D6FA3" stroke-width="2" stroke-dasharray="6,5"/>
+    <text x="522" y="588" font-size="15" font-weight="bold" fill="#1D6FA3" text-anchor="middle">Ley: 30 d.h.</text>
+    <g id="p1">
+      <text x="64" y="224" font-size="18" font-weight="bold" fill="#0E2E4D">A-127-24-0006</text>
+      <text x="64" y="246" font-size="14" fill="#6B7A89">Comidas · desierto</text>
+      <rect x="360" y="212" width="302" height="40" rx="6" fill="#C8362C"/>
+      <rect x="360" y="212" width="54" height="40" rx="6" fill="#0E2E4D"/>
+      <text x="676" y="238" font-size="18" font-weight="bold" fill="#C8362C">56 d.h.</text>
+      <text x="760" y="238" font-size="15" fill="#6B7A89">(ley 10) · 5,6×</text>
+    </g>
+    <g id="p2">
+      <text x="64" y="314" font-size="18" font-weight="bold" fill="#0E2E4D">A-127-23-0005</text>
+      <text x="64" y="336" font-size="14" fill="#6B7A89">Comidas + hidratación</text>
+      <rect x="360" y="302" width="621" height="40" rx="6" fill="#C8362C"/>
+      <rect x="360" y="302" width="162" height="40" rx="6" fill="#0E2E4D"/>
+      <text x="995" y="328" font-size="18" font-weight="bold" fill="#C8362C">115 d.h.</text>
+      <text x="1092" y="328" font-size="15" fill="#6B7A89">3,8×</text>
+    </g>
+    <g id="p3">
+      <text x="64" y="404" font-size="18" font-weight="bold" fill="#0E2E4D">A-127-25-0002</text>
+      <text x="64" y="426" font-size="14" fill="#6B7A89">Transporte · San Félix</text>
+      <rect x="360" y="392" width="670" height="40" rx="6" fill="#C8362C"/>
+      <rect x="360" y="392" width="162" height="40" rx="6" fill="#0E2E4D"/>
+      <text x="1044" y="418" font-size="18" font-weight="bold" fill="#C8362C">124</text>
+      <text x="1092" y="418" font-size="15" fill="#6B7A89">4,1×</text>
+    </g>
+    <g id="p4">
+      <text x="64" y="494" font-size="18" font-weight="bold" fill="#0E2E4D">A-127-25-0001</text>
+      <text x="64" y="516" font-size="14" fill="#6B7A89">Transporte · Unare</text>
+      <rect x="360" y="482" width="745" height="40" rx="6" fill="#C8362C"/>
+      <rect x="360" y="482" width="162" height="40" rx="6" fill="#0E2E4D"/>
+      <text x="1120" y="508" font-size="18" font-weight="bold" fill="#C8362C" text-anchor="end">138</text>
+      <text x="1120" y="528" font-size="15" fill="#6B7A89" text-anchor="end">4,6×</text>
+    </g>
+  </g>
+  <g id="remate" data-pptx-bounds="60 608 1160 60">
+    <rect x="60" y="610" width="1160" height="56" rx="12" fill="#0E2E4D"/>
+    <text x="92" y="646" font-size="20" fill="#FFFFFF">La duración real fue entre <tspan font-weight="bold" fill="#F0B64A">3,8 y 5,6 veces</tspan> el tiempo de ley. Uno de cada cuatro procesos quedó desierto.</text>
+  </g>
+  <g id="pie" data-pptx-role="footer" data-pptx-bounds="60 678 1160 28" fill="#8392A2" font-size="13">
+    <text x="64" y="696">Wilfren Morales · Pasantía E.M. PetroUrica, S.A.</text>
+    <text x="1216" y="696" font-weight="bold" text-anchor="end">08</text>
+  </g>
+</svg>

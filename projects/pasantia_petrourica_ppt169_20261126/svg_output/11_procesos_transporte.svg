@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" lang="es-VE" data-pptx-page-role="content" font-family="Segoe UI, Arial, sans-serif">
+  <rect id="bg" data-pptx-role="background" x="0" y="0" width="1280" height="720" fill="#F4F6F9"/>
+  <g id="barra-avance" data-pptx-role="decoration" data-pptx-bounds="0 0 671 8">
+    <rect x="0" y="0" width="671" height="8" fill="#1595C9"/>
+  </g>
+  <g id="titulo" data-pptx-bounds="60 40 1160 92" font-weight="bold">
+    <text x="64" y="68" font-size="15" fill="#1595C9" letter-spacing="2">PROCESOS A-127-25-0002 Y A-127-25-0001 · TRANSPORTE</text>
+    <text x="64" y="114" font-size="38" fill="#0E2E4D">Un mismo freno: la verificación SIEV</text>
+  </g>
+  <g id="proc1" data-pptx-bounds="60 152 560 230">
+    <rect x="60" y="156" width="560" height="226" rx="16" fill="#FFFFFF"/>
+    <rect x="60" y="156" width="560" height="8" fill="#1D6FA3"/>
+    <use data-icon="tabler-filled/truck" x="88" y="188" width="30" height="30" fill="#1D6FA3"/>
+    <text x="130" y="212" font-size="21" font-weight="bold" fill="#0E2E4D">San Félix – PDVSA CVP</text>
+    <text x="88" y="250" font-size="15" fill="#6B7A89">A-127-25-0002 · Americans Travel (1 oferta)</text>
+    <text x="88" y="316" font-size="48" font-weight="bold" fill="#0E2E4D">124<tspan font-size="20" font-weight="normal" fill="#6B7A89"> d.h.</tspan></text>
+    <text x="320" y="300" font-size="18" fill="#4A5A6A">Evaluación: <tspan font-weight="bold" fill="#C8362C">80 d.h. (65 %)</tspan></text>
+    <text x="320" y="328" font-size="18" fill="#4A5A6A">SIEV abierta: <tspan font-weight="bold" fill="#C8362C">77 d.h.</tspan></text>
+    <text x="88" y="360" font-size="16" fill="#6B7A89">+94 d.h. sobre la ley · 4,1×</text>
+  </g>
+  <g id="proc2" data-pptx-bounds="660 152 560 230">
+    <rect x="660" y="156" width="560" height="226" rx="16" fill="#FFFFFF"/>
+    <rect x="660" y="156" width="560" height="8" fill="#1D6FA3"/>
+    <use data-icon="tabler-filled/truck" x="688" y="188" width="30" height="30" fill="#1D6FA3"/>
+    <text x="730" y="212" font-size="21" font-weight="bold" fill="#0E2E4D">Unare – CVP</text>
+    <text x="688" y="250" font-size="15" fill="#6B7A89">A-127-25-0001 · Americans Travel (2 ofertas)</text>
+    <text x="688" y="316" font-size="48" font-weight="bold" fill="#C8362C">138<tspan font-size="20" font-weight="normal" fill="#6B7A89"> d.h.</tspan></text>
+    <text x="920" y="300" font-size="18" fill="#4A5A6A">Evaluación: <tspan font-weight="bold" fill="#C8362C">88 d.h. (64 %)</tspan></text>
+    <text x="920" y="328" font-size="18" fill="#4A5A6A">SIEV abierta: <tspan font-weight="bold" fill="#C8362C">82 d.h.</tspan></text>
+    <text x="688" y="360" font-size="16" fill="#6B7A89">+108 d.h. sobre la ley · 4,6× · el más largo</text>
+  </g>
+  <g id="insight" data-pptx-bounds="60 404 560 216">
+    <rect x="60" y="408" width="560" height="212" rx="14" fill="#0E2E4D"/>
+    <text x="92" y="454" font-size="16" font-weight="bold" fill="#6FC6EA" letter-spacing="2">EL PATRÓN</text>
+    <text x="92" y="500" font-size="20" fill="#FFFFFF">Las dos verificaciones SIEV se resolvieron</text>
+    <text x="92" y="528" font-size="20" fill="#FFFFFF"><tspan font-weight="bold" fill="#F0B64A">el mismo día</tspan> (17 de junio): una cola común</text>
+    <text x="92" y="556" font-size="20" fill="#FFFFFF">en la Gerencia de DSI frenó ambos procesos.</text>
+    <text x="92" y="596" font-size="17" fill="#AEC2D6">La evaluación legal fija solo 12 d.h. de ley.</text>
+  </g>
+  <g id="leccion" data-pptx-bounds="660 404 560 216">
+    <rect x="660" y="408" width="560" height="212" rx="14" fill="#FFFFFF"/>
+    <use data-icon="tabler-filled/bulb" x="692" y="438" width="30" height="30" fill="#1595C9"/>
+    <text x="734" y="460" font-size="19" font-weight="bold" fill="#0E2E4D">Qué proponer</text>
+    <g font-size="17" fill="#4A5A6A">
+      <text x="692" y="500">Plazo máximo a la SIEV y escalamiento semanal.</text>
+      <text x="692" y="532">Solicitarla al recibir el manifiesto, documentación completa.</text>
+      <text x="692" y="564">Anticipar los recaudos: 17 y 19 d.h. en entregarlos.</text>
+      <text x="692" y="596">Un listado único de recaudos para la misma empresa.</text>
+    </g>
+  </g>
+  <g id="pie" data-pptx-role="footer" data-pptx-bounds="60 678 1160 28" fill="#8392A2" font-size="13">
+    <text x="64" y="696">Wilfren Morales · Pasantía E.M. PetroUrica, S.A.</text>
+    <text x="1216" y="696" font-weight="bold" text-anchor="end">11</text>
+  </g>
+</svg>

@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" lang="es-VE" data-pptx-page-role="content" font-family="Segoe UI, Arial, sans-serif">
+  <rect id="bg" data-pptx-role="background" x="0" y="0" width="1280" height="720" fill="#F4F6F9"/>
+  <g id="barra-avance" data-pptx-role="decoration" data-pptx-bounds="0 0 1097 8">
+    <rect x="0" y="0" width="1097" height="8" fill="#1595C9"/>
+  </g>
+  <g id="titulo" data-pptx-bounds="60 40 1160 92" font-weight="bold">
+    <text x="64" y="68" font-size="15" fill="#1595C9" letter-spacing="2">ESCENARIO PROYECTADO</text>
+    <text x="64" y="114" font-size="38" fill="#0E2E4D">Hasta 75 % menos tiempo de contratación</text>
+  </g>
+  <g id="leyenda" data-pptx-bounds="60 150 760 30">
+    <rect x="64" y="158" width="16" height="16" rx="3" fill="#C8362C"/>
+    <text x="88" y="172" font-size="16" fill="#4A5A6A">Duración real</text>
+    <rect x="220" y="158" width="16" height="16" rx="3" fill="#2E8B57"/>
+    <text x="244" y="172" font-size="16" fill="#4A5A6A">Duración proyectada (si cada fase cumple su meta)</text>
+  </g>
+  <g id="grafico" data-pptx-bounds="60 192 800 380">
+    <g id="g1">
+      <text x="64" y="224" font-size="17" font-weight="bold" fill="#0E2E4D">A-127-23-0005 · Comidas</text>
+      <rect x="64" y="236" width="667" height="30" rx="5" fill="#C8362C"/>
+      <text x="743" y="258" font-size="16" font-weight="bold" fill="#C8362C">115</text>
+      <rect x="64" y="272" width="209" height="30" rx="5" fill="#2E8B57"/>
+      <text x="285" y="294" font-size="16" font-weight="bold" fill="#2E8B57">36 d.h.</text>
+    </g>
+    <g id="g2">
+      <text x="64" y="346" font-size="17" font-weight="bold" fill="#0E2E4D">A-127-25-0002 · Transporte San Félix</text>
+      <rect x="64" y="358" width="719" height="30" rx="5" fill="#C8362C"/>
+      <text x="795" y="380" font-size="16" font-weight="bold" fill="#C8362C">124</text>
+      <rect x="64" y="394" width="197" height="30" rx="5" fill="#2E8B57"/>
+      <text x="273" y="416" font-size="16" font-weight="bold" fill="#2E8B57">34 d.h.</text>
+    </g>
+    <g id="g3">
+      <text x="64" y="468" font-size="17" font-weight="bold" fill="#0E2E4D">A-127-25-0001 · Transporte Unare</text>
+      <rect x="64" y="480" width="800" height="30" rx="5" fill="#C8362C"/>
+      <text x="64" y="534" font-size="16" font-weight="bold" fill="#C8362C">138 d.h.</text>
+      <rect x="64" y="516" width="197" height="30" rx="5" fill="#2E8B57"/>
+      <text x="273" y="538" font-size="16" font-weight="bold" fill="#2E8B57">34 d.h.</text>
+    </g>
+  </g>
+  <g id="reduccion" data-pptx-bounds="900 192 320 380">
+    <rect x="900" y="192" width="320" height="380" rx="16" fill="#2E8B57"/>
+    <text x="932" y="250" font-size="16" font-weight="bold" fill="#CDEBD8" letter-spacing="2">REDUCCIÓN DEL TCC</text>
+    <text x="932" y="320" font-size="34" font-weight="bold" fill="#FFFFFF">69 %</text>
+    <text x="1096" y="320" font-size="18" fill="#CDEBD8" text-anchor="end">Comidas</text>
+    <text x="932" y="384" font-size="34" font-weight="bold" fill="#FFFFFF">73 %</text>
+    <text x="1096" y="384" font-size="18" fill="#CDEBD8" text-anchor="end">San Félix</text>
+    <text x="932" y="448" font-size="34" font-weight="bold" fill="#FFFFFF">75 %</text>
+    <text x="1096" y="448" font-size="18" fill="#CDEBD8" text-anchor="end">Unare</text>
+    <rect x="932" y="478" width="256" height="1" fill="#4FA877"/>
+    <text x="932" y="520" font-size="16" fill="#FFFFFF">Con las metas, el ICC y el</text>
+    <text x="932" y="542" font-size="16" fill="#FFFFFF">AFR llegarían a 100 %.</text>
+  </g>
+  <g id="nota" data-pptx-bounds="60 588 1160 40">
+    <text x="64" y="614" font-size="17" fill="#6B7A89">Estimación basada en las metas por fase; el valor proyectado (34–36 d.h.) incluye fases previas sin lapso de ley.</text>
+  </g>
+  <g id="pie" data-pptx-role="footer" data-pptx-bounds="60 678 1160 28" fill="#8392A2" font-size="13">
+    <text x="64" y="696">Wilfren Morales · Pasantía E.M. PetroUrica, S.A.</text>
+    <text x="1216" y="696" font-weight="bold" text-anchor="end">18</text>
+  </g>
+</svg>

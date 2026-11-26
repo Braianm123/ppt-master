@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" lang="es-VE" data-pptx-page-role="content" font-family="Segoe UI, Arial, sans-serif">
+  <rect id="bg" data-pptx-role="background" x="0" y="0" width="1280" height="720" fill="#F4F6F9"/>
+  <g id="barra-avance" data-pptx-role="decoration" data-pptx-bounds="0 0 366 8">
+    <rect x="0" y="0" width="366" height="8" fill="#1595C9"/>
+  </g>
+  <g id="titulo" data-pptx-bounds="60 40 1160 92" font-weight="bold">
+    <text x="64" y="68" font-size="15" fill="#1595C9" letter-spacing="2">BASES NORMATIVAS</text>
+    <text x="64" y="114" font-size="38" fill="#0E2E4D">La regla del juego: el Concurso Abierto</text>
+  </g>
+  <g id="modalidades" data-pptx-bounds="60 152 560 464">
+    <text x="64" y="182" font-size="15" font-weight="bold" fill="#6B7A89" letter-spacing="2">MODALIDADES SEGÚN EL MONTO (SERVICIOS)</text>
+    <g id="m-abierto">
+      <rect x="60" y="196" width="560" height="82" rx="12" fill="#0E2E4D"/>
+      <text x="88" y="232" font-size="22" font-weight="bold" fill="#FFFFFF">Concurso Abierto</text>
+      <text x="88" y="260" font-size="16" fill="#AEC2D6">Convocatoria pública · más de 30.000 UT</text>
+      <text x="596" y="246" font-size="15" font-weight="bold" fill="#6FC6EA" text-anchor="end">LOS 4 PROCESOS</text>
+    </g>
+    <g id="m-otros" font-size="17">
+      <rect x="60" y="292" width="560" height="52" rx="10" fill="#FFFFFF"/>
+      <text x="88" y="324" font-weight="bold" fill="#0E2E4D">Concurso Cerrado</text>
+      <text x="596" y="324" fill="#6B7A89" text-anchor="end">≥ 5 invitados · 10.000–30.000 UT</text>
+      <rect x="60" y="356" width="560" height="52" rx="10" fill="#FFFFFF"/>
+      <text x="88" y="388" font-weight="bold" fill="#0E2E4D">Consulta de Precios</text>
+      <text x="596" y="388" fill="#6B7A89" text-anchor="end">≥ 3 proveedores · hasta 10.000 UT</text>
+      <rect x="60" y="420" width="560" height="52" rx="10" fill="#FFFFFF"/>
+      <text x="88" y="452" font-weight="bold" fill="#0E2E4D">Contratación Directa</text>
+      <text x="596" y="452" fill="#6B7A89" text-anchor="end">Acto motivado · excepcional</text>
+    </g>
+    <text x="64" y="520" font-size="16" fill="#6B7A89">Principios: economía, planificación, transparencia,</text>
+    <text x="64" y="544" font-size="16" fill="#6B7A89">eficiencia, igualdad, competencia y simplificación.</text>
+  </g>
+  <g id="tiempos" data-pptx-bounds="660 152 560 464">
+    <rect x="660" y="152" width="560" height="464" rx="16" fill="#FFFFFF"/>
+    <text x="692" y="196" font-size="15" font-weight="bold" fill="#6B7A89" letter-spacing="2">LAPSOS DE LEY · CONCURSO ABIERTO, ACTO ÚNICO</text>
+    <g font-size="18">
+      <g fill="#0E2E4D">
+        <text x="692" y="240">Recomendación de inicio</text>
+        <text x="692" y="274">Aviso de prensa y pliegos</text>
+        <text x="692" y="308">Reunión aclaratoria</text>
+        <text x="692" y="342">Manifiesto y apertura</text>
+        <text x="692" y="376">Calificación técnica y económica</text>
+        <text x="692" y="410">Evaluación y calificación</text>
+        <text x="692" y="444">Recomendación de adjudicación</text>
+        <text x="692" y="478">Adjudicación</text>
+        <text x="692" y="512">Firma de contrato</text>
+      </g>
+      <g fill="#1D6FA3" font-weight="bold" text-anchor="end">
+        <text x="1188" y="240">2</text>
+        <text x="1188" y="274">2</text>
+        <text x="1188" y="308">3</text>
+        <text x="1188" y="342">1</text>
+        <text x="1188" y="376">2</text>
+        <text x="1188" y="410">8</text>
+        <text x="1188" y="444">2</text>
+        <text x="1188" y="478">2</text>
+        <text x="1188" y="512">8</text>
+      </g>
+    </g>
+    <rect x="692" y="534" width="496" height="2" fill="#0E2E4D" fill-opacity="0.12"/>
+    <text x="692" y="580" font-size="22" font-weight="bold" fill="#0E2E4D">Total de ley</text>
+    <text x="1188" y="584" font-size="40" font-weight="bold" fill="#1595C9" text-anchor="end">30 d.h.</text>
+  </g>
+  <g id="pie" data-pptx-role="footer" data-pptx-bounds="60 678 1160 28" fill="#8392A2" font-size="13">
+    <text x="64" y="696">Wilfren Morales · Pasantía E.M. PetroUrica, S.A.</text>
+    <text x="1216" y="696" font-weight="bold" text-anchor="end">06</text>
+  </g>
+</svg>

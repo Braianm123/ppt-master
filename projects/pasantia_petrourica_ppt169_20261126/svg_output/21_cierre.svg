@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" lang="es-VE" data-pptx-page-role="ending" font-family="Segoe UI, Arial, sans-serif">
+  <defs>
+    <linearGradient id="cierre" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0E2E4D"/>
+      <stop offset="100%" stop-color="#09203A"/>
+    </linearGradient>
+  </defs>
+  <rect id="bg" data-pptx-role="background" x="0" y="0" width="1280" height="720" fill="#F4F6F9"/>
+  <g id="panel" data-pptx-role="decoration" data-pptx-bounds="0 0 1280 720">
+    <rect x="0" y="0" width="1280" height="720" fill="url(#cierre)"/>
+    <rect x="0" y="0" width="1280" height="8" fill="#1595C9"/>
+  </g>
+  <g id="mensaje" data-pptx-bounds="120 200 1040 240">
+    <text x="124" y="260" font-size="16" font-weight="bold" fill="#6FC6EA" letter-spacing="3">PROPUESTA DE MEJORA EN LOS TIEMPOS DE CONTRATACIÓN</text>
+    <text x="124" y="356" font-size="92" font-weight="bold" fill="#FFFFFF">Gracias</text>
+    <text x="128" y="416" font-size="30" fill="#AEC2D6">¿Preguntas?</text>
+  </g>
+  <g id="firma" data-pptx-bounds="120 520 1040 126">
+    <rect x="128" y="528" width="56" height="4" fill="#1595C9"/>
+    <text x="128" y="576" font-size="26" font-weight="bold" fill="#FFFFFF">Br. Wilfren Morales</text>
+    <text x="128" y="610" font-size="17" fill="#AEC2D6">Ingeniería Industrial · UNEG · Gerencia de Contratación, E.M. PetroUrica, S.A.</text>
+    <text x="128" y="636" font-size="17" fill="#7E95AC">Tutoras: Ing. Yasmira Smith · Ing. Ysidra Díaz · Diciembre 2026</text>
+  </g>
+  <g id="pie" data-pptx-role="footer" data-pptx-bounds="1120 672 100 28">
+    <text x="1160" y="690" font-size="13" font-weight="bold" fill="#5E7695" text-anchor="end">21</text>
+  </g>
+</svg>

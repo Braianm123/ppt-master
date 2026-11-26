@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" lang="es-VE" data-pptx-page-role="content" font-family="Segoe UI, Arial, sans-serif">
+  <rect id="bg" data-pptx-role="background" x="0" y="0" width="1280" height="720" fill="#F4F6F9"/>
+  <g id="barra-avance" data-pptx-role="decoration" data-pptx-bounds="0 0 427 8">
+    <rect x="0" y="0" width="427" height="8" fill="#1595C9"/>
+  </g>
+  <g id="titulo" data-pptx-bounds="60 40 1160 92" font-weight="bold">
+    <text x="64" y="68" font-size="15" fill="#1595C9" letter-spacing="2">HERRAMIENTAS DE ANÁLISIS</text>
+    <text x="64" y="114" font-size="38" fill="#0E2E4D">Cómo se midieron los tiempos</text>
+  </g>
+  <g id="h1" data-pptx-bounds="60 160 272 300">
+    <rect x="60" y="164" width="272" height="296" rx="16" fill="#FFFFFF"/>
+    <rect x="60" y="164" width="272" height="6" fill="#1D6FA3"/>
+    <circle cx="124" cy="232" r="32" fill="#1D6FA3" fill-opacity="0.12"/>
+    <use data-icon="tabler-filled/calendar" x="104" y="212" width="40" height="40" fill="#1D6FA3"/>
+    <text x="92" y="300" font-size="22" font-weight="bold" fill="#0E2E4D">Línea de tiempo</text>
+    <text x="92" y="338" font-size="17" fill="#4A5A6A">Ordena los hitos de<tspan x="92" dy="24">cada proceso y mide</tspan><tspan x="92" dy="24">los días hábiles entre</tspan><tspan x="92" dy="24">ellos.</tspan></text>
+  </g>
+  <g id="h2" data-pptx-bounds="356 160 272 300">
+    <rect x="356" y="164" width="272" height="296" rx="16" fill="#FFFFFF"/>
+    <rect x="356" y="164" width="272" height="6" fill="#1D6FA3"/>
+    <circle cx="420" cy="232" r="32" fill="#1D6FA3" fill-opacity="0.12"/>
+    <use data-icon="tabler-filled/chart-pie" x="400" y="212" width="40" height="40" fill="#1D6FA3"/>
+    <text x="388" y="300" font-size="22" font-weight="bold" fill="#0E2E4D">Diagrama de Gantt</text>
+    <text x="388" y="338" font-size="17" fill="#4A5A6A">Muestra la duración<tspan x="388" dy="24">de cada fase y su</tspan><tspan x="388" dy="24">ubicación en el</tspan><tspan x="388" dy="24">tiempo.</tspan></text>
+  </g>
+  <g id="h3" data-pptx-bounds="652 160 272 300">
+    <rect x="652" y="164" width="272" height="296" rx="16" fill="#FFFFFF"/>
+    <rect x="652" y="164" width="272" height="6" fill="#D08A1E"/>
+    <circle cx="716" cy="232" r="32" fill="#D08A1E" fill-opacity="0.14"/>
+    <use data-icon="tabler-filled/alert-triangle" x="696" y="212" width="40" height="40" fill="#D08A1E"/>
+    <text x="684" y="300" font-size="22" font-weight="bold" fill="#0E2E4D">Diagrama de Pareto</text>
+    <text x="684" y="338" font-size="17" fill="#4A5A6A">Principio 80/20:<tspan x="684" dy="24">las pocas causas que</tspan><tspan x="684" dy="24">concentran la mayor</tspan><tspan x="684" dy="24">parte del tiempo.</tspan></text>
+  </g>
+  <g id="h4" data-pptx-bounds="948 160 272 300">
+    <rect x="948" y="164" width="272" height="296" rx="16" fill="#0E2E4D"/>
+    <rect x="948" y="164" width="272" height="6" fill="#1595C9"/>
+    <circle cx="1012" cy="232" r="32" fill="#1595C9" fill-opacity="0.25"/>
+    <use data-icon="tabler-filled/gauge" x="992" y="212" width="40" height="40" fill="#6FC6EA"/>
+    <text x="980" y="300" font-size="22" font-weight="bold" fill="#FFFFFF">Indicadores KPI</text>
+    <text x="980" y="338" font-size="17" fill="#AEC2D6">Comparan el<tspan x="980" dy="24">desempeño real con</tspan><tspan x="980" dy="24">una meta y permiten</tspan><tspan x="980" dy="24">el seguimiento.</tspan></text>
+  </g>
+  <g id="sintesis" data-pptx-bounds="60 500 1160 120">
+    <rect x="60" y="504" width="1160" height="112" rx="14" fill="#1595C9" fill-opacity="0.08"/>
+    <text x="92" y="552" font-size="20" fill="#3C4A5A">Cada proceso se representó en el formato gráfico de la Gerencia, se comparó con</text>
+    <text x="92" y="582" font-size="20" fill="#3C4A5A">los lapsos de ley y se tradujo en <tspan font-weight="bold" fill="#0E2E4D">siete indicadores de gestión</tspan> para la propuesta.</text>
+  </g>
+  <g id="pie" data-pptx-role="footer" data-pptx-bounds="60 678 1160 28" fill="#8392A2" font-size="13">
+    <text x="64" y="696">Wilfren Morales · Pasantía E.M. PetroUrica, S.A.</text>
+    <text x="1216" y="696" font-weight="bold" text-anchor="end">07</text>
+  </g>
+</svg>

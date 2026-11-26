@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" lang="es-VE" data-pptx-page-role="content" font-family="Segoe UI, Arial, sans-serif">
+  <rect id="bg" data-pptx-role="background" x="0" y="0" width="1280" height="720" fill="#F4F6F9"/>
+  <g id="barra-avance" data-pptx-role="decoration" data-pptx-bounds="0 0 610 8">
+    <rect x="0" y="0" width="610" height="8" fill="#1595C9"/>
+  </g>
+  <g id="titulo" data-pptx-bounds="60 40 1160 92" font-weight="bold">
+    <text x="64" y="68" font-size="15" fill="#1595C9" letter-spacing="2">PROCESO A-127-23-0005 · COMIDAS E HIDRATACIÓN</text>
+    <text x="64" y="114" font-size="38" fill="#0E2E4D">Adjudicado, pero en 115 días</text>
+  </g>
+  <g id="kpis" data-pptx-bounds="60 150 1160 108">
+    <g fill="#FFFFFF"><rect x="60" y="154" width="272" height="100" rx="12"/><rect x="356" y="154" width="272" height="100" rx="12"/><rect x="652" y="154" width="272" height="100" rx="12"/></g>
+    <rect x="948" y="154" width="272" height="100" rx="12" fill="#0E2E4D"/>
+    <text x="88" y="208" font-size="40" font-weight="bold" fill="#0E2E4D">115</text>
+    <text x="88" y="236" font-size="15" fill="#6B7A89">días hábiles reales</text>
+    <text x="384" y="208" font-size="40" font-weight="bold" fill="#C8362C">3,8×</text>
+    <text x="384" y="236" font-size="15" fill="#6B7A89">exceso sobre la ley</text>
+    <text x="680" y="208" font-size="40" font-weight="bold" fill="#0E2E4D">55 %</text>
+    <text x="680" y="236" font-size="15" fill="#6B7A89">en preparar y publicar</text>
+    <text x="976" y="208" font-size="40" font-weight="bold" fill="#FFFFFF">1</text>
+    <text x="976" y="236" font-size="15" fill="#AEC2D6">oferta · Corporación Belt</text>
+  </g>
+  <g id="fases" data-pptx-bounds="60 284 1160 150">
+    <text x="64" y="312" font-size="15" font-weight="bold" fill="#6B7A89" letter-spacing="2">DURACIÓN POR FASE (D.H.)</text>
+    <g id="barra-fases">
+      <rect x="64" y="328" width="28" height="46" fill="#1D6FA3"/>
+      <rect x="94" y="328" width="28" height="46" fill="#2A4A6A"/>
+      <rect x="124" y="328" width="597" height="46" fill="#C8362C"/>
+      <rect x="723" y="328" width="104" height="46" fill="#1D6FA3"/>
+      <rect x="829" y="328" width="199" height="46" fill="#2A4A6A"/>
+      <rect x="1030" y="328" width="128" height="46" fill="#1D6FA3"/>
+    </g>
+    <g font-size="14" fill="#FFFFFF" font-weight="bold" text-anchor="middle">
+      <text x="422" y="356">Preparación y publicación · 63</text>
+      <text x="928" y="356">Evaluación · 21</text>
+    </g>
+    <g font-size="13" fill="#4A5A6A">
+      <text x="64" y="398">Fases iniciales (solicitud, comisión) · 6 d.h.</text>
+      <text x="1158" y="398" text-anchor="end">Adjudicación, recaudos y firma · 13 d.h.</text>
+    </g>
+  </g>
+  <g id="cuello" data-pptx-bounds="60 452 560 168">
+    <rect x="60" y="456" width="560" height="164" rx="14" fill="#0E2E4D"/>
+    <use data-icon="tabler-filled/hourglass" x="92" y="486" width="30" height="30" fill="#F0B64A"/>
+    <text x="134" y="508" font-size="19" font-weight="bold" fill="#FFFFFF">Cuello de botella</text>
+    <text x="92" y="548" font-size="18" fill="#AEC2D6">Aprobación de la Junta Directiva: <tspan font-weight="bold" fill="#FFFFFF">56 d.h.</tspan></text>
+    <text x="92" y="576" font-size="18" fill="#AEC2D6">entre el sometimiento y la aprobación,</text>
+    <text x="92" y="600" font-size="18" fill="#AEC2D6">frente a los 2 d.h. que prevé la ley.</text>
+  </g>
+  <g id="leccion" data-pptx-bounds="660 452 560 168">
+    <rect x="660" y="456" width="560" height="164" rx="14" fill="#FFFFFF"/>
+    <use data-icon="tabler-filled/bulb" x="692" y="486" width="30" height="30" fill="#1595C9"/>
+    <text x="734" y="508" font-size="19" font-weight="bold" fill="#0E2E4D">Qué proponer</text>
+    <g font-size="17" fill="#4A5A6A">
+      <text x="692" y="544">Fecha objetivo para la Junta, con seguimiento semanal.</text>
+      <text x="692" y="572">Solicitar el SIEV al recibir el manifiesto de voluntad.</text>
+      <text x="692" y="600">Lista de verificación de oferta e informe técnico.</text>
+    </g>
+  </g>
+  <g id="pie" data-pptx-role="footer" data-pptx-bounds="60 678 1160 28" fill="#8392A2" font-size="13">
+    <text x="64" y="696">Wilfren Morales · Pasantía E.M. PetroUrica, S.A.</text>
+    <text x="1216" y="696" font-weight="bold" text-anchor="end">10</text>
+  </g>
+</svg>

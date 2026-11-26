@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" lang="es-VE" data-pptx-page-role="content" font-family="Segoe UI, Arial, sans-serif">
+  <rect id="bg" data-pptx-role="background" x="0" y="0" width="1280" height="720" fill="#F4F6F9"/>
+  <g id="barra-avance" data-pptx-role="decoration" data-pptx-bounds="0 0 854 8">
+    <rect x="0" y="0" width="854" height="8" fill="#1595C9"/>
+  </g>
+  <g id="titulo" data-pptx-bounds="60 40 1160 92" font-weight="bold">
+    <text x="64" y="68" font-size="15" fill="#1595C9" letter-spacing="2">INDICADORES DE GESTIÓN</text>
+    <text x="64" y="114" font-size="38" fill="#0E2E4D">Siete KPI para medir y controlar</text>
+  </g>
+  <g id="k1" data-pptx-bounds="60 154 276 206">
+    <rect x="60" y="158" width="276" height="198" rx="12" fill="#FFFFFF"/>
+    <rect x="60" y="158" width="6" height="198" fill="#1595C9"/>
+    <text x="88" y="196" font-size="13" font-weight="bold" fill="#1595C9" letter-spacing="1">EFICIENCIA</text>
+    <text x="88" y="230" font-size="21" font-weight="bold" fill="#0E2E4D">TCC</text>
+    <text x="88" y="258" font-size="16" fill="#4A5A6A">Tiempo del ciclo de<tspan x="88" dy="22">contratación</tspan></text>
+    <text x="88" y="330" font-size="16" fill="#2E8B57" font-weight="bold">Meta ≤ 30 d.h.</text>
+  </g>
+  <g id="k2" data-pptx-bounds="356 154 276 206">
+    <rect x="356" y="158" width="276" height="198" rx="12" fill="#FFFFFF"/>
+    <rect x="356" y="158" width="6" height="198" fill="#1595C9"/>
+    <text x="384" y="196" font-size="13" font-weight="bold" fill="#1595C9" letter-spacing="1">EFICIENCIA</text>
+    <text x="384" y="230" font-size="21" font-weight="bold" fill="#0E2E4D">TPD</text>
+    <text x="384" y="258" font-size="16" fill="#4A5A6A">Tasa de procesos<tspan x="384" dy="22">desiertos</tspan></text>
+    <text x="384" y="330" font-size="16" fill="#2E8B57" font-weight="bold">Meta → 0 %</text>
+  </g>
+  <g id="k3" data-pptx-bounds="652 154 276 206">
+    <rect x="652" y="158" width="276" height="198" rx="12" fill="#FFFFFF"/>
+    <rect x="652" y="158" width="6" height="198" fill="#D08A1E"/>
+    <text x="680" y="196" font-size="13" font-weight="bold" fill="#D08A1E" letter-spacing="1">ECONÓMICO</text>
+    <text x="680" y="230" font-size="21" font-weight="bold" fill="#0E2E4D">ACP</text>
+    <text x="680" y="258" font-size="16" fill="#4A5A6A">Ahorro en la<tspan x="680" dy="22">contratación</tspan></text>
+    <text x="680" y="330" font-size="16" fill="#2E8B57" font-weight="bold">Meta ≥ 0 %</text>
+  </g>
+  <g id="k4" data-pptx-bounds="948 154 272 206">
+    <rect x="948" y="158" width="272" height="198" rx="12" fill="#FFFFFF"/>
+    <rect x="948" y="158" width="6" height="198" fill="#1D6FA3"/>
+    <text x="976" y="196" font-size="13" font-weight="bold" fill="#1D6FA3" letter-spacing="1">EFICACIA</text>
+    <text x="976" y="230" font-size="21" font-weight="bold" fill="#0E2E4D">EPE</text>
+    <text x="976" y="258" font-size="16" fill="#4A5A6A">Eficacia y plazo<tspan x="976" dy="22">de ejecución</tspan></text>
+    <text x="976" y="330" font-size="16" fill="#2E8B57" font-weight="bold">Meta 100 %</text>
+  </g>
+  <g id="k5" data-pptx-bounds="60 374 276 206">
+    <rect x="60" y="378" width="276" height="198" rx="12" fill="#FFFFFF"/>
+    <rect x="60" y="378" width="6" height="198" fill="#1D6FA3"/>
+    <text x="88" y="416" font-size="13" font-weight="bold" fill="#1D6FA3" letter-spacing="1">EFICACIA</text>
+    <text x="88" y="450" font-size="21" font-weight="bold" fill="#0E2E4D">AFR</text>
+    <text x="88" y="478" font-size="16" fill="#4A5A6A">Avance físico<tspan x="88" dy="22">vs. avance real</tspan></text>
+    <text x="88" y="550" font-size="16" fill="#2E8B57" font-weight="bold">Meta 100 %</text>
+  </g>
+  <g id="k6" data-pptx-bounds="356 374 276 206">
+    <rect x="356" y="378" width="276" height="198" rx="12" fill="#FFFFFF"/>
+    <rect x="356" y="378" width="6" height="198" fill="#1D6FA3"/>
+    <text x="384" y="416" font-size="13" font-weight="bold" fill="#1D6FA3" letter-spacing="1">EFICACIA</text>
+    <text x="384" y="450" font-size="21" font-weight="bold" fill="#0E2E4D">ICC</text>
+    <text x="384" y="478" font-size="16" fill="#4A5A6A">Índice de cumplimiento<tspan x="384" dy="22">del cronograma</tspan></text>
+    <text x="384" y="550" font-size="16" fill="#2E8B57" font-weight="bold">Meta 100 %</text>
+  </g>
+  <g id="k7" data-pptx-bounds="652 374 276 206">
+    <rect x="652" y="378" width="276" height="198" rx="12" fill="#FFFFFF"/>
+    <rect x="652" y="378" width="6" height="198" fill="#C8362C"/>
+    <text x="680" y="416" font-size="13" font-weight="bold" fill="#C8362C" letter-spacing="1">CALIDAD Y RIESGO</text>
+    <text x="680" y="450" font-size="21" font-weight="bold" fill="#0E2E4D">CR</text>
+    <text x="680" y="478" font-size="16" fill="#4A5A6A">Garantías, reprocesos<tspan x="680" dy="22">y concentración de oferta</tspan></text>
+    <text x="680" y="550" font-size="16" fill="#2E8B57" font-weight="bold">Garantías ≤ 5 d.h.</text>
+  </g>
+  <g id="resumen" data-pptx-bounds="948 374 272 206">
+    <rect x="948" y="378" width="272" height="198" rx="12" fill="#0E2E4D"/>
+    <text x="976" y="438" font-size="64" font-weight="bold" fill="#FFFFFF">4</text>
+    <text x="976" y="474" font-size="18" fill="#AEC2D6">categorías de medición</text>
+    <text x="976" y="528" font-size="15" fill="#6FC6EA">Eficiencia · Económico</text>
+    <text x="976" y="550" font-size="15" fill="#6FC6EA">Eficacia · Calidad y riesgo</text>
+  </g>
+  <g id="nota" data-pptx-bounds="60 594 1160 34">
+    <text x="64" y="620" font-size="18" fill="#6B7A89">Todos se calculan con las fechas de las líneas de tiempo y se comparan con los lapsos de ley.</text>
+  </g>
+  <g id="pie" data-pptx-role="footer" data-pptx-bounds="60 678 1160 28" fill="#8392A2" font-size="13">
+    <text x="64" y="696">Wilfren Morales · Pasantía E.M. PetroUrica, S.A.</text>
+    <text x="1216" y="696" font-weight="bold" text-anchor="end">14</text>
+  </g>
+</svg>
