@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1056 816" lang="es-VE" data-pptx-page-role="content" font-family="Arial, sans-serif">
+  <image id="bg" data-pptx-role="background" href="../images/bg_content.jpg" x="0" y="0" width="1056" height="816" preserveAspectRatio="none"/>
+  <g id="barra-avance" data-pptx-role="decoration" data-pptx-bounds="0 0 150 7">
+    <rect x="0" y="0" width="150" height="7" fill="#B71C2C"/>
+  </g>
+  <g id="encabezado" data-pptx-bounds="48 40 960 90">
+    <text x="48" y="66" font-size="13" font-weight="bold" fill="#B71C2C" letter-spacing="1">DESCRIPCIÓN DE LA EMPRESA</text>
+    <text x="48" y="104" font-size="30" font-weight="bold" fill="#1B2A5E">Dónde se desarrolló la pasantía</text>
+    <text x="1008" y="66" font-size="13" font-weight="bold" fill="#8FA0D0" text-anchor="end">03</text>
+    <rect x="48" y="118" width="960" height="2" fill="#1B2A5E" fill-opacity="0.12"/>
+  </g>
+  <g id="empresa" data-pptx-bounds="48 150 470 300">
+    <rect x="48" y="150" width="470" height="296" rx="10" fill="#FFFFFF"/>
+    <rect x="48" y="150" width="470" height="7" fill="#1B2A5E"/>
+    <use data-icon="tabler-filled/droplet" x="74" y="180" width="32" height="32" fill="#B71C2C"/>
+    <text x="118" y="204" font-size="21" font-weight="bold" fill="#1B2A5E">E.M. PetroUrica, S.A.</text>
+    <text x="74" y="244" font-size="15" fill="#444B60">Empresa mixta fundada en 2010 para explotar<tspan x="74" dy="23">el Bloque Junín 4 de la Faja del Orinoco.</tspan></text>
+    <text x="74" y="322" font-size="16" font-weight="bold" fill="#1B2A5E">60 % PDVSA  ·  40 % CNPC</text>
+    <text x="74" y="360" font-size="15" fill="#444B60">Crudo extrapesado · meta de 32° API</text>
+    <text x="74" y="392" font-size="15" fill="#444B60">Sede: Edificio PDVSA-CVP, Puerto Ordaz</text>
+    <text x="74" y="424" font-size="15" fill="#444B60">Faja Petrolífera del Orinoco · División Junín</text>
+  </g>
+  <g id="gerencia" data-pptx-bounds="538 150 470 300">
+    <rect x="538" y="150" width="470" height="296" rx="10" fill="#1B2A5E"/>
+    <rect x="538" y="150" width="470" height="7" fill="#B71C2C"/>
+    <use data-icon="tabler-filled/briefcase" x="564" y="180" width="32" height="32" fill="#8FA0D0"/>
+    <text x="608" y="204" font-size="21" font-weight="bold" fill="#FFFFFF">Gerencia de Contratación</text>
+    <text x="564" y="244" font-size="15" fill="#C9D2E8">Planifica, controla y gestiona los procesos<tspan x="564" dy="23">de contratación de servicios y obras.</tspan></text>
+    <text x="564" y="322" font-size="15" fill="#FFFFFF">Se rige por la Ley de Contrataciones Públicas</text>
+    <text x="564" y="346" font-size="15" fill="#FFFFFF">y el Manual Corporativo de Contratación.</text>
+    <rect x="564" y="372" width="418" height="1" fill="#3A4670"/>
+    <text x="564" y="416" font-size="16" font-weight="bold" fill="#ECAA22">Solo 4 de 10 posiciones ocupadas</text>
+  </g>
+  <g id="valores" data-pptx-bounds="48 474 960 86">
+    <rect x="48" y="474" width="960" height="82" rx="10" fill="#FBE9EB"/>
+    <text x="74" y="506" font-size="12" font-weight="bold" fill="#B71C2C" letter-spacing="1">VALORES DE LA GESTIÓN</text>
+    <g font-size="16" font-weight="bold" fill="#1B2A5E">
+      <text x="74" y="538">Legalidad</text>
+      <text x="212" y="538">Transparencia</text>
+      <text x="390" y="538">Ética e integridad</text>
+      <text x="606" y="538">Oportunidad</text>
+      <text x="762" y="538">Eficiencia</text>
+      <text x="862" y="538">Trabajo en equipo</text>
+    </g>
+  </g>
+</svg>

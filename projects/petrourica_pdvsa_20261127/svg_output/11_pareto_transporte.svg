@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1056 816" lang="es-VE" data-pptx-page-role="content" font-family="Arial, sans-serif">
+  <image id="bg" data-pptx-role="background" href="../images/bg_content.jpg" x="0" y="0" width="1056" height="816" preserveAspectRatio="none" />
+  <g id="barra-avance" data-pptx-role="decoration" data-pptx-bounds="0 0 553 7">
+    <rect x="0" y="0" width="553" height="7" fill="#B71C2C" />
+  </g>
+  <g id="encabezado" data-pptx-bounds="48 40 960 90">
+    <text x="48" y="66" font-size="13" font-weight="bold" fill="#B71C2C" letter-spacing="1">DIAGRAMA DE PARETO · A-127-25-0002 (TRANSPORTE SAN FÉLIX)</text>
+    <text x="48" y="104" font-size="30" font-weight="bold" fill="#1B2A5E">Un mismo freno: la verificación SIEV</text>
+    <text x="1008" y="66" font-size="13" font-weight="bold" fill="#8FA0D0" text-anchor="end">11</text>
+    <rect x="48" y="118" width="960" height="2" fill="#1B2A5E" fill-opacity="0.12" />
+  </g>
+  <g id="pareto" data-pptx-bounds="48 142 960 408">
+    <g id="ejes" stroke="#8A93A8" stroke-width="1"><line x1="90" y1="250" x2="90" y2="470" /><line x1="90" y1="470" x2="980" y2="470" /></g>
+    <g font-size="11" fill="#8A93A8" text-anchor="end"><text x="84" y="254">50</text><text x="84" y="364">25</text><text x="84" y="474">0</text></g>
+    <g font-size="11" fill="#8A93A8" text-anchor="start"><text x="978" y="254">100%</text><text x="978" y="298">80%</text><text x="978" y="364">50%</text><text x="978" y="474">0%</text></g>
+    <line x1="90" y1="294" x2="980" y2="294" stroke="#ECAA22" stroke-width="2" stroke-dasharray="7,5" />
+    <text x="150" y="288" font-size="11" font-weight="bold" fill="#C79A1A">Umbral 80 %</text>
+    <g id="barras">
+      <rect x="122" y="250" width="56" height="220" fill="#B71C2C" />
+      <rect x="230" y="395" width="56" height="75" fill="#B71C2C" />
+      <rect x="338" y="408" width="56" height="62" fill="#B71C2C" />
+      <rect x="446" y="422" width="56" height="48" fill="#B71C2C" />
+      <rect x="554" y="444" width="56" height="26" fill="#B71C2C" />
+      <rect x="662" y="452" width="56" height="18" fill="#A9B4D2" />
+      <rect x="770" y="457" width="56" height="13" fill="#A9B4D2" />
+      <rect x="878" y="386" width="56" height="84" fill="#A9B4D2" />
+    </g>
+    <g font-size="12" font-weight="bold" fill="#1B2A5E" text-anchor="middle">
+      <text x="150" y="244">50</text><text x="258" y="389">17</text><text x="366" y="402">14</text><text x="474" y="416">11</text><text x="582" y="438">6</text><text x="690" y="446">4</text><text x="798" y="451">3</text><text x="906" y="380">19</text>
+    </g>
+    <polyline points="150,381 258,351 366,326 474,307 582,296 690,289 798,284 906,250" fill="none" stroke="#1B2A5E" stroke-width="2.5" />
+    <g fill="#1B2A5E"><circle cx="150" cy="381" r="4" /><circle cx="258" cy="351" r="4" /><circle cx="366" cy="326" r="4" /><circle cx="474" cy="307" r="4" /><circle cx="582" cy="296" r="4" /><circle cx="690" cy="289" r="4" /><circle cx="798" cy="284" r="4" /><circle cx="906" cy="250" r="4" /></g>
+    <g font-size="11" fill="#333A4F" text-anchor="middle">
+      <text x="150" y="488">SIEV</text>
+      <text x="258" y="488">Recaudos</text>
+      <text x="366" y="488">Verif. DSI</text>
+      <text x="474" y="488">MPB</text>
+      <text x="474" y="502">apertura</text>
+      <text x="582" y="488">Correc.</text>
+      <text x="690" y="488">Técnico</text>
+      <text x="798" y="488">Econ.</text>
+      <text x="906" y="488">Otros</text>
+    </g>
+    <text x="48" y="360" font-size="12" fill="#6B7186" transform="rotate(-90 48 360)" text-anchor="middle">Días hábiles</text>
+  </g>
+  <g id="cajas" data-pptx-bounds="48 560 960 96">
+    <rect x="48" y="564" width="300" height="88" rx="8" fill="#FBE9EB" />
+    <rect x="378" y="564" width="300" height="88" rx="8" fill="#FBE9EB" />
+    <rect x="708" y="564" width="300" height="88" rx="8" fill="#1B2A5E" />
+    <text x="70" y="592" font-size="11" font-weight="bold" fill="#8A6E72" letter-spacing="1">ZONA VITAL</text>
+    <text x="70" y="624" font-size="22" font-weight="bold" fill="#B71C2C">5 de 16 · 80 %</text>
+    <text x="70" y="644" font-size="12" fill="#535E85">de los intervalos con duración</text>
+    <text x="400" y="592" font-size="11" font-weight="bold" fill="#8A6E72" letter-spacing="1">INTERVALO MÁS LARGO</text>
+    <text x="400" y="624" font-size="22" font-weight="bold" fill="#1B2A5E">SIEV · 50 d.h.</text>
+    <text x="400" y="644" font-size="12" fill="#535E85">la verificación estuvo abierta 77 d.h.</text>
+    <text x="730" y="592" font-size="11" font-weight="bold" fill="#8FA0D0" letter-spacing="1">QUÉ PROPONER</text>
+    <text x="730" y="620" font-size="14" fill="#FFFFFF">Solicitar la SIEV al recibir el</text>
+    <text x="730" y="640" font-size="14" fill="#FFFFFF">manifiesto · plazo y escalamiento.</text>
+  </g>
+</svg>

@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1056 816" lang="es-VE" data-pptx-page-role="content" font-family="Arial, sans-serif">
+  <image id="bg" data-pptx-role="background" href="../images/bg_content.jpg" x="0" y="0" width="1056" height="816" preserveAspectRatio="none"/>
+  <g id="barra-avance" data-pptx-role="decoration" data-pptx-bounds="0 0 352 7">
+    <rect x="0" y="0" width="352" height="7" fill="#B71C2C"/>
+  </g>
+  <g id="encabezado" data-pptx-bounds="48 40 960 90">
+    <text x="48" y="66" font-size="13" font-weight="bold" fill="#B71C2C" letter-spacing="1">HERRAMIENTAS DE ANÁLISIS</text>
+    <text x="48" y="104" font-size="30" font-weight="bold" fill="#1B2A5E">Cómo se midieron los tiempos</text>
+    <text x="1008" y="66" font-size="13" font-weight="bold" fill="#8FA0D0" text-anchor="end">07</text>
+    <rect x="48" y="118" width="960" height="2" fill="#1B2A5E" fill-opacity="0.12"/>
+  </g>
+  <g id="h1" data-pptx-bounds="48 158 228 320">
+    <rect x="48" y="162" width="228" height="316" rx="10" fill="#FFFFFF"/>
+    <rect x="48" y="162" width="228" height="6" fill="#1B2A5E"/>
+    <circle cx="162" cy="232" r="32" fill="#FBE9EB"/><use data-icon="tabler-filled/calendar" x="142" y="212" width="40" height="40" fill="#1B2A5E"/>
+    <text x="162" y="300" font-size="18" font-weight="bold" fill="#1B2A5E" text-anchor="middle">Línea de tiempo</text>
+    <text x="162" y="336" font-size="14" fill="#444B60" text-anchor="middle">Ordena los hitos<tspan x="162" dy="21">de cada proceso y</tspan><tspan x="162" dy="21">mide los días</tspan><tspan x="162" dy="21">hábiles entre ellos.</tspan></text>
+  </g>
+  <g id="h2" data-pptx-bounds="296 158 228 320">
+    <rect x="296" y="162" width="228" height="316" rx="10" fill="#FFFFFF"/>
+    <rect x="296" y="162" width="228" height="6" fill="#1B2A5E"/>
+    <circle cx="410" cy="232" r="32" fill="#FBE9EB"/><use data-icon="tabler-filled/chart-pie" x="390" y="212" width="40" height="40" fill="#1B2A5E"/>
+    <text x="410" y="300" font-size="18" font-weight="bold" fill="#1B2A5E" text-anchor="middle">Diagrama de Gantt</text>
+    <text x="410" y="336" font-size="14" fill="#444B60" text-anchor="middle">Muestra la duración<tspan x="410" dy="21">de cada fase y su</tspan><tspan x="410" dy="21">ubicación en el</tspan><tspan x="410" dy="21">tiempo.</tspan></text>
+  </g>
+  <g id="h3" data-pptx-bounds="544 158 228 320">
+    <rect x="544" y="162" width="228" height="316" rx="10" fill="#FFFFFF"/>
+    <rect x="544" y="162" width="228" height="6" fill="#B71C2C"/>
+    <circle cx="658" cy="232" r="32" fill="#FBE9EB"/><use data-icon="tabler-filled/alert-triangle" x="638" y="212" width="40" height="40" fill="#B71C2C"/>
+    <text x="658" y="300" font-size="18" font-weight="bold" fill="#1B2A5E" text-anchor="middle">Diagrama de Pareto</text>
+    <text x="658" y="336" font-size="14" fill="#444B60" text-anchor="middle">Principio 80/20: las<tspan x="658" dy="21">pocas causas que</tspan><tspan x="658" dy="21">concentran la mayor</tspan><tspan x="658" dy="21">parte del tiempo.</tspan></text>
+  </g>
+  <g id="h4" data-pptx-bounds="792 158 216 320">
+    <rect x="792" y="162" width="216" height="316" rx="10" fill="#1B2A5E"/>
+    <rect x="792" y="162" width="216" height="6" fill="#ECAA22"/>
+    <circle cx="900" cy="232" r="32" fill="#2E3A66"/><use data-icon="tabler-filled/gauge" x="880" y="212" width="40" height="40" fill="#8FA0D0"/>
+    <text x="900" y="300" font-size="18" font-weight="bold" fill="#FFFFFF" text-anchor="middle">Indicadores KPI</text>
+    <text x="900" y="336" font-size="14" fill="#C9D2E8" text-anchor="middle">Comparan el<tspan x="900" dy="21">desempeño real con</tspan><tspan x="900" dy="21">una meta y permiten</tspan><tspan x="900" dy="21">el seguimiento.</tspan></text>
+  </g>
+  <g id="sintesis" data-pptx-bounds="48 508 960 110">
+    <rect x="48" y="512" width="960" height="104" rx="10" fill="#FBE9EB"/>
+    <text x="80" y="556" font-size="16" fill="#333A4F">Cada proceso se representó en el formato gráfico de la Gerencia, se comparó con los</text>
+    <text x="80" y="582" font-size="16" fill="#333A4F">lapsos de ley y se tradujo en <tspan font-weight="bold" fill="#1B2A5E">siete indicadores de gestión</tspan> para la propuesta.</text>
+  </g>
+</svg>

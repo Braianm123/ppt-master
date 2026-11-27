@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1056 816" lang="es-VE" data-pptx-page-role="content" font-family="Arial, sans-serif">
+  <image id="bg" data-pptx-role="background" href="../images/bg_content.jpg" x="0" y="0" width="1056" height="816" preserveAspectRatio="none"/>
+  <g id="barra-avance" data-pptx-role="decoration" data-pptx-bounds="0 0 301 7">
+    <rect x="0" y="0" width="301" height="7" fill="#B71C2C"/>
+  </g>
+  <g id="encabezado" data-pptx-bounds="48 40 960 90">
+    <text x="48" y="66" font-size="13" font-weight="bold" fill="#B71C2C" letter-spacing="1">BASES NORMATIVAS</text>
+    <text x="48" y="104" font-size="30" font-weight="bold" fill="#1B2A5E">La regla del juego: el Concurso Abierto</text>
+    <text x="1008" y="66" font-size="13" font-weight="bold" fill="#8FA0D0" text-anchor="end">06</text>
+    <rect x="48" y="118" width="960" height="2" fill="#1B2A5E" fill-opacity="0.12"/>
+  </g>
+  <g id="modalidades" data-pptx-bounds="48 150 470 500">
+    <text x="48" y="178" font-size="12" font-weight="bold" fill="#8FA0D0" letter-spacing="1">MODALIDADES SEGÚN EL MONTO (SERVICIOS)</text>
+    <g id="m-abierto">
+      <rect x="48" y="190" width="470" height="78" rx="8" fill="#1B2A5E"/>
+      <text x="74" y="224" font-size="19" font-weight="bold" fill="#FFFFFF">Concurso Abierto</text>
+      <text x="74" y="250" font-size="14" fill="#C9D2E8">Convocatoria pública · más de 30.000 UT</text>
+      <text x="494" y="236" font-size="12" font-weight="bold" fill="#ECAA22" text-anchor="end">LOS 4 PROCESOS</text>
+    </g>
+    <g id="m-otros" font-size="15">
+      <rect x="48" y="282" width="470" height="48" rx="8" fill="#FBE9EB"/>
+      <text x="74" y="312" font-weight="bold" fill="#1B2A5E">Concurso Cerrado</text>
+      <text x="494" y="312" fill="#535E85" text-anchor="end">≥ 5 invitados · 10.000–30.000 UT</text>
+      <rect x="48" y="342" width="470" height="48" rx="8" fill="#FBE9EB"/>
+      <text x="74" y="372" font-weight="bold" fill="#1B2A5E">Consulta de Precios</text>
+      <text x="494" y="372" fill="#535E85" text-anchor="end">≥ 3 proveedores · hasta 10.000 UT</text>
+      <rect x="48" y="402" width="470" height="48" rx="8" fill="#FBE9EB"/>
+      <text x="74" y="432" font-weight="bold" fill="#1B2A5E">Contratación Directa</text>
+      <text x="494" y="432" fill="#535E85" text-anchor="end">Acto motivado · excepcional</text>
+    </g>
+    <text x="48" y="492" font-size="14" fill="#6B7186">Principios: economía, planificación, transparencia,</text>
+    <text x="48" y="514" font-size="14" fill="#6B7186">eficiencia, igualdad, competencia y simplificación.</text>
+  </g>
+  <g id="tiempos" data-pptx-bounds="538 150 470 500">
+    <rect x="538" y="150" width="470" height="500" rx="10" fill="#FFFFFF"/>
+    <rect x="538" y="150" width="470" height="7" fill="#1B2A5E"/>
+    <text x="566" y="190" font-size="12" font-weight="bold" fill="#8FA0D0" letter-spacing="1">LAPSOS DE LEY · CONCURSO ABIERTO, ACTO ÚNICO</text>
+    <g font-size="15.5">
+      <g fill="#333A4F">
+        <text x="566" y="228">Recomendación de inicio</text>
+        <text x="566" y="260">Aviso de prensa y pliegos</text>
+        <text x="566" y="292">Reunión aclaratoria</text>
+        <text x="566" y="324">Manifiesto y apertura</text>
+        <text x="566" y="356">Calificación técnica y económica</text>
+        <text x="566" y="388">Evaluación y calificación</text>
+        <text x="566" y="420">Recomendación de adjudicación</text>
+        <text x="566" y="452">Adjudicación</text>
+        <text x="566" y="484">Firma de contrato</text>
+      </g>
+      <g fill="#B71C2C" font-weight="bold" text-anchor="end">
+        <text x="980" y="228">2</text><text x="980" y="260">2</text><text x="980" y="292">3</text><text x="980" y="324">1</text><text x="980" y="356">2</text><text x="980" y="388">8</text><text x="980" y="420">2</text><text x="980" y="452">2</text><text x="980" y="484">8</text>
+      </g>
+    </g>
+    <rect x="566" y="506" width="414" height="2" fill="#1B2A5E" fill-opacity="0.12"/>
+    <text x="566" y="558" font-size="20" font-weight="bold" fill="#1B2A5E">Total de ley</text>
+    <text x="980" y="562" font-size="36" font-weight="bold" fill="#B71C2C" text-anchor="end">30 d.h.</text>
+  </g>
+</svg>

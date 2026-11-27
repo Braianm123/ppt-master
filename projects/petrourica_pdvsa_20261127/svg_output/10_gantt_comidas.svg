@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1056 816" lang="es-VE" data-pptx-page-role="content" font-family="Arial, sans-serif">
+  <image id="bg" data-pptx-role="background" href="../images/bg_content.jpg" x="0" y="0" width="1056" height="816" preserveAspectRatio="none"/>
+  <g id="barra-avance" data-pptx-role="decoration" data-pptx-bounds="0 0 502 7">
+    <rect x="0" y="0" width="502" height="7" fill="#B71C2C"/>
+  </g>
+  <g id="encabezado" data-pptx-bounds="48 40 960 90">
+    <text x="48" y="66" font-size="13" font-weight="bold" fill="#B71C2C" letter-spacing="1">DIAGRAMA DE GANTT · A-127-23-0005 (COMIDAS E HIDRATACIÓN)</text>
+    <text x="48" y="104" font-size="30" font-weight="bold" fill="#1B2A5E">Adjudicado, pero en 115 días</text>
+    <text x="1008" y="66" font-size="13" font-weight="bold" fill="#8FA0D0" text-anchor="end">10</text>
+    <rect x="48" y="118" width="960" height="2" fill="#1B2A5E" fill-opacity="0.12"/>
+  </g>
+  <g id="kpis" data-pptx-bounds="48 142 960 96">
+    <rect x="48" y="146" width="222" height="88" rx="8" fill="#FBE9EB"/>
+    <rect x="294" y="146" width="222" height="88" rx="8" fill="#FBE9EB"/>
+    <rect x="540" y="146" width="222" height="88" rx="8" fill="#FBE9EB"/>
+    <rect x="786" y="146" width="222" height="88" rx="8" fill="#FBE9EB"/>
+    <g font-size="11" font-weight="bold" fill="#8A6E72" letter-spacing="1"><text x="70" y="174">DURACIÓN REAL</text><text x="316" y="174">TIEMPO DE LEY</text><text x="562" y="174">EXCESO SOBRE LA LEY</text><text x="808" y="174">FASE CRÍTICA</text></g>
+    <text x="70" y="212" font-size="30" font-weight="bold" fill="#1B2A5E">115 <tspan font-size="15" font-weight="normal" fill="#535E85">d.h.</tspan></text>
+    <text x="316" y="212" font-size="30" font-weight="bold" fill="#1B2A5E">30 <tspan font-size="15" font-weight="normal" fill="#535E85">días</tspan></text>
+    <text x="562" y="212" font-size="30" font-weight="bold" fill="#B71C2C">+85 <tspan font-size="15" font-weight="normal" fill="#535E85">(3,8×)</tspan></text>
+    <text x="808" y="212" font-size="30" font-weight="bold" fill="#B71C2C">55 % <tspan font-size="13" font-weight="normal" fill="#535E85">Publicación</tspan></text>
+  </g>
+  <g id="gantt" data-pptx-bounds="48 250 960 318">
+    <g id="grid" stroke="#1B2A5E" stroke-opacity="0.12" stroke-width="1">
+      <line x1="360" y1="280" x2="360" y2="516"/><line x1="520" y1="280" x2="520" y2="516"/><line x1="680" y1="280" x2="680" y2="516"/><line x1="840" y1="280" x2="840" y2="516"/><line x1="1000" y1="280" x2="1000" y2="516"/>
+    </g>
+    <g font-size="12" fill="#8A93A8" text-anchor="middle"><text x="360" y="534">0</text><text x="520" y="534">30</text><text x="680" y="534">60</text><text x="840" y="534">90</text><text x="1000" y="534">120</text></g>
+    <text x="680" y="558" font-size="13" fill="#6B7186" text-anchor="middle">Días hábiles desde la Solicitud de Pedido</text>
+    <g font-size="13" fill="#333A4F">
+      <text x="48" y="298">1. Solicitud y Presupuesto Base</text>
+      <text x="48" y="328">2. Revisión de la Comisión</text>
+      <text x="48" y="358">3. Preparación y publicación</text>
+      <text x="48" y="388">4. Convocatoria y apertura</text>
+      <text x="48" y="418">5. Evaluación de oferta</text>
+      <text x="48" y="448">6. Adjudicación</text>
+      <text x="48" y="478">7. Recaudos del contratista</text>
+      <text x="48" y="508">8. Revisión legal y firma</text>
+    </g>
+    <g id="barras">
+      <rect x="360" y="288" width="16" height="16" rx="2" fill="#1B2A5E"/>
+      <rect x="376" y="318" width="16" height="16" rx="2" fill="#1B2A5E"/>
+      <rect x="392" y="348" width="336" height="16" rx="2" fill="#B71C2C"/>
+      <rect x="728" y="378" width="59" height="16" rx="2" fill="#1B2A5E"/>
+      <rect x="787" y="408" width="112" height="16" rx="2" fill="#1B2A5E"/>
+      <rect x="787" y="426" width="69" height="8" rx="2" fill="#8FA0D0"/>
+      <rect x="899" y="438" width="21" height="16" rx="2" fill="#1B2A5E"/>
+      <rect x="920" y="468" width="27" height="16" rx="2" fill="#1B2A5E"/>
+      <rect x="947" y="498" width="21" height="16" rx="2" fill="#1B2A5E"/>
+    </g>
+    <text x="560" y="361" font-size="12" font-weight="bold" fill="#FFFFFF" text-anchor="middle">Junta Directiva: 56 d.h.</text>
+  </g>
+  <g id="nota" data-pptx-bounds="48 572 960 84">
+    <rect x="48" y="576" width="15" height="15" rx="2" fill="#1B2A5E"/><text x="70" y="589" font-size="13" fill="#444B60">Fase</text>
+    <rect x="150" y="576" width="15" height="15" rx="2" fill="#B71C2C"/><text x="172" y="589" font-size="13" fill="#444B60">Fase crítica</text>
+    <rect x="320" y="580" width="15" height="7" rx="2" fill="#8FA0D0"/><text x="342" y="589" font-size="13" fill="#444B60">Subactividad en paralelo (SIEV)</text>
+    <text x="48" y="628" font-size="14" fill="#333A4F">La aprobación de la Junta Directiva tardó <tspan font-weight="bold" fill="#1B2A5E">56 d.h.</tspan> frente a los 2 d.h. de ley: concentró el 49 % del proceso.</text>
+  </g>
+</svg>

@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1056 816" lang="es-VE" data-pptx-page-role="cover" font-family="Arial, sans-serif">
+  <image id="bg" data-pptx-role="background" href="../images/bg_cover.jpg" x="0" y="0" width="1056" height="816" preserveAspectRatio="none" />
+  <g id="pill" data-pptx-bounds="228 176 600 48">
+    <rect x="228" y="176" width="600" height="46" rx="23" fill="#1B2A5E" />
+    <text x="528" y="206" font-size="15" font-weight="bold" fill="#FFFFFF" text-anchor="middle" letter-spacing="1">PROPUESTA DE MEJORA · TIEMPOS DE CONTRATACIÓN</text>
+  </g>
+  <g id="titulo" data-pptx-bounds="110 250 836 220" fill="#1B2A5E" font-size="32" font-weight="bold" text-anchor="middle">
+    <text x="528" y="300">“OPTIMIZACIÓN DE LOS TIEMPOS DE</text>
+    <text x="528" y="342">CONTRATACIÓN EN LOS PROCESOS</text>
+    <text x="528" y="384">MEDULARES DE COMIDAS EMPACADAS</text>
+    <text x="528" y="426">Y TRANSPORTES ADMINISTRATIVOS”</text>
+  </g>
+  <g id="subtitulo" data-pptx-bounds="110 476 836 90">
+    <rect x="488" y="482" width="80" height="3" fill="#B71C2C" />
+    <text x="528" y="518" font-size="18" font-weight="bold" fill="#1B2A5E" text-anchor="middle">Empresa Mixta PetroUrica, S.A.</text>
+    <text x="528" y="544" font-size="15" fill="#535E85" text-anchor="middle">Gerencia de Contratación · División Junín · Diciembre 2026</text>
+  </g>
+  <g id="autor" data-pptx-bounds="110 580 836 90" text-anchor="middle">
+    <text x="528" y="608" font-size="13" font-weight="bold" fill="#B71C2C" letter-spacing="1">INFORME DE PASANTÍA · INGENIERÍA INDUSTRIAL · UNEG</text>
+    <text x="528" y="636" font-size="17" font-weight="bold" fill="#1B2A5E">Br. Wilfren Morales</text>
+    <text x="528" y="660" font-size="14" fill="#535E85">Tutora académica: Ing. Yasmira Smith · Tutora industrial: Ing. Ysidra Díaz</text>
+  </g>
+</svg>
