@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" lang="es-VE" data-pptx-page-role="content" font-family="Segoe UI, Arial, sans-serif">
+  <rect id="bg" data-pptx-role="background" x="0" y="0" width="1280" height="720" fill="#F4F7FA"/>
+  <g id="barra-avance" data-pptx-role="decoration" data-pptx-bounds="0 0 244 10">
+    <rect x="0" y="0" width="244" height="10" fill="#1497C4"/>
+  </g>
+  <g id="titulo" data-pptx-bounds="60 40 1160 90" font-weight="bold">
+    <text x="64" y="66" font-size="16" fill="#1497C4" letter-spacing="3">OBJETIVO Y PLAN DE TRABAJO</text>
+    <text x="64" y="112" font-size="40" fill="#0B2545">La meta y el camino para lograrla</text>
+  </g>
+  <g id="objetivo" data-pptx-bounds="60 150 760 180">
+    <circle cx="104" cy="200" r="36" fill="#1497C4"/>
+    <use data-icon="tabler-filled/flag" x="82" y="178" width="44" height="44" fill="#FFFFFF"/>
+    <text x="160" y="190" font-size="14" font-weight="bold" fill="#1497C4" letter-spacing="2">OBJETIVO</text>
+    <text x="160" y="222" font-size="26" font-weight="bold" fill="#0B2545">Proponer un sistema de gestión de</text>
+    <text x="160" y="254" font-size="26" font-weight="bold" fill="#0B2545"><tspan fill="#1497C4">mantenimiento preventivo</tspan> para refrigeración</text>
+    <text x="60" y="312" font-size="16" fill="#4A5A6A"><tspan font-weight="bold" fill="#0B2545">Alcance:</tspan> diagnóstico, diseño y propuesta — la implantación queda a decisión de la empresa.</text>
+  </g>
+  <g id="alcance-box" data-pptx-bounds="856 150 364 180">
+    <rect x="856" y="154" width="364" height="172" rx="14" fill="#0B2545"/>
+    <text x="884" y="200" font-size="56" font-weight="bold" fill="#FFFFFF">16</text>
+    <text x="968" y="190" font-size="16" fill="#C9D6E3">semanas</text>
+    <text x="968" y="214" font-size="16" fill="#C9D6E3">de pasantía</text>
+    <rect x="884" y="232" width="308" height="1" fill="#2A4A6A"/>
+    <text x="884" y="272" font-size="15" fill="#FFFFFF">Nueve actividades, de la inducción</text>
+    <text x="884" y="294" font-size="15" fill="#FFFFFF">a la entrega del informe final.</text>
+  </g>
+  <g id="plan" data-pptx-bounds="60 356 1160 290">
+    <text x="64" y="386" font-size="14" font-weight="bold" fill="#6B7A89" letter-spacing="2">PLAN DE TRABAJO · SEIS PASOS, DEL DATO AL SISTEMA</text>
+    <rect x="160" y="452" width="960" height="3" fill="#1497C4" fill-opacity="0.3"/>
+    <g id="p1"><circle cx="160" cy="453" r="24" fill="#0B2545"/><text x="160" y="461" font-size="18" font-weight="bold" fill="#FFFFFF" text-anchor="middle">1</text><text x="160" y="508" font-size="17" font-weight="bold" fill="#0B2545" text-anchor="middle">Diagnóstico</text><text x="160" y="532" font-size="13" fill="#6B7A89" text-anchor="middle">Observación y<tspan x="160" dy="18">registros</tspan></text></g>
+    <g id="p2"><circle cx="352" cy="453" r="24" fill="#0B2545"/><text x="352" y="461" font-size="18" font-weight="bold" fill="#FFFFFF" text-anchor="middle">2</text><text x="352" y="508" font-size="17" font-weight="bold" fill="#0B2545" text-anchor="middle">Inventario</text><text x="352" y="532" font-size="13" fill="#6B7A89" text-anchor="middle">Base única de<tspan x="352" dy="18">equipos, depurada</tspan></text></g>
+    <g id="p3"><circle cx="544" cy="453" r="24" fill="#0B2545"/><text x="544" y="461" font-size="18" font-weight="bold" fill="#FFFFFF" text-anchor="middle">3</text><text x="544" y="508" font-size="17" font-weight="bold" fill="#0B2545" text-anchor="middle">Criticidad</text><text x="544" y="532" font-size="13" fill="#6B7A89" text-anchor="middle">Áreas A, B y C<tspan x="544" dy="18">según impacto</tspan></text></g>
+    <g id="p4"><circle cx="736" cy="453" r="24" fill="#0B2545"/><text x="736" y="461" font-size="18" font-weight="bold" fill="#FFFFFF" text-anchor="middle">4</text><text x="736" y="508" font-size="17" font-weight="bold" fill="#0B2545" text-anchor="middle">Plan preventivo</text><text x="736" y="532" font-size="13" fill="#6B7A89" text-anchor="middle">Checklist por<tspan x="736" dy="18">tipo de equipo</tspan></text></g>
+    <g id="p5"><circle cx="928" cy="453" r="24" fill="#0B2545"/><text x="928" y="461" font-size="18" font-weight="bold" fill="#FFFFFF" text-anchor="middle">5</text><text x="928" y="508" font-size="17" font-weight="bold" fill="#0B2545" text-anchor="middle">Indicadores</text><text x="928" y="532" font-size="13" fill="#6B7A89" text-anchor="middle">MTBF, MTTR,<tspan x="928" dy="18">disponibilidad</tspan></text></g>
+    <g id="p6"><circle cx="1120" cy="453" r="24" fill="#1497C4"/><text x="1120" y="461" font-size="18" font-weight="bold" fill="#FFFFFF" text-anchor="middle">6</text><text x="1120" y="508" font-size="17" font-weight="bold" fill="#0B2545" text-anchor="middle">Herramienta</text><text x="1120" y="532" font-size="13" fill="#6B7A89" text-anchor="middle">App TPM FMO<tspan x="1120" dy="18">y socialización</tspan></text></g>
+  </g>
+  <g id="pie" data-pptx-role="footer" data-pptx-bounds="60 676 1160 28" fill="#6B7A89" font-size="14">
+    <text x="64" y="696">Braian Moreno · Pasantía CVG Ferrominera Orinoco</text>
+    <text x="1216" y="696" font-weight="bold" text-anchor="end">04</text>
+  </g>
+</svg>

@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" lang="es-VE" data-pptx-page-role="content" font-family="Segoe UI, Arial, sans-serif">
+  <rect id="bg" data-pptx-role="background" x="0" y="0" width="1280" height="720" fill="#F4F7FA"/>
+  <g id="barra-avance" data-pptx-role="decoration" data-pptx-bounds="0 0 1097 10">
+    <rect x="0" y="0" width="1097" height="10" fill="#1497C4"/>
+  </g>
+  <g id="titulo" data-pptx-bounds="60 40 1160 90" font-weight="bold">
+    <text x="64" y="66" font-size="16" fill="#1497C4" letter-spacing="3">MI EXPERIENCIA Y APORTE</text>
+    <text x="64" y="112" font-size="40" fill="#0B2545">Lo que me dejó la pasantía</text>
+  </g>
+  <g id="aporte" data-pptx-bounds="60 150 575 250">
+    <rect x="60" y="154" width="575" height="244" rx="14" fill="#0B2545"/>
+    <use data-icon="tabler-filled/user" x="86" y="178" width="28" height="28" fill="#5BC8E8"/>
+    <text x="126" y="200" font-size="18" font-weight="bold" fill="#FFFFFF">Mi aporte como ingeniero</text>
+    <g fill="#5BC8E8"><rect x="86" y="230" width="9" height="9" rx="2"/><rect x="86" y="262" width="9" height="9" rx="2"/><rect x="86" y="294" width="9" height="9" rx="2"/><rect x="86" y="326" width="9" height="9" rx="2"/><rect x="86" y="358" width="9" height="9" rx="2"/></g>
+    <g font-size="15" fill="#E7EEF5">
+      <text x="108" y="239">Diagnostiqué la gestión con un diagrama de Ishikawa</text>
+      <text x="108" y="271">Consolidé y clasifiqué 690 equipos por criticidad</text>
+      <text x="108" y="303">Estructuré el plan preventivo con checklist por tipo</text>
+      <text x="108" y="335">Definí los indicadores de confiabilidad (MTBF, MTTR)</text>
+      <text x="108" y="367">Propuse y socialicé la herramienta TPM FMO</text>
+    </g>
+  </g>
+  <g id="herramientas" data-pptx-bounds="645 150 575 250">
+    <rect x="645" y="154" width="575" height="244" rx="14" fill="#FFFFFF"/>
+    <rect x="645" y="154" width="575" height="7" fill="#1497C4"/>
+    <use data-icon="tabler-filled/settings" x="671" y="182" width="28" height="28" fill="#1497C4"/>
+    <text x="711" y="204" font-size="18" font-weight="bold" fill="#0B2545">Herramientas utilizadas</text>
+    <g fill="#1497C4"><rect x="671" y="234" width="9" height="9" rx="2"/><rect x="671" y="266" width="9" height="9" rx="2"/><rect x="671" y="298" width="9" height="9" rx="2"/><rect x="671" y="330" width="9" height="9" rx="2"/><rect x="671" y="362" width="9" height="9" rx="2"/></g>
+    <g font-size="15" fill="#0B2545">
+      <text x="693" y="243"><tspan font-weight="bold">Microsoft Excel:</tspan> inventario, criticidad e indicadores</text>
+      <text x="693" y="275">Observación, entrevistas y registros (FERRO-5479, SISE)</text>
+      <text x="693" y="307">Diagramas de Ishikawa y de Pareto</text>
+      <text x="693" y="339"><tspan font-weight="bold">TPM FMO · Refrigeración</tspan> (aplicación web propuesta)</text>
+      <text x="693" y="371">Normas UNE-EN 13306 e ISO 55001 como referencia</text>
+    </g>
+  </g>
+  <g id="facilidades" data-pptx-bounds="60 410 575 250">
+    <rect x="60" y="414" width="575" height="244" rx="14" fill="#FFFFFF"/>
+    <rect x="60" y="414" width="575" height="7" fill="#2E7D4F"/>
+    <use data-icon="tabler-filled/circle-check" x="86" y="442" width="28" height="28" fill="#2E7D4F"/>
+    <text x="126" y="464" font-size="18" font-weight="bold" fill="#0B2545">Facilidades</text>
+    <g fill="#2E7D4F"><rect x="86" y="494" width="9" height="9" rx="2"/><rect x="86" y="532" width="9" height="9" rx="2"/><rect x="86" y="570" width="9" height="9" rx="2"/><rect x="86" y="608" width="9" height="9" rx="2"/></g>
+    <g font-size="15" fill="#0B2545">
+      <text x="108" y="503">Acompañamiento del departamento</text>
+      <text x="108" y="541">Jefe con 26 años de experiencia</text>
+      <text x="108" y="579">Acceso a las áreas de la planta</text>
+      <text x="108" y="617">El Extraplan como punto de partida</text>
+    </g>
+  </g>
+  <g id="dificultades" data-pptx-bounds="645 410 575 250">
+    <rect x="645" y="414" width="575" height="244" rx="14" fill="#FFFFFF"/>
+    <rect x="645" y="414" width="575" height="7" fill="#C62828"/>
+    <use data-icon="tabler-filled/alert-triangle" x="671" y="442" width="28" height="28" fill="#C62828"/>
+    <text x="711" y="464" font-size="18" font-weight="bold" fill="#0B2545">Dificultades</text>
+    <g fill="#C62828"><rect x="671" y="494" width="9" height="9" rx="2"/><rect x="671" y="532" width="9" height="9" rx="2"/><rect x="671" y="570" width="9" height="9" rx="2"/><rect x="671" y="608" width="9" height="9" rx="2"/></g>
+    <g font-size="15" fill="#0B2545">
+      <text x="693" y="503">Pérdida del SAP: sin historial</text>
+      <text x="693" y="541">Inventario desactualizado</text>
+      <text x="693" y="579">Personal limitado frente al parque</text>
+      <text x="693" y="617">Fugas de refrigerante recurrentes</text>
+    </g>
+  </g>
+  <g id="pie" data-pptx-role="footer" data-pptx-bounds="60 676 1160 28" fill="#6B7A89" font-size="14">
+    <text x="64" y="696">Braian Moreno · Pasantía CVG Ferrominera Orinoco</text>
+    <text x="1216" y="696" font-weight="bold" text-anchor="end">18</text>
+  </g>
+</svg>
