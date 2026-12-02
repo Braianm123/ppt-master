@@ -1,0 +1,918 @@
+{
+  "version": 1,
+  "defaults": {
+    "transition": {
+      "effect": "fade",
+      "duration": 0.6
+    },
+    "animation": {
+      "stagger": 0.12
+    }
+  },
+  "slides": {
+    "01_portada": {},
+    "02_introduccion": {
+      "groups": {
+        "titulo": {
+          "effects": [
+            {
+              "effect": "entrance_fade",
+              "duration": 0.5,
+              "order": 1,
+              "trigger": "after-previous"
+            }
+          ]
+        },
+        "empresa": {
+          "effects": [
+            {
+              "effect": "entrance_fly",
+              "effect_options": {
+                "direction": "up"
+              },
+              "duration": 0.6,
+              "order": 2,
+              "trigger": "after-previous"
+            }
+          ]
+        },
+        "unidad": {
+          "effects": [
+            {
+              "effect": "entrance_fly",
+              "effect_options": {
+                "direction": "up"
+              },
+              "duration": 0.6,
+              "order": 3,
+              "trigger": "after-previous"
+            }
+          ]
+        },
+        "pasantia": {
+          "effects": [
+            {
+              "effect": "entrance_fly",
+              "effect_options": {
+                "direction": "up"
+              },
+              "duration": 0.6,
+              "order": 4,
+              "trigger": "after-previous"
+            }
+          ]
+        },
+        "premisa": {
+          "effects": [
+            {
+              "effect": "entrance_fade",
+              "duration": 0.5,
+              "order": 5,
+              "trigger": "after-previous"
+            }
+          ]
+        },
+        "ciclo": {
+          "effects": [
+            {
+              "effect": "entrance_wipe",
+              "effect_options": {
+                "direction": "right"
+              },
+              "duration": 0.5,
+              "order": 6,
+              "trigger": "after-previous"
+            }
+          ]
+        },
+        "contexto": {
+          "effects": [
+            {
+              "effect": "entrance_fade",
+              "duration": 0.5,
+              "order": 7,
+              "trigger": "after-previous"
+            }
+          ]
+        }
+      },
+      "transition": {
+        "effect": "fade",
+        "duration": 0.6
+      }
+    },
+    "03_problema": {
+      "groups": {
+        "titulo": {
+          "effects": [
+            {
+              "effect": "entrance_fade",
+              "duration": 0.5,
+              "order": 1,
+              "trigger": "after-previous"
+            }
+          ]
+        },
+        "problemas": {
+          "effects": [
+            {
+              "effect": "entrance_fly",
+              "effect_options": {
+                "direction": "right"
+              },
+              "duration": 0.6,
+              "order": 2,
+              "trigger": "after-previous"
+            }
+          ]
+        },
+        "hallazgo": {
+          "effects": [
+            {
+              "effect": "entrance_zoom",
+              "duration": 0.5,
+              "order": 3,
+              "trigger": "after-previous"
+            }
+          ]
+        }
+      },
+      "transition": {
+        "effect": "morph",
+        "effect_options": {
+          "morph_by": "object"
+        },
+        "duration": 0.7
+      },
+      "morph": {
+        "from": "02_introduccion",
+        "pairs": {
+          "avance": {
+            "from": "barra-avance",
+            "to": "barra-avance"
+          }
+        }
+      }
+    },
+    "04_objetivo": {
+      "groups": {
+        "objetivo": {
+          "effects": [
+            {
+              "effect": "entrance_fly",
+              "effect_options": {
+                "direction": "right"
+              },
+              "duration": 0.6,
+              "order": 1,
+              "trigger": "after-previous"
+            }
+          ]
+        },
+        "alcance": {
+          "effects": [
+            {
+              "effect": "entrance_fade",
+              "duration": 0.5,
+              "order": 2,
+              "trigger": "after-previous"
+            }
+          ]
+        }
+      },
+      "transition": {
+        "effect": "morph",
+        "effect_options": {
+          "morph_by": "object"
+        },
+        "duration": 0.7
+      },
+      "morph": {
+        "from": "03_problema",
+        "pairs": {
+          "avance": {
+            "from": "barra-avance",
+            "to": "barra-avance"
+          }
+        }
+      }
+    },
+    "05_ruta": {
+      "groups": {
+        "titulo": {
+          "effects": [
+            {
+              "effect": "entrance_fade",
+              "duration": 0.5,
+              "order": 1,
+              "trigger": "after-previous"
+            }
+          ]
+        }
+      },
+      "transition": {
+        "effect": "morph",
+        "effect_options": {
+          "morph_by": "object"
+        },
+        "duration": 0.7
+      },
+      "morph": {
+        "from": "04_objetivo",
+        "pairs": {
+          "avance": {
+            "from": "barra-avance",
+            "to": "barra-avance"
+          }
+        }
+      }
+    },
+    "06_diagnostico": {
+      "groups": {
+        "titulo": {
+          "effects": [
+            {
+              "effect": "entrance_fade",
+              "duration": 0.5,
+              "order": 1,
+              "trigger": "after-previous"
+            }
+          ]
+        }
+      },
+      "transition": {
+        "effect": "fade",
+        "duration": 0.6
+      }
+    },
+    "07_inventario": {
+      "groups": {
+        "titulo": {
+          "effects": [
+            {
+              "effect": "entrance_fade",
+              "duration": 0.5,
+              "order": 1,
+              "trigger": "after-previous"
+            }
+          ]
+        }
+      },
+      "transition": {
+        "effect": "morph",
+        "effect_options": {
+          "morph_by": "object"
+        },
+        "duration": 0.7
+      },
+      "morph": {
+        "from": "06_diagnostico",
+        "pairs": {
+          "avance": {
+            "from": "barra-avance",
+            "to": "barra-avance"
+          }
+        }
+      }
+    },
+    "08_criticidad": {
+      "groups": {
+        "titulo": {
+          "effects": [
+            {
+              "effect": "entrance_fade",
+              "duration": 0.5,
+              "order": 1,
+              "trigger": "after-previous"
+            }
+          ]
+        }
+      },
+      "transition": {
+        "effect": "morph",
+        "effect_options": {
+          "morph_by": "object"
+        },
+        "duration": 0.7
+      },
+      "morph": {
+        "from": "07_inventario",
+        "pairs": {
+          "avance": {
+            "from": "barra-avance",
+            "to": "barra-avance"
+          }
+        }
+      }
+    },
+    "09_plan_preventivo": {
+      "groups": {
+        "titulo": {
+          "effects": [
+            {
+              "effect": "entrance_fade",
+              "duration": 0.5,
+              "order": 1,
+              "trigger": "after-previous"
+            }
+          ]
+        }
+      },
+      "transition": {
+        "effect": "morph",
+        "effect_options": {
+          "morph_by": "object"
+        },
+        "duration": 0.7
+      },
+      "morph": {
+        "from": "08_criticidad",
+        "pairs": {
+          "avance": {
+            "from": "barra-avance",
+            "to": "barra-avance"
+          }
+        }
+      }
+    },
+    "10_indicadores": {
+      "groups": {
+        "titulo": {
+          "effects": [
+            {
+              "effect": "entrance_fade",
+              "duration": 0.5,
+              "order": 1,
+              "trigger": "after-previous"
+            }
+          ]
+        }
+      },
+      "transition": {
+        "effect": "morph",
+        "effect_options": {
+          "morph_by": "object"
+        },
+        "duration": 0.7
+      },
+      "morph": {
+        "from": "09_plan_preventivo",
+        "pairs": {
+          "avance": {
+            "from": "barra-avance",
+            "to": "barra-avance"
+          }
+        }
+      }
+    },
+    "11_herramienta": {
+      "groups": {
+        "titulo": {
+          "effects": [
+            {
+              "effect": "entrance_fade",
+              "duration": 0.5,
+              "order": 1,
+              "trigger": "after-previous"
+            }
+          ]
+        }
+      },
+      "transition": {
+        "effect": "fade",
+        "duration": 0.6
+      }
+    },
+    "12_modulos_ab": {
+      "groups": {
+        "titulo": {
+          "effects": [
+            {
+              "effect": "entrance_fade",
+              "duration": 0.5,
+              "order": 1,
+              "trigger": "after-previous"
+            }
+          ]
+        },
+        "mod-tablero": {
+          "effects": [
+            {
+              "effect": "entrance_fly",
+              "effect_options": {
+                "direction": "up"
+              },
+              "duration": 0.6,
+              "order": 2,
+              "trigger": "after-previous"
+            }
+          ]
+        },
+        "mod-equipos": {
+          "effects": [
+            {
+              "effect": "entrance_fly",
+              "effect_options": {
+                "direction": "up"
+              },
+              "duration": 0.6,
+              "order": 3,
+              "trigger": "after-previous"
+            }
+          ]
+        }
+      },
+      "transition": {
+        "effect": "morph",
+        "effect_options": {
+          "morph_by": "object"
+        },
+        "duration": 0.7
+      },
+      "morph": {
+        "from": "11_herramienta",
+        "pairs": {
+          "avance": {
+            "from": "barra-avance",
+            "to": "barra-avance"
+          }
+        }
+      }
+    },
+    "13_modulos_cd": {
+      "groups": {
+        "titulo": {
+          "effects": [
+            {
+              "effect": "entrance_fade",
+              "duration": 0.5,
+              "order": 1,
+              "trigger": "after-previous"
+            }
+          ]
+        },
+        "mod-tablero": {
+          "effects": [
+            {
+              "effect": "entrance_fly",
+              "effect_options": {
+                "direction": "up"
+              },
+              "duration": 0.6,
+              "order": 2,
+              "trigger": "after-previous"
+            }
+          ]
+        },
+        "mod-equipos": {
+          "effects": [
+            {
+              "effect": "entrance_fly",
+              "effect_options": {
+                "direction": "up"
+              },
+              "duration": 0.6,
+              "order": 3,
+              "trigger": "after-previous"
+            }
+          ]
+        }
+      },
+      "transition": {
+        "effect": "morph",
+        "effect_options": {
+          "morph_by": "object"
+        },
+        "duration": 0.7
+      },
+      "morph": {
+        "from": "12_modulos_ab",
+        "pairs": {
+          "avance": {
+            "from": "barra-avance",
+            "to": "barra-avance"
+          }
+        }
+      }
+    },
+    "14_modulos_ef": {
+      "groups": {
+        "titulo": {
+          "effects": [
+            {
+              "effect": "entrance_fade",
+              "duration": 0.5,
+              "order": 1,
+              "trigger": "after-previous"
+            }
+          ]
+        },
+        "mod-tablero": {
+          "effects": [
+            {
+              "effect": "entrance_fly",
+              "effect_options": {
+                "direction": "up"
+              },
+              "duration": 0.6,
+              "order": 2,
+              "trigger": "after-previous"
+            }
+          ]
+        },
+        "mod-equipos": {
+          "effects": [
+            {
+              "effect": "entrance_fly",
+              "effect_options": {
+                "direction": "up"
+              },
+              "duration": 0.6,
+              "order": 3,
+              "trigger": "after-previous"
+            }
+          ]
+        }
+      },
+      "transition": {
+        "effect": "morph",
+        "effect_options": {
+          "morph_by": "object"
+        },
+        "duration": 0.7
+      },
+      "morph": {
+        "from": "13_modulos_cd",
+        "pairs": {
+          "avance": {
+            "from": "barra-avance",
+            "to": "barra-avance"
+          }
+        }
+      }
+    },
+    "15_confiabilidad": {
+      "groups": {
+        "titulo": {
+          "effects": [
+            {
+              "effect": "entrance_fade",
+              "duration": 0.5,
+              "order": 1,
+              "trigger": "after-previous"
+            }
+          ]
+        },
+        "kpis": {
+          "effects": [
+            {
+              "effect": "entrance_fly",
+              "effect_options": {
+                "direction": "right"
+              },
+              "duration": 0.6,
+              "order": 2,
+              "trigger": "after-previous"
+            }
+          ]
+        },
+        "captura": {
+          "effects": [
+            {
+              "effect": "entrance_zoom",
+              "duration": 0.5,
+              "order": 3,
+              "trigger": "after-previous"
+            }
+          ]
+        }
+      },
+      "transition": {
+        "effect": "fade",
+        "duration": 0.6
+      }
+    },
+    "16_otras_vistas": {
+      "groups": {
+        "titulo": {
+          "effects": [
+            {
+              "effect": "entrance_fade",
+              "duration": 0.5,
+              "order": 1,
+              "trigger": "after-previous"
+            }
+          ]
+        },
+        "v1": {
+          "effects": [
+            {
+              "effect": "entrance_zoom",
+              "duration": 0.5,
+              "order": 2,
+              "trigger": "after-previous"
+            }
+          ]
+        },
+        "v2": {
+          "effects": [
+            {
+              "effect": "entrance_zoom",
+              "duration": 0.5,
+              "order": 3,
+              "trigger": "after-previous"
+            }
+          ]
+        },
+        "v3": {
+          "effects": [
+            {
+              "effect": "entrance_zoom",
+              "duration": 0.5,
+              "order": 4,
+              "trigger": "after-previous"
+            }
+          ]
+        },
+        "v4": {
+          "effects": [
+            {
+              "effect": "entrance_zoom",
+              "duration": 0.5,
+              "order": 5,
+              "trigger": "after-previous"
+            }
+          ]
+        }
+      },
+      "transition": {
+        "effect": "morph",
+        "effect_options": {
+          "morph_by": "object"
+        },
+        "duration": 0.7
+      },
+      "morph": {
+        "from": "15_confiabilidad",
+        "pairs": {
+          "avance": {
+            "from": "barra-avance",
+            "to": "barra-avance"
+          }
+        }
+      }
+    },
+    "17_resultados": {
+      "groups": {
+        "titulo": {
+          "effects": [
+            {
+              "effect": "entrance_fade",
+              "duration": 0.5,
+              "order": 1,
+              "trigger": "after-previous"
+            }
+          ]
+        },
+        "pareto": {
+          "effects": [
+            {
+              "effect": "entrance_wipe",
+              "effect_options": {
+                "direction": "right"
+              },
+              "duration": 0.5,
+              "order": 2,
+              "trigger": "after-previous"
+            }
+          ]
+        },
+        "cumplimiento": {
+          "effects": [
+            {
+              "effect": "entrance_zoom",
+              "duration": 0.5,
+              "order": 3,
+              "trigger": "after-previous"
+            }
+          ]
+        },
+        "pocas-vitales": {
+          "effects": [
+            {
+              "effect": "entrance_fly",
+              "effect_options": {
+                "direction": "up"
+              },
+              "duration": 0.6,
+              "order": 4,
+              "trigger": "after-previous"
+            }
+          ]
+        }
+      },
+      "transition": {
+        "effect": "fade",
+        "duration": 0.6
+      }
+    },
+    "18_experiencia": {
+      "groups": {
+        "titulo": {
+          "effects": [
+            {
+              "effect": "entrance_fade",
+              "duration": 0.5,
+              "order": 1,
+              "trigger": "after-previous"
+            }
+          ]
+        },
+        "aporte": {
+          "effects": [
+            {
+              "effect": "entrance_fly",
+              "effect_options": {
+                "direction": "up"
+              },
+              "duration": 0.6,
+              "order": 2,
+              "trigger": "after-previous"
+            }
+          ]
+        },
+        "herramientas": {
+          "effects": [
+            {
+              "effect": "entrance_fly",
+              "effect_options": {
+                "direction": "up"
+              },
+              "duration": 0.6,
+              "order": 3,
+              "trigger": "after-previous"
+            }
+          ]
+        },
+        "facilidades": {
+          "effects": [
+            {
+              "effect": "entrance_fly",
+              "effect_options": {
+                "direction": "up"
+              },
+              "duration": 0.6,
+              "order": 4,
+              "trigger": "after-previous"
+            }
+          ]
+        },
+        "dificultades": {
+          "effects": [
+            {
+              "effect": "entrance_fly",
+              "effect_options": {
+                "direction": "up"
+              },
+              "duration": 0.6,
+              "order": 5,
+              "trigger": "after-previous"
+            }
+          ]
+        }
+      },
+      "transition": {
+        "effect": "fade",
+        "duration": 0.6
+      }
+    },
+    "19_conclusiones_recomendaciones": {
+      "groups": {
+        "titulo": {
+          "effects": [
+            {
+              "effect": "entrance_fade",
+              "duration": 0.5,
+              "order": 1,
+              "trigger": "after-previous"
+            }
+          ]
+        },
+        "conclusiones": {
+          "effects": [
+            {
+              "effect": "entrance_fly",
+              "effect_options": {
+                "direction": "right"
+              },
+              "duration": 0.6,
+              "order": 2,
+              "trigger": "after-previous"
+            }
+          ]
+        },
+        "recomendaciones": {
+          "effects": [
+            {
+              "effect": "entrance_fly",
+              "effect_options": {
+                "direction": "left"
+              },
+              "duration": 0.6,
+              "order": 3,
+              "trigger": "after-previous"
+            }
+          ]
+        }
+      },
+      "transition": {
+        "effect": "fade",
+        "duration": 0.6
+      }
+    },
+    "20_conclusion_general": {
+      "groups": {
+        "titulo": {
+          "effects": [
+            {
+              "effect": "entrance_fade",
+              "duration": 0.5,
+              "order": 1,
+              "trigger": "after-previous"
+            }
+          ]
+        },
+        "sintesis": {
+          "effects": [
+            {
+              "effect": "entrance_wipe",
+              "effect_options": {
+                "direction": "right"
+              },
+              "duration": 0.5,
+              "order": 2,
+              "trigger": "after-previous"
+            }
+          ]
+        },
+        "cadena": {
+          "effects": [
+            {
+              "effect": "entrance_fly",
+              "effect_options": {
+                "direction": "up"
+              },
+              "duration": 0.6,
+              "order": 3,
+              "trigger": "after-previous"
+            }
+          ]
+        }
+      },
+      "transition": {
+        "effect": "morph",
+        "effect_options": {
+          "morph_by": "object"
+        },
+        "duration": 0.7
+      },
+      "morph": {
+        "from": "19_conclusiones_recomendaciones",
+        "pairs": {
+          "avance": {
+            "from": "barra-avance",
+            "to": "barra-avance"
+          }
+        }
+      }
+    },
+    "21_cierre": {
+      "groups": {
+        "cierre-mensaje": {
+          "effects": [
+            {
+              "effect": "entrance_zoom",
+              "duration": 0.5,
+              "order": 1,
+              "trigger": "after-previous"
+            }
+          ]
+        },
+        "cierre-autor": {
+          "effects": [
+            {
+              "effect": "entrance_fade",
+              "duration": 0.5,
+              "order": 2,
+              "trigger": "after-previous"
+            }
+          ]
+        }
+      },
+      "transition": {
+        "effect": "fade",
+        "duration": 0.6
+      }
+    }
+  }
+}

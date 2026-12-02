@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" lang="es-VE" data-pptx-page-role="content" font-family="Segoe UI, Arial, sans-serif">
+  <defs>
+    <marker id="flechaC" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto">
+      <polygon points="0,0 10,5 0,10" fill="#1497C4"/>
+    </marker>
+  </defs>
+  <rect id="bg" data-pptx-role="background" x="0" y="0" width="1280" height="720" fill="#F4F7FA"/>
+  <g id="barra-avance" data-pptx-role="decoration" data-pptx-bounds="0 0 1219 10">
+    <rect x="0" y="0" width="1219" height="10" fill="#1497C4"/>
+  </g>
+  <g id="titulo" data-pptx-bounds="60 40 1160 90" font-weight="bold">
+    <text x="64" y="66" font-size="16" fill="#1497C4" letter-spacing="3">CONCLUSIÓN GENERAL</text>
+    <text x="64" y="112" font-size="40" fill="#0B2545">Una base para decidir</text>
+  </g>
+  <g id="sintesis" data-pptx-bounds="60 158 1160 180">
+    <rect x="60" y="162" width="1160" height="172" rx="14" fill="#0B2545"/>
+    <rect x="60" y="162" width="7" height="172" fill="#5BC8E8"/>
+    <text x="104" y="228" font-size="30" font-weight="bold" fill="#FFFFFF">La Supervisión de Refrigeración Industrial dispone hoy de una</text>
+    <text x="104" y="268" font-size="30" font-weight="bold" fill="#FFFFFF"><tspan fill="#5BC8E8">base ordenada</tspan> y de <tspan fill="#5BC8E8">indicadores objetivos</tspan> para medir el</text>
+    <text x="104" y="308" font-size="30" font-weight="bold" fill="#FFFFFF">mantenimiento de frío y respaldar sus decisiones.</text>
+  </g>
+  <g id="cadena" data-pptx-bounds="60 360 1160 230">
+    <text x="64" y="392" font-size="15" font-weight="bold" fill="#6B7A89" letter-spacing="2">EL CAMINO RECORRIDO</text>
+    <g id="arrows" stroke="#1497C4" stroke-width="3">
+      <line x1="320" y1="480" x2="420" y2="480" marker-end="url(#flechaC)"/>
+      <line x1="620" y1="480" x2="720" y2="480" marker-end="url(#flechaC)"/>
+      <line x1="920" y1="480" x2="1020" y2="480" marker-end="url(#flechaC)"/>
+    </g>
+    <g id="s1"><circle cx="230" cy="480" r="42" fill="#0B2545"/><use data-icon="tabler-filled/eye-table" x="206" y="456" width="48" height="48" fill="#5BC8E8"/><text x="230" y="556" font-size="20" font-weight="bold" fill="#0B2545" text-anchor="middle">Diagnóstico</text><text x="230" y="580" font-size="14" fill="#6B7A89" text-anchor="middle">Información dispersa</text></g>
+    <g id="s2"><circle cx="520" cy="480" r="42" fill="#0B2545"/><use data-icon="tabler-filled/list-check" x="496" y="456" width="48" height="48" fill="#5BC8E8"/><text x="520" y="556" font-size="20" font-weight="bold" fill="#0B2545" text-anchor="middle">Diseño</text><text x="520" y="580" font-size="14" fill="#6B7A89" text-anchor="middle">Inventario, plan e indicadores</text></g>
+    <g id="s3"><circle cx="820" cy="480" r="42" fill="#0B2545"/><use data-icon="tabler-filled/cloud" x="796" y="456" width="48" height="48" fill="#5BC8E8"/><text x="820" y="556" font-size="20" font-weight="bold" fill="#0B2545" text-anchor="middle">Herramienta</text><text x="820" y="580" font-size="14" fill="#6B7A89" text-anchor="middle">TPM FMO con datos reales</text></g>
+    <g id="s4"><circle cx="1120" cy="480" r="42" fill="#1497C4"/><use data-icon="tabler-filled/message" x="1096" y="456" width="48" height="48" fill="#FFFFFF"/><text x="1120" y="556" font-size="20" font-weight="bold" fill="#0B2545" text-anchor="middle">Socialización</text><text x="1120" y="580" font-size="14" fill="#6B7A89" text-anchor="middle">Recepción favorable</text></g>
+  </g>
+  <g id="pie" data-pptx-role="footer" data-pptx-bounds="60 676 1160 28" fill="#6B7A89" font-size="14">
+    <text x="64" y="696">Braian Moreno · Pasantía CVG Ferrominera Orinoco</text>
+    <text x="1216" y="696" font-weight="bold" text-anchor="end">20</text>
+  </g>
+</svg>
