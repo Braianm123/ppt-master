@@ -10,16 +10,32 @@
     <text x="72" y="122" font-size="34" font-weight="bold" fill="#2E3566">Cinco criterios para elegir los medios</text>
     <rect x="72" y="136" width="1136" height="2" fill="#6A7FC8" fill-opacity="0.35"/>
   </g>
-  <g id="lista" data-pptx-bounds="72 162 1136 408">
-    <rect x="72" y="166" width="1136" height="400" rx="14" fill="#FFFFFF" filter="url(#softShadow)"/>
-    <g id="c1"><circle cx="128" cy="216" r="24" fill="#8E9FD6"/><text x="128" y="224" font-size="20" font-weight="bold" fill="#FFFFFF" text-anchor="middle">1</text><text x="176" y="210" font-size="21" font-weight="bold" fill="#2E3566">Afinidad con el target</text><text x="176" y="236" font-size="16" fill="#3A3F55">El medio debe hablarle al público objetivo del evento, no al público general.</text></g>
-    <rect x="104" y="256" width="1072" height="1" fill="#2E3566" fill-opacity="0.1"/>
-    <g id="c2"><circle cx="128" cy="296" r="24" fill="#8E9FD6"/><text x="128" y="304" font-size="20" font-weight="bold" fill="#FFFFFF" text-anchor="middle">2</text><text x="176" y="290" font-size="21" font-weight="bold" fill="#2E3566">Alcance vs. segmentación</text><text x="176" y="316" font-size="16" fill="#3A3F55">Equilibrar llegar a muchos con llegar a los correctos; masivo o especializado.</text></g>
-    <rect x="104" y="336" width="1072" height="1" fill="#2E3566" fill-opacity="0.1"/>
-    <g id="c3"><circle cx="128" cy="376" r="24" fill="#8E9FD6"/><text x="128" y="384" font-size="20" font-weight="bold" fill="#FFFFFF" text-anchor="middle">3</text><text x="176" y="370" font-size="21" font-weight="bold" fill="#2E3566">Alcance geográfico</text><text x="176" y="396" font-size="16" fill="#3A3F55">Cobertura local, regional o nacional, según el tamaño y el carácter del evento.</text></g>
-    <rect x="104" y="416" width="1072" height="1" fill="#2E3566" fill-opacity="0.1"/>
-    <g id="c4"><circle cx="128" cy="456" r="24" fill="#8E9FD6"/><text x="128" y="464" font-size="20" font-weight="bold" fill="#FFFFFF" text-anchor="middle">4</text><text x="176" y="450" font-size="21" font-weight="bold" fill="#2E3566">Valor noticiable y línea editorial</text><text x="176" y="476" font-size="16" fill="#3A3F55">Que el evento encaje con el medio y tenga interés real como noticia.</text></g>
-    <rect x="104" y="496" width="1072" height="1" fill="#2E3566" fill-opacity="0.1"/>
-    <g id="c5"><circle cx="128" cy="536" r="24" fill="#2E3566"/><text x="128" y="544" font-size="20" font-weight="bold" fill="#FFFFFF" text-anchor="middle">5</text><text x="176" y="530" font-size="21" font-weight="bold" fill="#2E3566">Costo, presupuesto y retorno (ROI)</text><text x="176" y="552" font-size="16" fill="#3A3F55">Relación entre la inversión y los resultados: optimizar el presupuesto.</text></g>
+  <g id="lista" data-pptx-bounds="72 162 700 408">
+    <rect x="72" y="166" width="700" height="400" rx="14" fill="#FFFFFF" filter="url(#softShadow)"/>
+    <g id="c1"><circle cx="128" cy="216" r="24" fill="#8E9FD6"/><text x="128" y="224" font-size="20" font-weight="bold" fill="#FFFFFF" text-anchor="middle">1</text><text x="176" y="210" font-size="21" font-weight="bold" fill="#2E3566">Afinidad con el target</text><text x="176" y="236" font-size="16" fill="#3A3F55">Hablarle al público objetivo, no al general.</text></g>
+    <rect x="104" y="256" width="636" height="1" fill="#2E3566" fill-opacity="0.1"/>
+    <g id="c2"><circle cx="128" cy="296" r="24" fill="#8E9FD6"/><text x="128" y="304" font-size="20" font-weight="bold" fill="#FFFFFF" text-anchor="middle">2</text><text x="176" y="290" font-size="21" font-weight="bold" fill="#2E3566">Alcance vs. segmentación</text><text x="176" y="316" font-size="16" fill="#3A3F55">Equilibrar la masividad con la precisión.</text></g>
+    <rect x="104" y="336" width="636" height="1" fill="#2E3566" fill-opacity="0.1"/>
+    <g id="c3"><circle cx="128" cy="376" r="24" fill="#8E9FD6"/><text x="128" y="384" font-size="20" font-weight="bold" fill="#FFFFFF" text-anchor="middle">3</text><text x="176" y="370" font-size="21" font-weight="bold" fill="#2E3566">Alcance geográfico</text><text x="176" y="396" font-size="16" fill="#3A3F55">Local, regional o nacional según el evento.</text></g>
+    <rect x="104" y="416" width="636" height="1" fill="#2E3566" fill-opacity="0.1"/>
+    <g id="c4"><circle cx="128" cy="456" r="24" fill="#8E9FD6"/><text x="128" y="464" font-size="20" font-weight="bold" fill="#FFFFFF" text-anchor="middle">4</text><text x="176" y="450" font-size="21" font-weight="bold" fill="#2E3566">Valor noticiable y línea editorial</text><text x="176" y="476" font-size="16" fill="#3A3F55">Que el evento encaje con el medio y sea noticia.</text></g>
+    <rect x="104" y="496" width="636" height="1" fill="#2E3566" fill-opacity="0.1"/>
+    <g id="c5"><circle cx="128" cy="536" r="24" fill="#2E3566"/><text x="128" y="544" font-size="20" font-weight="bold" fill="#FFFFFF" text-anchor="middle">5</text><text x="176" y="530" font-size="21" font-weight="bold" fill="#2E3566">Costo, presupuesto y retorno (ROI)</text><text x="176" y="556" font-size="16" fill="#3A3F55">Relación entre la inversión y los resultados.</text></g>
+  </g>
+  <g id="diana" data-pptx-bounds="796 162 412 408">
+    <rect x="796" y="166" width="412" height="400" rx="14" fill="#EEF1FB" filter="url(#softShadow)"/>
+    <text x="1002" y="208" font-size="17" font-weight="bold" fill="#2E3566" text-anchor="middle">El medio correcto,</text>
+    <text x="1002" y="230" font-size="17" font-weight="bold" fill="#2E3566" text-anchor="middle">al público correcto</text>
+    <circle cx="1002" cy="396" r="118" fill="#C7D2F0"/>
+    <circle cx="1002" cy="396" r="90" fill="#FFFFFF"/>
+    <circle cx="1002" cy="396" r="62" fill="#8E9FD6"/>
+    <circle cx="1002" cy="396" r="34" fill="#FFFFFF"/>
+    <circle cx="1002" cy="396" r="13" fill="#8A6E78"/>
+    <path d="M1118 300 L1012 388" stroke="#2E3566" stroke-width="6" stroke-linecap="round"/>
+    <path d="M1012 388 l22 -4 l-6 -16 z" fill="#8A6E78"/>
+    <path d="M1118 300 l14 -14 M1118 300 l18 -6 M1118 300 l6 -18" stroke="#6A7FC8" stroke-width="4" stroke-linecap="round"/>
+    <circle cx="892" cy="300" r="22" fill="#FFFFFF" stroke="#C7D2F0"/><use data-icon="tabler-filled/world" x="878" y="286" width="28" height="28" fill="#6A7FC8"/>
+    <circle cx="1118" cy="470" r="22" fill="#FFFFFF" stroke="#C7D2F0"/><use data-icon="tabler-filled/message" x="1104" y="456" width="28" height="28" fill="#6A7FC8"/>
+    <circle cx="888" cy="476" r="22" fill="#FFFFFF" stroke="#C7D2F0"/><use data-icon="tabler-filled/chart-pie" x="874" y="462" width="28" height="28" fill="#8A6E78"/>
   </g>
 </svg>

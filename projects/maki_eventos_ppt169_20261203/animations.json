@@ -317,6 +317,16 @@
               "trigger": "after-previous"
             }
           ]
+        },
+        "diana": {
+          "effects": [
+            {
+              "effect": "entrance_zoom",
+              "duration": 0.5,
+              "order": 3,
+              "trigger": "after-previous"
+            }
+          ]
         }
       },
       "transition": {
@@ -345,6 +355,16 @@
               },
               "duration": 0.6,
               "order": 2,
+              "trigger": "after-previous"
+            }
+          ]
+        },
+        "lupa": {
+          "effects": [
+            {
+              "effect": "entrance_zoom",
+              "duration": 0.5,
+              "order": 3,
               "trigger": "after-previous"
             }
           ]
@@ -546,11 +566,8 @@
         "nota": {
           "effects": [
             {
-              "effect": "entrance_fly",
-              "effect_options": {
-                "direction": "up"
-              },
-              "duration": 0.6,
+              "effect": "entrance_fade",
+              "duration": 0.5,
               "order": 2,
               "trigger": "after-previous"
             }
@@ -623,6 +640,16 @@
               },
               "duration": 0.6,
               "order": 2,
+              "trigger": "after-previous"
+            }
+          ]
+        },
+        "voces": {
+          "effects": [
+            {
+              "effect": "entrance_zoom",
+              "duration": 0.5,
+              "order": 3,
               "trigger": "after-previous"
             }
           ]
