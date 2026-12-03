@@ -4,44 +4,44 @@
       <feDropShadow dx="0" dy="5" stdDeviation="7" flood-color="#2E3566" flood-opacity="0.12" />
     </filter>
   </defs>
-  <image id="bg" data-pptx-role="background" href="../images/bg_content.jpg" x="0" y="0" width="1280" height="720" preserveAspectRatio="none" />
+  <rect id="bg" data-pptx-role="background" x="0" y="0" width="1280" height="720" fill="#FFFFFF"/>
   <g id="encabezado" data-pptx-bounds="72 56 1136 90">
     <text x="72" y="82" font-size="15" font-weight="bold" fill="#6A7FC8" letter-spacing="2">INTRODUCCIÓN</text>
     <text x="72" y="122" font-size="34" font-weight="bold" fill="#2E3566">La promoción y los medios en los eventos</text>
     <rect x="72" y="136" width="1136" height="2" fill="#6A7FC8" fill-opacity="0.35" />
   </g>
   <g id="intro" data-pptx-bounds="72 158 1136 110">
-    <rect x="72" y="162" width="1136" height="100" rx="12" fill="#FFFFFF" filter="url(#softShadow)" />
-    <text x="100" y="200" font-size="18" fill="#3A3F55">La promoción y la gestión de medios se estructuran en un <tspan font-weight="bold" fill="#2E3566">plan integral de tres fases</tspan> que combina</text>
-    <text x="100" y="228" font-size="18" fill="#3A3F55">canales digitales, tradicionales y relaciones públicas para maximizar la <tspan font-weight="bold" fill="#2E3566">asistencia, el alcance y el ROI</tspan>,</text>
-    <text x="100" y="250" font-size="16" fill="#5A6088">dentro de la planificación estratégica contemporánea conocida como <tspan font-style="italic">modelo PESO</tspan>.</text>
+    <rect x="72" y="162" width="1136" height="100" rx="12" fill="#FFFFFF" stroke="#E4E8F3" stroke-width="1" filter="url(#softShadow)" />
+    <text x="100" y="200" font-size="18" fill="#262B3D">La promoción y la gestión de medios se estructuran en un <tspan font-weight="bold" fill="#2E3566">plan integral de tres fases</tspan> que combina</text>
+    <text x="100" y="228" font-size="18" fill="#262B3D">canales digitales, tradicionales y relaciones públicas para maximizar la <tspan font-weight="bold" fill="#2E3566">asistencia, el alcance y el ROI</tspan>,</text>
+    <text x="100" y="250" font-size="16" fill="#434A6B">dentro de la planificación estratégica contemporánea conocida como <tspan font-style="italic">modelo PESO</tspan>.</text>
   </g>
   <g id="fase1" data-pptx-bounds="72 286 360 280">
-    <rect x="72" y="290" width="360" height="272" rx="14" fill="#FFFFFF" filter="url(#softShadow)" />
+    <rect x="72" y="290" width="360" height="272" rx="14" fill="#FFFFFF" stroke="#E4E8F3" stroke-width="1" filter="url(#softShadow)" />
     <rect x="72" y="290" width="360" height="8" rx="4" fill="#8E9FD6" />
     <circle cx="132" cy="360" r="34" fill="#E6EAF8" />
     <use data-icon="tabler-filled/world" x="110" y="338" width="44" height="44" fill="#6A7FC8" />
     <text x="192" y="352" font-size="24" font-weight="bold" fill="#2E3566">Pre-evento</text>
     <text x="192" y="378" font-size="15" fill="#6A7FC8">Antes de la ejecución</text>
-    <text x="104" y="432" font-size="17" fill="#3A3F55">Expectativa y captación:<tspan x="104" dy="25">campañas, prensa y</tspan><tspan x="104" dy="25">venta de entradas.</tspan></text>
+    <text x="104" y="432" font-size="17" fill="#262B3D">Expectativa y captación:<tspan x="104" dy="25">campañas, prensa y</tspan><tspan x="104" dy="25">venta de entradas.</tspan></text>
   </g>
   <g id="fase2" data-pptx-bounds="460 286 360 280">
-    <rect x="460" y="290" width="360" height="272" rx="14" fill="#FFFFFF" filter="url(#softShadow)" />
+    <rect x="460" y="290" width="360" height="272" rx="14" fill="#FFFFFF" stroke="#E4E8F3" stroke-width="1" filter="url(#softShadow)" />
     <rect x="460" y="290" width="360" height="8" rx="4" fill="#6A7FC8" />
     <circle cx="520" cy="360" r="34" fill="#E6EAF8" />
     <use data-icon="tabler-filled/device-tv" x="498" y="338" width="44" height="44" fill="#6A7FC8" />
     <text x="580" y="352" font-size="24" font-weight="bold" fill="#2E3566">Durante</text>
     <text x="580" y="378" font-size="15" fill="#6A7FC8">En la ejecución</text>
-    <text x="492" y="432" font-size="17" fill="#3A3F55">Cobertura en vivo:<tspan x="492" dy="25">redes, transmisión y</tspan><tspan x="492" dy="25">relaciones con prensa.</tspan></text>
+    <text x="492" y="432" font-size="17" fill="#262B3D">Cobertura en vivo:<tspan x="492" dy="25">redes, transmisión y</tspan><tspan x="492" dy="25">relaciones con prensa.</tspan></text>
   </g>
   <g id="fase3" data-pptx-bounds="848 286 360 280">
-    <rect x="848" y="290" width="360" height="272" rx="14" fill="#FFFFFF" filter="url(#softShadow)" />
+    <rect x="848" y="290" width="360" height="272" rx="14" fill="#FFFFFF" stroke="#E4E8F3" stroke-width="1" filter="url(#softShadow)" />
     <rect x="848" y="290" width="360" height="8" rx="4" fill="#8A6E78" />
     <circle cx="908" cy="360" r="34" fill="#EFE7EA" />
     <use data-icon="tabler-filled/star" x="886" y="338" width="44" height="44" fill="#8A6E78" />
     <text x="968" y="352" font-size="24" font-weight="bold" fill="#2E3566">Post-evento</text>
     <text x="968" y="378" font-size="15" fill="#8A6E78">Después de la ejecución</text>
-    <text x="880" y="432" font-size="17" fill="#3A3F55">Difusión de memorias,<tspan x="880" dy="25">evaluación y retorno</tspan><tspan x="880" dy="25">de la inversión.</tspan></text>
+    <text x="880" y="432" font-size="17" fill="#262B3D">Difusión de memorias,<tspan x="880" dy="25">evaluación y retorno</tspan><tspan x="880" dy="25">de la inversión.</tspan></text>
   </g>
   <g id="flujo" data-pptx-role="decoration" data-pptx-bounds="432 410 416 36" fill="none" stroke="#8E9FD6" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
     <path d="M436 414 L452 426 L436 438" />

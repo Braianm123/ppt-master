@@ -4,34 +4,34 @@
       <feDropShadow dx="0" dy="5" stdDeviation="7" flood-color="#2E3566" flood-opacity="0.12"/>
     </filter>
   </defs>
-  <image id="bg" data-pptx-role="background" href="../images/bg_content.jpg" x="0" y="0" width="1280" height="720" preserveAspectRatio="none"/>
+  <rect id="bg" data-pptx-role="background" x="0" y="0" width="1280" height="720" fill="#FFFFFF"/>
   <g id="encabezado" data-pptx-bounds="72 56 1136 90">
     <text x="72" y="82" font-size="15" font-weight="bold" fill="#6A7FC8" letter-spacing="2">HERRAMIENTAS DE DIFUSIÓN · 2 DE 2</text>
     <text x="72" y="122" font-size="34" font-weight="bold" fill="#2E3566">Difusión digital y conversión</text>
     <rect x="72" y="136" width="1136" height="2" fill="#6A7FC8" fill-opacity="0.35"/>
   </g>
   <g id="h1" data-pptx-bounds="72 170 360 380">
-    <rect x="72" y="174" width="360" height="372" rx="14" fill="#FFFFFF" filter="url(#softShadow)"/>
+    <rect x="72" y="174" width="360" height="372" rx="14" fill="#FFFFFF" stroke="#E4E8F3" stroke-width="1" filter="url(#softShadow)"/>
     <rect x="72" y="174" width="360" height="8" rx="4" fill="#8E9FD6"/>
     <circle cx="132" cy="246" r="34" fill="#E6EAF8"/><use data-icon="tabler-filled/mail" x="110" y="224" width="44" height="44" fill="#6A7FC8"/>
     <text x="192" y="242" font-size="22" font-weight="bold" fill="#2E3566">Email y CRM</text>
     <text x="192" y="268" font-size="15" fill="#6A7FC8">Owned / Shared</text>
-    <text x="104" y="332" font-size="17" fill="#3A3F55">Envíos segmentados y<tspan x="104" dy="26">gestión de la relación con</tspan><tspan x="104" dy="26">el público; recordatorios</tspan><tspan x="104" dy="26">y seguimiento de inscritos.</tspan></text>
+    <text x="104" y="332" font-size="17" fill="#262B3D">Envíos segmentados y<tspan x="104" dy="26">gestión de la relación con</tspan><tspan x="104" dy="26">el público; recordatorios</tspan><tspan x="104" dy="26">y seguimiento de inscritos.</tspan></text>
   </g>
   <g id="h2" data-pptx-bounds="460 170 360 380">
-    <rect x="460" y="174" width="360" height="372" rx="14" fill="#FFFFFF" filter="url(#softShadow)"/>
+    <rect x="460" y="174" width="360" height="372" rx="14" fill="#FFFFFF" stroke="#E4E8F3" stroke-width="1" filter="url(#softShadow)"/>
     <rect x="460" y="174" width="360" height="8" rx="4" fill="#6A7FC8"/>
     <circle cx="520" cy="246" r="34" fill="#E6EAF8"/><use data-icon="tabler-filled/ticket" x="498" y="224" width="44" height="44" fill="#6A7FC8"/>
     <text x="580" y="242" font-size="22" font-weight="bold" fill="#2E3566">Ticketing</text>
     <text x="580" y="268" font-size="15" fill="#6A7FC8">Venta y control</text>
-    <text x="492" y="332" font-size="17" fill="#3A3F55">Plataformas de venta y<tspan x="492" dy="26">control de entradas que</tspan><tspan x="492" dy="26">aportan datos de inscritos,</tspan><tspan x="492" dy="26">asistencia y conversión.</tspan></text>
+    <text x="492" y="332" font-size="17" fill="#262B3D">Plataformas de venta y<tspan x="492" dy="26">control de entradas que</tspan><tspan x="492" dy="26">aportan datos de inscritos,</tspan><tspan x="492" dy="26">asistencia y conversión.</tspan></text>
   </g>
   <g id="h3" data-pptx-bounds="848 170 360 380">
-    <rect x="848" y="174" width="360" height="372" rx="14" fill="#FFFFFF" filter="url(#softShadow)"/>
+    <rect x="848" y="174" width="360" height="372" rx="14" fill="#FFFFFF" stroke="#E4E8F3" stroke-width="1" filter="url(#softShadow)"/>
     <rect x="848" y="174" width="360" height="8" rx="4" fill="#8A6E78"/>
     <circle cx="908" cy="246" r="34" fill="#EFE7EA"/><use data-icon="tabler-filled/calendar" x="886" y="224" width="44" height="44" fill="#8A6E78"/>
-    <text x="968" y="242" font-size="22" font-weight="bold" fill="#2E3566">Gestores de</text>
-    <text x="968" y="268" font-size="15" fill="#8A6E78">y programación</text>
-    <text x="880" y="332" font-size="17" fill="#3A3F55">Calendario de publicaciones,<tspan x="880" dy="26">programación visual y diseño</tspan><tspan x="880" dy="26">de las piezas para cada</tspan><tspan x="880" dy="26">canal y fase del evento.</tspan></text>
+    <text x="968" y="242" font-size="22" font-weight="bold" fill="#2E3566">Contenido y</text>
+    <text x="968" y="268" font-size="15" fill="#8A6E78">programación visual</text>
+    <text x="880" y="332" font-size="17" fill="#262B3D">Calendario de publicaciones,<tspan x="880" dy="26">programación visual y diseño</tspan><tspan x="880" dy="26">de las piezas para cada</tspan><tspan x="880" dy="26">canal y fase del evento.</tspan></text>
   </g>
 </svg>

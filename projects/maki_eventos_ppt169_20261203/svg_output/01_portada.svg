@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" lang="es-VE" data-pptx-page-role="cover" font-family="Georgia, 'Times New Roman', serif">
-  <image id="bg" data-pptx-role="background" href="../images/bg_cover.jpg" x="0" y="0" width="1280" height="720" preserveAspectRatio="none" />
+  <rect id="bg" data-pptx-role="background" x="0" y="0" width="1280" height="720" fill="#FFFFFF"/>
   <g id="institucion" data-pptx-bounds="72 44 1136 190">
     <image href="../images/logo_udo.jpg" x="596" y="44" width="88" height="88" preserveAspectRatio="xMidYMid meet" />
     <g font-size="16" fill="#2E3566" text-anchor="middle">
@@ -23,6 +23,6 @@
     </g>
   </g>
   <g id="fecha" data-pptx-bounds="440 626 400 40">
-    <text x="640" y="652" font-size="16" fill="#5A6088" text-anchor="middle">Ciudad Guayana · Diciembre de 2026</text>
+    <text x="640" y="652" font-size="16" fill="#434A6B" text-anchor="middle">Ciudad Guayana · Diciembre de 2026</text>
   </g>
 </svg>

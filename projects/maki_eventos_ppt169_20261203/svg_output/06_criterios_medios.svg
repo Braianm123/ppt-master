@@ -4,26 +4,26 @@
       <feDropShadow dx="0" dy="5" stdDeviation="7" flood-color="#2E3566" flood-opacity="0.12"/>
     </filter>
   </defs>
-  <image id="bg" data-pptx-role="background" href="../images/bg_content.jpg" x="0" y="0" width="1280" height="720" preserveAspectRatio="none"/>
+  <rect id="bg" data-pptx-role="background" x="0" y="0" width="1280" height="720" fill="#FFFFFF"/>
   <g id="encabezado" data-pptx-bounds="72 56 1136 90">
     <text x="72" y="82" font-size="15" font-weight="bold" fill="#6A7FC8" letter-spacing="2">PROCESO TÉCNICO DE EVALUACIÓN</text>
     <text x="72" y="122" font-size="34" font-weight="bold" fill="#2E3566">Cinco criterios para elegir los medios</text>
     <rect x="72" y="136" width="1136" height="2" fill="#6A7FC8" fill-opacity="0.35"/>
   </g>
   <g id="lista" data-pptx-bounds="72 162 700 408">
-    <rect x="72" y="166" width="700" height="400" rx="14" fill="#FFFFFF" filter="url(#softShadow)"/>
-    <g id="c1"><circle cx="128" cy="216" r="24" fill="#8E9FD6"/><text x="128" y="224" font-size="20" font-weight="bold" fill="#FFFFFF" text-anchor="middle">1</text><text x="176" y="210" font-size="21" font-weight="bold" fill="#2E3566">Afinidad con el target</text><text x="176" y="236" font-size="16" fill="#3A3F55">Hablarle al público objetivo, no al general.</text></g>
+    <rect x="72" y="166" width="700" height="400" rx="14" fill="#FFFFFF" stroke="#E4E8F3" stroke-width="1" filter="url(#softShadow)"/>
+    <g id="c1"><circle cx="128" cy="216" r="24" fill="#8E9FD6"/><text x="128" y="224" font-size="20" font-weight="bold" fill="#FFFFFF" text-anchor="middle">1</text><text x="176" y="210" font-size="21" font-weight="bold" fill="#2E3566">Afinidad con el target</text><text x="176" y="236" font-size="16" fill="#262B3D">Hablarle al público objetivo, no al general.</text></g>
     <rect x="104" y="256" width="636" height="1" fill="#2E3566" fill-opacity="0.1"/>
-    <g id="c2"><circle cx="128" cy="296" r="24" fill="#8E9FD6"/><text x="128" y="304" font-size="20" font-weight="bold" fill="#FFFFFF" text-anchor="middle">2</text><text x="176" y="290" font-size="21" font-weight="bold" fill="#2E3566">Alcance vs. segmentación</text><text x="176" y="316" font-size="16" fill="#3A3F55">Equilibrar la masividad con la precisión.</text></g>
+    <g id="c2"><circle cx="128" cy="296" r="24" fill="#8E9FD6"/><text x="128" y="304" font-size="20" font-weight="bold" fill="#FFFFFF" text-anchor="middle">2</text><text x="176" y="290" font-size="21" font-weight="bold" fill="#2E3566">Alcance vs. segmentación</text><text x="176" y="316" font-size="16" fill="#262B3D">Equilibrar la masividad con la precisión.</text></g>
     <rect x="104" y="336" width="636" height="1" fill="#2E3566" fill-opacity="0.1"/>
-    <g id="c3"><circle cx="128" cy="376" r="24" fill="#8E9FD6"/><text x="128" y="384" font-size="20" font-weight="bold" fill="#FFFFFF" text-anchor="middle">3</text><text x="176" y="370" font-size="21" font-weight="bold" fill="#2E3566">Alcance geográfico</text><text x="176" y="396" font-size="16" fill="#3A3F55">Local, regional o nacional según el evento.</text></g>
+    <g id="c3"><circle cx="128" cy="376" r="24" fill="#8E9FD6"/><text x="128" y="384" font-size="20" font-weight="bold" fill="#FFFFFF" text-anchor="middle">3</text><text x="176" y="370" font-size="21" font-weight="bold" fill="#2E3566">Alcance geográfico</text><text x="176" y="396" font-size="16" fill="#262B3D">Local, regional o nacional según el evento.</text></g>
     <rect x="104" y="416" width="636" height="1" fill="#2E3566" fill-opacity="0.1"/>
-    <g id="c4"><circle cx="128" cy="456" r="24" fill="#8E9FD6"/><text x="128" y="464" font-size="20" font-weight="bold" fill="#FFFFFF" text-anchor="middle">4</text><text x="176" y="450" font-size="21" font-weight="bold" fill="#2E3566">Valor noticiable y línea editorial</text><text x="176" y="476" font-size="16" fill="#3A3F55">Que el evento encaje con el medio y sea noticia.</text></g>
+    <g id="c4"><circle cx="128" cy="456" r="24" fill="#8E9FD6"/><text x="128" y="464" font-size="20" font-weight="bold" fill="#FFFFFF" text-anchor="middle">4</text><text x="176" y="450" font-size="21" font-weight="bold" fill="#2E3566">Valor noticiable y línea editorial</text><text x="176" y="476" font-size="16" fill="#262B3D">Que el evento encaje con el medio y sea noticia.</text></g>
     <rect x="104" y="496" width="636" height="1" fill="#2E3566" fill-opacity="0.1"/>
-    <g id="c5"><circle cx="128" cy="536" r="24" fill="#2E3566"/><text x="128" y="544" font-size="20" font-weight="bold" fill="#FFFFFF" text-anchor="middle">5</text><text x="176" y="530" font-size="21" font-weight="bold" fill="#2E3566">Costo, presupuesto y retorno (ROI)</text><text x="176" y="556" font-size="16" fill="#3A3F55">Relación entre la inversión y los resultados.</text></g>
+    <g id="c5"><circle cx="128" cy="536" r="24" fill="#2E3566"/><text x="128" y="544" font-size="20" font-weight="bold" fill="#FFFFFF" text-anchor="middle">5</text><text x="176" y="530" font-size="21" font-weight="bold" fill="#2E3566">Costo, presupuesto y retorno (ROI)</text><text x="176" y="556" font-size="16" fill="#262B3D">Relación entre la inversión y los resultados.</text></g>
   </g>
   <g id="diana" data-pptx-bounds="796 162 412 408">
-    <rect x="796" y="166" width="412" height="400" rx="14" fill="#EEF1FB" filter="url(#softShadow)"/>
+    <rect x="796" y="166" width="412" height="400" rx="14" fill="#EEF1FB" stroke="#DADFF2" stroke-width="1" filter="url(#softShadow)"/>
     <text x="1002" y="208" font-size="17" font-weight="bold" fill="#2E3566" text-anchor="middle">El medio correcto,</text>
     <text x="1002" y="230" font-size="17" font-weight="bold" fill="#2E3566" text-anchor="middle">al público correcto</text>
     <circle cx="1002" cy="396" r="118" fill="#C7D2F0"/>

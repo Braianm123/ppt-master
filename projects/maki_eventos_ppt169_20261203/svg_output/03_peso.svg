@@ -4,42 +4,42 @@
       <feDropShadow dx="0" dy="5" stdDeviation="7" flood-color="#2E3566" flood-opacity="0.12"/>
     </filter>
   </defs>
-  <image id="bg" data-pptx-role="background" href="../images/bg_content.jpg" x="0" y="0" width="1280" height="720" preserveAspectRatio="none"/>
+  <rect id="bg" data-pptx-role="background" x="0" y="0" width="1280" height="720" fill="#FFFFFF"/>
   <g id="encabezado" data-pptx-bounds="72 56 1136 90">
     <text x="72" y="82" font-size="15" font-weight="bold" fill="#6A7FC8" letter-spacing="2">CANALES Y MEDIOS DE COMUNICACIÓN</text>
     <text x="72" y="122" font-size="34" font-weight="bold" fill="#2E3566">El modelo PESO: cuatro tipos de medios</text>
     <rect x="72" y="136" width="1136" height="2" fill="#6A7FC8" fill-opacity="0.35"/>
   </g>
   <g id="m1" data-pptx-bounds="72 162 268 410">
-    <rect x="72" y="166" width="268" height="404" rx="14" fill="#FFFFFF" filter="url(#softShadow)"/>
+    <rect x="72" y="166" width="268" height="404" rx="14" fill="#FFFFFF" stroke="#E4E8F3" stroke-width="1" filter="url(#softShadow)"/>
     <rect x="72" y="166" width="268" height="70" rx="14" fill="#8E9FD6"/><rect x="72" y="200" width="268" height="36" fill="#8E9FD6"/>
     <text x="206" y="210" font-size="22" font-weight="bold" fill="#FFFFFF" text-anchor="middle">Propios</text>
     <text x="206" y="258" font-size="14" font-style="italic" fill="#6A7FC8" text-anchor="middle">Owned Media</text>
     <circle cx="206" cy="312" r="34" fill="#E6EAF8"/><use data-icon="tabler-filled/world" x="184" y="290" width="44" height="44" fill="#6A7FC8"/>
-    <text x="100" y="384" font-size="16" fill="#3A3F55">Canales que la<tspan x="100" dy="24">organización controla:</tspan><tspan x="100" dy="24">web, app, boletín y</tspan><tspan x="100" dy="24">redes propias.</tspan></text>
+    <text x="100" y="384" font-size="16" fill="#262B3D">Canales que la<tspan x="100" dy="24">organización controla:</tspan><tspan x="100" dy="24">web, app, boletín y</tspan><tspan x="100" dy="24">redes propias.</tspan></text>
   </g>
   <g id="m2" data-pptx-bounds="356 162 268 410">
-    <rect x="356" y="166" width="268" height="404" rx="14" fill="#FFFFFF" filter="url(#softShadow)"/>
+    <rect x="356" y="166" width="268" height="404" rx="14" fill="#FFFFFF" stroke="#E4E8F3" stroke-width="1" filter="url(#softShadow)"/>
     <rect x="356" y="166" width="268" height="70" rx="14" fill="#6A7FC8"/><rect x="356" y="200" width="268" height="36" fill="#6A7FC8"/>
     <text x="490" y="210" font-size="22" font-weight="bold" fill="#FFFFFF" text-anchor="middle">Ganados</text>
     <text x="490" y="258" font-size="14" font-style="italic" fill="#6A7FC8" text-anchor="middle">Earned Media</text>
     <circle cx="490" cy="312" r="34" fill="#E6EAF8"/><use data-icon="tabler-filled/star" x="468" y="290" width="44" height="44" fill="#6A7FC8"/>
-    <text x="384" y="384" font-size="16" fill="#3A3F55">Cobertura y menciones<tspan x="384" dy="24">logradas sin pagar:</tspan><tspan x="384" dy="24">prensa, reseñas y</tspan><tspan x="384" dy="24">boca a boca.</tspan></text>
+    <text x="384" y="384" font-size="16" fill="#262B3D">Cobertura y menciones<tspan x="384" dy="24">logradas sin pagar:</tspan><tspan x="384" dy="24">prensa, reseñas y</tspan><tspan x="384" dy="24">boca a boca.</tspan></text>
   </g>
   <g id="m3" data-pptx-bounds="640 162 268 410">
-    <rect x="640" y="166" width="268" height="404" rx="14" fill="#FFFFFF" filter="url(#softShadow)"/>
+    <rect x="640" y="166" width="268" height="404" rx="14" fill="#FFFFFF" stroke="#E4E8F3" stroke-width="1" filter="url(#softShadow)"/>
     <rect x="640" y="166" width="268" height="70" rx="14" fill="#8A6E78"/><rect x="640" y="200" width="268" height="36" fill="#8A6E78"/>
     <text x="774" y="210" font-size="22" font-weight="bold" fill="#FFFFFF" text-anchor="middle">Compartidos</text>
     <text x="774" y="258" font-size="14" font-style="italic" fill="#8A6E78" text-anchor="middle">Shared Media</text>
     <circle cx="774" cy="312" r="34" fill="#EFE7EA"/><use data-icon="tabler-filled/message" x="752" y="290" width="44" height="44" fill="#8A6E78"/>
-    <text x="668" y="384" font-size="16" fill="#3A3F55">Interacción en redes<tspan x="668" dy="24">y comunidad: shares,</tspan><tspan x="668" dy="24">comentarios y</tspan><tspan x="668" dy="24">contenido de usuarios.</tspan></text>
+    <text x="668" y="384" font-size="16" fill="#262B3D">Interacción en redes<tspan x="668" dy="24">y comunidad: shares,</tspan><tspan x="668" dy="24">comentarios y</tspan><tspan x="668" dy="24">contenido de usuarios.</tspan></text>
   </g>
   <g id="m4" data-pptx-bounds="924 162 284 410">
-    <rect x="924" y="166" width="284" height="404" rx="14" fill="#FFFFFF" filter="url(#softShadow)"/>
+    <rect x="924" y="166" width="284" height="404" rx="14" fill="#FFFFFF" stroke="#E4E8F3" stroke-width="1" filter="url(#softShadow)"/>
     <rect x="924" y="166" width="284" height="70" rx="14" fill="#2E3566"/><rect x="924" y="200" width="284" height="36" fill="#2E3566"/>
     <text x="1066" y="210" font-size="22" font-weight="bold" fill="#FFFFFF" text-anchor="middle">Pagados</text>
     <text x="1066" y="258" font-size="14" font-style="italic" fill="#6A7FC8" text-anchor="middle">Paid Media</text>
     <circle cx="1066" cy="312" r="34" fill="#E6EAF8"/><use data-icon="tabler-filled/device-tv" x="1044" y="290" width="44" height="44" fill="#2E3566"/>
-    <text x="952" y="384" font-size="16" fill="#3A3F55">Espacios comprados:<tspan x="952" dy="24">publicidad, anuncios</tspan><tspan x="952" dy="24">en redes y acuerdos</tspan><tspan x="952" dy="24">con influencers.</tspan></text>
+    <text x="952" y="384" font-size="16" fill="#262B3D">Espacios comprados:<tspan x="952" dy="24">publicidad, anuncios</tspan><tspan x="952" dy="24">en redes y acuerdos</tspan><tspan x="952" dy="24">con influencers.</tspan></text>
   </g>
 </svg>

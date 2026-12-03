@@ -4,22 +4,22 @@
       <feDropShadow dx="0" dy="5" stdDeviation="7" flood-color="#2E3566" flood-opacity="0.12"/>
     </filter>
   </defs>
-  <image id="bg" data-pptx-role="background" href="../images/bg_content.jpg" x="0" y="0" width="1280" height="720" preserveAspectRatio="none"/>
+  <rect id="bg" data-pptx-role="background" x="0" y="0" width="1280" height="720" fill="#FFFFFF"/>
   <g id="encabezado" data-pptx-bounds="72 56 1136 90">
     <text x="72" y="82" font-size="15" font-weight="bold" fill="#6A7FC8" letter-spacing="2">INSTRUMENTOS · 1 DE 2</text>
     <text x="72" y="122" font-size="34" font-weight="bold" fill="#2E3566">Evaluación cuantitativa</text>
     <rect x="72" y="136" width="1136" height="2" fill="#6A7FC8" fill-opacity="0.35"/>
   </g>
   <g id="nota" data-pptx-bounds="72 148 1136 32">
-    <text x="72" y="172" font-size="16" font-style="italic" fill="#5A6088">Miden, cuentan y calculan datos numéricos: asistencia, rendimiento y retorno.</text>
+    <text x="72" y="172" font-size="16" font-style="italic" fill="#434A6B">Miden, cuentan y calculan datos numéricos: asistencia, rendimiento y retorno.</text>
   </g>
   <g id="q1" data-pptx-bounds="72 184 268 386">
-    <rect x="72" y="188" width="268" height="380" rx="14" fill="#FFFFFF" filter="url(#softShadow)"/>
+    <rect x="72" y="188" width="268" height="380" rx="14" fill="#FFFFFF" stroke="#E4E8F3" stroke-width="1" filter="url(#softShadow)"/>
     <rect x="72" y="188" width="268" height="8" rx="4" fill="#8E9FD6"/>
     <circle cx="206" cy="250" r="30" fill="#E6EAF8"/><use data-icon="tabler-filled/clipboard-check" x="188" y="232" width="36" height="36" fill="#6A7FC8"/>
     <text x="206" y="312" font-size="19" font-weight="bold" fill="#2E3566" text-anchor="middle">Encuestas</text>
     <text x="206" y="334" font-size="19" font-weight="bold" fill="#2E3566" text-anchor="middle">estructuradas</text>
-    <text x="100" y="376" font-size="15" fill="#3A3F55">Escalas Likert, opción<tspan x="100" dy="22">múltiple y NPS para medir</tspan><tspan x="100" dy="22">la satisfacción.</tspan></text>
+    <text x="100" y="376" font-size="15" fill="#262B3D">Escalas Likert, opción<tspan x="100" dy="22">múltiple y NPS para medir</tspan><tspan x="100" dy="22">la satisfacción.</tspan></text>
     <use data-icon="tabler-filled/star" x="106" y="470" width="30" height="30" fill="#E8A13A"/>
     <use data-icon="tabler-filled/star" x="148" y="470" width="30" height="30" fill="#E8A13A"/>
     <use data-icon="tabler-filled/star" x="190" y="470" width="30" height="30" fill="#E8A13A"/>
@@ -28,12 +28,12 @@
     <text x="206" y="536" font-size="13" fill="#6A7FC8" text-anchor="middle">Satisfacción · NPS</text>
   </g>
   <g id="q2" data-pptx-bounds="356 184 268 386">
-    <rect x="356" y="188" width="268" height="380" rx="14" fill="#FFFFFF" filter="url(#softShadow)"/>
+    <rect x="356" y="188" width="268" height="380" rx="14" fill="#FFFFFF" stroke="#E4E8F3" stroke-width="1" filter="url(#softShadow)"/>
     <rect x="356" y="188" width="268" height="8" rx="4" fill="#6A7FC8"/>
     <circle cx="490" cy="250" r="30" fill="#E6EAF8"/><use data-icon="tabler-filled/ticket" x="472" y="232" width="36" height="36" fill="#6A7FC8"/>
     <text x="490" y="312" font-size="19" font-weight="bold" fill="#2E3566" text-anchor="middle">Registros de</text>
     <text x="490" y="334" font-size="19" font-weight="bold" fill="#2E3566" text-anchor="middle">asistencia</text>
-    <text x="384" y="376" font-size="15" fill="#3A3F55">Tickets y QR: asistentes<tspan x="384" dy="22">totales, tasa vs. inscritos</tspan><tspan x="384" dy="22">y horas pico.</tspan></text>
+    <text x="384" y="376" font-size="15" fill="#262B3D">Tickets y QR: asistentes<tspan x="384" dy="22">totales, tasa vs. inscritos</tspan><tspan x="384" dy="22">y horas pico.</tspan></text>
     <rect x="458" y="446" width="64" height="64" rx="4" fill="#FFFFFF" stroke="#D9DEEE"/>
     <rect x="462" y="450" width="56" height="56" fill="#FFFFFF"/>
     <rect x="462" y="450" width="8" height="8" fill="#2E3566"/><rect x="470" y="450" width="8" height="8" fill="#2E3566"/><rect x="478" y="450" width="8" height="8" fill="#2E3566"/><rect x="486" y="450" width="8" height="8" fill="#2E3566"/><rect x="494" y="450" width="8" height="8" fill="#2E3566"/><rect x="502" y="450" width="8" height="8" fill="#2E3566"/><rect x="510" y="450" width="8" height="8" fill="#2E3566"/>
@@ -46,12 +46,12 @@
     <text x="490" y="536" font-size="13" fill="#6A7FC8" text-anchor="middle">Acceso por QR</text>
   </g>
   <g id="q3" data-pptx-bounds="640 184 268 386">
-    <rect x="640" y="188" width="268" height="380" rx="14" fill="#FFFFFF" filter="url(#softShadow)"/>
+    <rect x="640" y="188" width="268" height="380" rx="14" fill="#FFFFFF" stroke="#E4E8F3" stroke-width="1" filter="url(#softShadow)"/>
     <rect x="640" y="188" width="268" height="8" rx="4" fill="#8A6E78"/>
     <circle cx="774" cy="250" r="30" fill="#EFE7EA"/><use data-icon="tabler-filled/chart-pie" x="756" y="232" width="36" height="36" fill="#8A6E78"/>
     <text x="774" y="312" font-size="19" font-weight="bold" fill="#2E3566" text-anchor="middle">Indicadores</text>
     <text x="774" y="334" font-size="19" font-weight="bold" fill="#2E3566" text-anchor="middle">financieros</text>
-    <text x="668" y="376" font-size="15" fill="#3A3F55">ROI y presupuesto vs.<tspan x="668" dy="22">real: ingresos, costo por</tspan><tspan x="668" dy="22">asistente y rentabilidad.</tspan></text>
+    <text x="668" y="376" font-size="15" fill="#262B3D">ROI y presupuesto vs.<tspan x="668" dy="22">real: ingresos, costo por</tspan><tspan x="668" dy="22">asistente y rentabilidad.</tspan></text>
     <rect x="700" y="516" width="26" height="24" rx="3" fill="#6A7FC8"/>
     <rect x="736" y="500" width="26" height="40" rx="3" fill="#6A7FC8"/>
     <rect x="772" y="486" width="26" height="54" rx="3" fill="#6A7FC8"/>
@@ -61,12 +61,12 @@
     <text x="774" y="560" font-size="13" fill="#6A7FC8" text-anchor="middle">Retorno · ROI</text>
   </g>
   <g id="q4" data-pptx-bounds="924 184 284 386">
-    <rect x="924" y="188" width="284" height="380" rx="14" fill="#FFFFFF" filter="url(#softShadow)"/>
+    <rect x="924" y="188" width="284" height="380" rx="14" fill="#FFFFFF" stroke="#E4E8F3" stroke-width="1" filter="url(#softShadow)"/>
     <rect x="924" y="188" width="284" height="8" rx="4" fill="#2E3566"/>
     <circle cx="1066" cy="250" r="30" fill="#E6EAF8"/><use data-icon="tabler-filled/device-tv" x="1048" y="232" width="36" height="36" fill="#2E3566"/>
     <text x="1066" y="312" font-size="19" font-weight="bold" fill="#2E3566" text-anchor="middle">Métricas</text>
     <text x="1066" y="334" font-size="19" font-weight="bold" fill="#2E3566" text-anchor="middle">digitales</text>
-    <text x="952" y="376" font-size="15" fill="#3A3F55">Registros en línea,<tspan x="952" dy="22">descargas de app e</tspan><tspan x="952" dy="22">interacciones en vivo.</tspan></text>
+    <text x="952" y="376" font-size="15" fill="#262B3D">Registros en línea,<tspan x="952" dy="22">descargas de app e</tspan><tspan x="952" dy="22">interacciones en vivo.</tspan></text>
     <polyline points="976,512 1006,512 1026,478 1050,520 1076,470 1106,496 1156,496" fill="none" stroke="#6A7FC8" stroke-width="3.5"/>
     <circle cx="1026" cy="478" r="4" fill="#6A7FC8"/><circle cx="1050" cy="520" r="4" fill="#6A7FC8"/><circle cx="1076" cy="470" r="4" fill="#6A7FC8"/>
     <text x="1066" y="548" font-size="13" fill="#6A7FC8" text-anchor="middle">Engagement en vivo</text>

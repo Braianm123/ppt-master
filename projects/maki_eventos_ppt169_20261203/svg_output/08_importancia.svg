@@ -4,7 +4,7 @@
       <feDropShadow dx="0" dy="5" stdDeviation="7" flood-color="#2E3566" flood-opacity="0.12"/>
     </filter>
   </defs>
-  <image id="bg" data-pptx-role="background" href="../images/bg_content.jpg" x="0" y="0" width="1280" height="720" preserveAspectRatio="none"/>
+  <rect id="bg" data-pptx-role="background" x="0" y="0" width="1280" height="720" fill="#FFFFFF"/>
   <g id="encabezado" data-pptx-bounds="72 56 1136 90">
     <text x="72" y="82" font-size="15" font-weight="bold" fill="#6A7FC8" letter-spacing="2">LA EVALUACIÓN DEL EVENTO</text>
     <text x="72" y="122" font-size="34" font-weight="bold" fill="#2E3566">Por qué evaluar es clave</text>
@@ -16,27 +16,27 @@
     <text x="640" y="230" font-size="20" fill="#FFFFFF" text-anchor="middle">de aprendizaje, control y <tspan font-weight="bold" fill="#CBD5F2">mejora continua</tspan>, más allá de las impresiones del momento.</text>
   </g>
   <g id="b1" data-pptx-bounds="72 274 268 296">
-    <rect x="72" y="278" width="268" height="288" rx="14" fill="#FFFFFF" filter="url(#softShadow)"/>
+    <rect x="72" y="278" width="268" height="288" rx="14" fill="#FFFFFF" stroke="#E4E8F3" stroke-width="1" filter="url(#softShadow)"/>
     <circle cx="206" cy="340" r="32" fill="#E6EAF8"/><use data-icon="tabler-filled/trophy" x="186" y="320" width="40" height="40" fill="#6A7FC8"/>
     <text x="206" y="404" font-size="20" font-weight="bold" fill="#2E3566" text-anchor="middle">Mejora continua</text>
-    <text x="100" y="446" font-size="16" fill="#3A3F55">Detecta qué funcionó<tspan x="100" dy="24">y qué falló; evita</tspan><tspan x="100" dy="24">repetir errores en</tspan><tspan x="100" dy="24">futuras ediciones.</tspan></text>
+    <text x="100" y="446" font-size="16" fill="#262B3D">Detecta qué funcionó<tspan x="100" dy="24">y qué falló; evita</tspan><tspan x="100" dy="24">repetir errores en</tspan><tspan x="100" dy="24">futuras ediciones.</tspan></text>
   </g>
   <g id="b2" data-pptx-bounds="356 274 268 296">
-    <rect x="356" y="278" width="268" height="288" rx="14" fill="#FFFFFF" filter="url(#softShadow)"/>
+    <rect x="356" y="278" width="268" height="288" rx="14" fill="#FFFFFF" stroke="#E4E8F3" stroke-width="1" filter="url(#softShadow)"/>
     <circle cx="490" cy="340" r="32" fill="#E6EAF8"/><use data-icon="tabler-filled/eye" x="470" y="320" width="40" height="40" fill="#6A7FC8"/>
     <text x="490" y="404" font-size="20" font-weight="bold" fill="#2E3566" text-anchor="middle">Transparencia</text>
-    <text x="384" y="446" font-size="16" fill="#3A3F55">Rendición de cuentas<tspan x="384" dy="24">ante patrocinadores,</tspan><tspan x="384" dy="24">aliados y directivos</tspan><tspan x="384" dy="24">con evidencia.</tspan></text>
+    <text x="384" y="446" font-size="16" fill="#262B3D">Rendición de cuentas<tspan x="384" dy="24">ante patrocinadores,</tspan><tspan x="384" dy="24">aliados y directivos</tspan><tspan x="384" dy="24">con evidencia.</tspan></text>
   </g>
   <g id="b3" data-pptx-bounds="640 274 268 296">
-    <rect x="640" y="278" width="268" height="288" rx="14" fill="#FFFFFF" filter="url(#softShadow)"/>
+    <rect x="640" y="278" width="268" height="288" rx="14" fill="#FFFFFF" stroke="#E4E8F3" stroke-width="1" filter="url(#softShadow)"/>
     <circle cx="774" cy="340" r="32" fill="#E6EAF8"/><use data-icon="tabler-filled/chart-pie" x="754" y="320" width="40" height="40" fill="#6A7FC8"/>
     <text x="774" y="404" font-size="20" font-weight="bold" fill="#2E3566" text-anchor="middle">Impacto y ROI</text>
-    <text x="668" y="446" font-size="16" fill="#3A3F55">Datos tangibles sobre<tspan x="668" dy="24">el impacto, el alcance</tspan><tspan x="668" dy="24">y el retorno de la</tspan><tspan x="668" dy="24">inversión.</tspan></text>
+    <text x="668" y="446" font-size="16" fill="#262B3D">Datos tangibles sobre<tspan x="668" dy="24">el impacto, el alcance</tspan><tspan x="668" dy="24">y el retorno de la</tspan><tspan x="668" dy="24">inversión.</tspan></text>
   </g>
   <g id="b4" data-pptx-bounds="924 274 284 296">
-    <rect x="924" y="278" width="284" height="288" rx="14" fill="#FFFFFF" filter="url(#softShadow)"/>
+    <rect x="924" y="278" width="284" height="288" rx="14" fill="#FFFFFF" stroke="#E4E8F3" stroke-width="1" filter="url(#softShadow)"/>
     <circle cx="1066" cy="340" r="32" fill="#EFE7EA"/><use data-icon="tabler-filled/bookmark" x="1046" y="320" width="40" height="40" fill="#8A6E78"/>
     <text x="1066" y="404" font-size="20" font-weight="bold" fill="#2E3566" text-anchor="middle">Memoria operativa</text>
-    <text x="952" y="446" font-size="16" fill="#3A3F55">Consolida una base<tspan x="952" dy="24">que profesionaliza y</tspan><tspan x="952" dy="24">eleva la calidad de</tspan><tspan x="952" dy="24">cada nuevo proyecto.</tspan></text>
+    <text x="952" y="446" font-size="16" fill="#262B3D">Consolida una base<tspan x="952" dy="24">que profesionaliza y</tspan><tspan x="952" dy="24">eleva la calidad de</tspan><tspan x="952" dy="24">cada nuevo proyecto.</tspan></text>
   </g>
 </svg>

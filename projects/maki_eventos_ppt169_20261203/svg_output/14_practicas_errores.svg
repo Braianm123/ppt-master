@@ -4,14 +4,14 @@
       <feDropShadow dx="0" dy="5" stdDeviation="7" flood-color="#2E3566" flood-opacity="0.12" />
     </filter>
   </defs>
-  <image id="bg" data-pptx-role="background" href="../images/bg_content.jpg" x="0" y="0" width="1280" height="720" preserveAspectRatio="none" />
+  <rect id="bg" data-pptx-role="background" x="0" y="0" width="1280" height="720" fill="#FFFFFF"/>
   <g id="encabezado" data-pptx-bounds="72 56 1136 90">
     <text x="72" y="82" font-size="15" font-weight="bold" fill="#6A7FC8" letter-spacing="2">RECOMENDACIONES FINALES</text>
     <text x="72" y="122" font-size="34" font-weight="bold" fill="#2E3566">Buenas prácticas y errores comunes</text>
     <rect x="72" y="136" width="1136" height="2" fill="#6A7FC8" fill-opacity="0.35" />
   </g>
   <g id="buenas" data-pptx-bounds="72 166 560 400">
-    <rect x="72" y="170" width="560" height="392" rx="14" fill="#FFFFFF" filter="url(#softShadow)" />
+    <rect x="72" y="170" width="560" height="392" rx="14" fill="#FFFFFF" stroke="#E4E8F3" stroke-width="1" filter="url(#softShadow)" />
     <rect x="72" y="170" width="560" height="64" rx="14" fill="#6A7FC8" /><rect x="72" y="200" width="560" height="34" fill="#6A7FC8" />
     <use data-icon="tabler-filled/thumb-up" x="100" y="186" width="32" height="32" fill="#FFFFFF" />
     <text x="146" y="212" font-size="22" font-weight="bold" fill="#FFFFFF">Buenas prácticas</text>
@@ -21,7 +21,7 @@
       <text x="140" y="352">Encuestar dentro de 24–48 h</text>
       <text x="140" y="438">Ofrecer incentivos</text>
     </g>
-    <g fill="#3A3F55" font-size="15">
+    <g fill="#262B3D" font-size="15">
       <text x="140" y="304">Indicadores clave de desempeño fijados desde el inicio.</text>
       <text x="140" y="376">Tras el cierre, cuando el recuerdo del asistente está fresco</text>
       <text x="140" y="398">y la tasa de respuesta es mayor.</text>
@@ -30,7 +30,7 @@
     </g>
   </g>
   <g id="errores" data-pptx-bounds="648 166 560 400">
-    <rect x="648" y="170" width="560" height="392" rx="14" fill="#FFFFFF" filter="url(#softShadow)" />
+    <rect x="648" y="170" width="560" height="392" rx="14" fill="#FFFFFF" stroke="#E4E8F3" stroke-width="1" filter="url(#softShadow)" />
     <rect x="648" y="170" width="560" height="64" rx="14" fill="#8A6E78" /><rect x="648" y="200" width="560" height="34" fill="#8A6E78" />
     <use data-icon="tabler-filled/alert-triangle" x="676" y="186" width="32" height="32" fill="#FFFFFF" />
     <text x="722" y="212" font-size="22" font-weight="bold" fill="#FFFFFF">Errores comunes</text>
@@ -39,7 +39,7 @@
       <text x="716" y="298">Cuestionarios demasiado largos</text>
       <text x="716" y="418">Recoger datos sin informe</text>
     </g>
-    <g fill="#3A3F55" font-size="15">
+    <g fill="#262B3D" font-size="15">
       <text x="716" y="322">Más de 10–12 preguntas generan abandono y respuestas</text>
       <text x="716" y="344">de baja calidad.</text>
       <text x="716" y="442">Reunir información y no elaborar un informe ejecutivo con</text>
