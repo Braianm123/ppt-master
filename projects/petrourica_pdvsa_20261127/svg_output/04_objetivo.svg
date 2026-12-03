@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1056 816" lang="es-VE" data-pptx-page-role="content" font-family="Arial, sans-serif">
+  <image id="bg" data-pptx-role="background" href="../images/bg_content.jpg" x="0" y="0" width="1056" height="816" preserveAspectRatio="none"/>
+  <g id="barra-avance" data-pptx-role="decoration" data-pptx-bounds="0 0 200 7">
+    <rect x="0" y="0" width="200" height="7" fill="#B71C2C"/>
+  </g>
+  <g id="encabezado" data-pptx-bounds="48 40 960 90">
+    <text x="48" y="66" font-size="13" font-weight="bold" fill="#B71C2C" letter-spacing="1">ACTIVIDAD ASIGNADA Y OBJETIVO</text>
+    <text x="48" y="104" font-size="30" font-weight="bold" fill="#1B2A5E">Una meta clara: medir para mejorar</text>
+    <text x="1008" y="66" font-size="13" font-weight="bold" fill="#8FA0D0" text-anchor="end">04</text>
+    <rect x="48" y="118" width="960" height="2" fill="#1B2A5E" fill-opacity="0.12"/>
+  </g>
+  <g id="objetivo" data-pptx-bounds="48 150 580 180">
+    <circle cx="90" cy="196" r="34" fill="#B71C2C"/>
+    <use data-icon="tabler-filled/flag" x="70" y="176" width="40" height="40" fill="#FFFFFF"/>
+    <text x="146" y="188" font-size="13" font-weight="bold" fill="#B71C2C" letter-spacing="1">OBJETIVO GENERAL</text>
+    <text x="146" y="222" font-size="22" font-weight="bold" fill="#1B2A5E">Proponer mejoras en los tiempos</text>
+    <text x="146" y="250" font-size="22" font-weight="bold" fill="#1B2A5E">de contratación de los procesos</text>
+    <text x="48" y="306" font-size="15" fill="#444B60">Analizar y documentar cada fase, hasta la adjudicación del contrato.</text>
+  </g>
+  <g id="fuentes" data-pptx-bounds="48 348 580 300">
+    <text x="48" y="382" font-size="12" font-weight="bold" fill="#8FA0D0" letter-spacing="1">FUENTES DE INFORMACIÓN</text>
+    <g id="f1"><rect x="48" y="398" width="580" height="54" rx="8" fill="#FBE9EB"/><use data-icon="tabler-filled/file-text" x="70" y="412" width="26" height="26" fill="#B71C2C"/><text x="112" y="431" font-size="15" fill="#1B2A5E">Expedientes de contratación de los 4 procesos</text></g>
+    <g id="f2"><rect x="48" y="462" width="580" height="54" rx="8" fill="#FBE9EB"/><use data-icon="tabler-filled/scale" x="70" y="476" width="26" height="26" fill="#B71C2C"/><text x="112" y="495" font-size="15" fill="#1B2A5E">Ley de Contrataciones Públicas y su Reglamento</text></g>
+    <g id="f3"><rect x="48" y="526" width="580" height="54" rx="8" fill="#FBE9EB"/><use data-icon="tabler-filled/clipboard-list" x="70" y="540" width="26" height="26" fill="#B71C2C"/><text x="112" y="559" font-size="15" fill="#1B2A5E">Manual Corporativo de Contratación de PDVSA</text></g>
+    <g id="f4"><rect x="48" y="590" width="580" height="54" rx="8" fill="#FBE9EB"/><use data-icon="tabler-filled/settings" x="70" y="604" width="26" height="26" fill="#B71C2C"/><text x="112" y="623" font-size="15" fill="#1B2A5E">Flujograma y tiempos de ley de la Gerencia</text></g>
+  </g>
+  <g id="alcance" data-pptx-bounds="658 150 350 494">
+    <rect x="658" y="150" width="350" height="494" rx="10" fill="#1B2A5E"/>
+    <text x="686" y="196" font-size="14" font-weight="bold" fill="#8FA0D0" letter-spacing="1">ALCANCE DEL ESTUDIO</text>
+    <text x="686" y="280" font-size="80" font-weight="bold" fill="#FFFFFF">4</text>
+    <text x="686" y="316" font-size="16" fill="#C9D2E8">procesos de Concurso Abierto<tspan x="686" dy="23">analizados en profundidad</tspan></text>
+    <rect x="686" y="360" width="294" height="1" fill="#3A4670"/>
+    <text x="686" y="406" font-size="16" fill="#FFFFFF">De la Solicitud de Pedido</text>
+    <text x="686" y="430" font-size="16" fill="#FFFFFF">a la firma del contrato</text>
+    <rect x="686" y="462" width="294" height="1" fill="#3A4670"/>
+    <text x="686" y="508" font-size="15" fill="#C9D2E8">Entrega: diagnóstico,</text>
+    <text x="686" y="531" font-size="15" fill="#C9D2E8">indicadores y propuesta,</text>
+    <text x="686" y="554" font-size="15" fill="#C9D2E8">validada y socializada.</text>
+    <text x="686" y="606" font-size="15" font-weight="bold" fill="#ECAA22">16 semanas de pasantía</text>
+  </g>
+</svg>

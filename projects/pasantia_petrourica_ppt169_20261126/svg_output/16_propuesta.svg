@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" lang="es-VE" data-pptx-page-role="content" font-family="Segoe UI, Arial, sans-serif">
+  <rect id="bg" data-pptx-role="background" x="0" y="0" width="1280" height="720" fill="#F4F6F9"/>
+  <g id="barra-avance" data-pptx-role="decoration" data-pptx-bounds="0 0 976 8">
+    <rect x="0" y="0" width="976" height="8" fill="#1595C9"/>
+  </g>
+  <g id="titulo" data-pptx-bounds="60 40 1160 92" font-weight="bold">
+    <text x="64" y="68" font-size="15" fill="#1595C9" letter-spacing="2">PROPUESTA DE OPTIMIZACIÓN</text>
+    <text x="64" y="114" font-size="38" fill="#0E2E4D">Ocho ejes de mejora, un objetivo</text>
+  </g>
+  <g id="col1" data-pptx-bounds="60 150 575 470">
+    <g id="e1">
+      <rect x="60" y="154" width="575" height="106" rx="12" fill="#FFFFFF"/>
+      <circle cx="104" cy="207" r="24" fill="#0E2E4D"/><text x="104" y="215" font-size="19" font-weight="bold" fill="#FFFFFF" text-anchor="middle">1</text>
+      <text x="148" y="196" font-size="19" font-weight="bold" fill="#0E2E4D">Presupuesto Base y SOLPED</text>
+      <text x="148" y="226" font-size="16" fill="#4A5A6A">Pedir el MPB junto con la Solicitud de Pedido,</text>
+      <text x="148" y="248" font-size="16" fill="#4A5A6A">con un plazo interno máximo de 2 d.h.</text>
+    </g>
+    <g id="e2">
+      <rect x="60" y="268" width="575" height="106" rx="12" fill="#FFFFFF"/>
+      <circle cx="104" cy="321" r="24" fill="#0E2E4D"/><text x="104" y="329" font-size="19" font-weight="bold" fill="#FFFFFF" text-anchor="middle">2</text>
+      <text x="148" y="310" font-size="19" font-weight="bold" fill="#0E2E4D">Expediente, publicación y aprobación</text>
+      <text x="148" y="340" font-size="16" fill="#4A5A6A">Lista de verificación y fecha objetivo de</text>
+      <text x="148" y="362" font-size="16" fill="#4A5A6A">publicación, con seguimiento semanal.</text>
+    </g>
+    <g id="e3">
+      <rect x="60" y="382" width="575" height="106" rx="12" fill="#FFFFFF"/>
+      <circle cx="104" cy="435" r="24" fill="#0E2E4D"/><text x="104" y="443" font-size="19" font-weight="bold" fill="#FFFFFF" text-anchor="middle">3</text>
+      <text x="148" y="424" font-size="19" font-weight="bold" fill="#0E2E4D">Calendario de actos y sesiones</text>
+      <text x="148" y="454" font-size="16" fill="#4A5A6A">Fijar en el aviso las fechas de aclaratoria y</text>
+      <text x="148" y="476" font-size="16" fill="#4A5A6A">apertura, y reservar sesiones de la Comisión.</text>
+    </g>
+    <g id="e4">
+      <rect x="60" y="496" width="575" height="106" rx="12" fill="#0E2E4D"/>
+      <circle cx="104" cy="549" r="24" fill="#1595C9"/><text x="104" y="557" font-size="19" font-weight="bold" fill="#FFFFFF" text-anchor="middle">4</text>
+      <text x="148" y="538" font-size="19" font-weight="bold" fill="#FFFFFF">Evaluación técnica y SIEV</text>
+      <text x="148" y="568" font-size="16" fill="#AEC2D6">Solicitar la SIEV al recibir el manifiesto, con</text>
+      <text x="148" y="590" font-size="16" fill="#AEC2D6">plazo máximo, seguimiento y escalamiento.</text>
+    </g>
+  </g>
+  <g id="col2" data-pptx-bounds="645 150 575 470">
+    <g id="e5">
+      <rect x="645" y="154" width="575" height="106" rx="12" fill="#FFFFFF"/>
+      <circle cx="689" cy="207" r="24" fill="#0E2E4D"/><text x="689" y="215" font-size="19" font-weight="bold" fill="#FFFFFF" text-anchor="middle">5</text>
+      <text x="733" y="196" font-size="19" font-weight="bold" fill="#0E2E4D">Reprocesos de ofertas e informes</text>
+      <text x="733" y="226" font-size="16" fill="#4A5A6A">Listas de verificación de los formatos de la</text>
+      <text x="733" y="248" font-size="16" fill="#4A5A6A">oferta y de los informes antes de someterlos.</text>
+    </g>
+    <g id="e6">
+      <rect x="645" y="268" width="575" height="106" rx="12" fill="#FFFFFF"/>
+      <circle cx="689" cy="321" r="24" fill="#0E2E4D"/><text x="689" y="329" font-size="19" font-weight="bold" fill="#FFFFFF" text-anchor="middle">6</text>
+      <text x="733" y="310" font-size="19" font-weight="bold" fill="#0E2E4D">Recaudos, revisión legal y firma</text>
+      <text x="733" y="340" font-size="16" fill="#4A5A6A">Enviar el listado y los modelos de pólizas con</text>
+      <text x="733" y="362" font-size="16" fill="#4A5A6A">la notificación; programar la firma al visado.</text>
+    </g>
+    <g id="e7">
+      <rect x="645" y="382" width="575" height="106" rx="12" fill="#FFFFFF"/>
+      <circle cx="689" cy="435" r="24" fill="#0E2E4D"/><text x="689" y="443" font-size="19" font-weight="bold" fill="#FFFFFF" text-anchor="middle">7</text>
+      <text x="733" y="424" font-size="19" font-weight="bold" fill="#0E2E4D">Prevención de desiertos y oferta única</text>
+      <text x="733" y="454" font-size="16" fill="#4A5A6A">Sondeo de mercado en el RNC y revisión de</text>
+      <text x="733" y="476" font-size="16" fill="#4A5A6A">las condiciones del pliego antes de publicar.</text>
+    </g>
+    <g id="e8">
+      <rect x="645" y="496" width="575" height="106" rx="12" fill="#FFFFFF"/>
+      <circle cx="689" cy="549" r="24" fill="#0E2E4D"/><text x="689" y="557" font-size="19" font-weight="bold" fill="#FFFFFF" text-anchor="middle">8</text>
+      <text x="733" y="538" font-size="19" font-weight="bold" fill="#0E2E4D">Control del ahorro</text>
+      <text x="733" y="568" font-size="16" fill="#4A5A6A">Registrar el monto del Presupuesto Base y</text>
+      <text x="733" y="590" font-size="16" fill="#4A5A6A">del monto adjudicado en cada proceso.</text>
+    </g>
+  </g>
+  <g id="pie" data-pptx-role="footer" data-pptx-bounds="60 678 1160 28" fill="#8392A2" font-size="13">
+    <text x="64" y="696">Wilfren Morales · Pasantía E.M. PetroUrica, S.A.</text>
+    <text x="1216" y="696" font-weight="bold" text-anchor="end">16</text>
+  </g>
+</svg>

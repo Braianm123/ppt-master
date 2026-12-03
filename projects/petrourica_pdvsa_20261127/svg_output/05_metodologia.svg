@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1056 816" lang="es-VE" data-pptx-page-role="content" font-family="Arial, sans-serif">
+  <image id="bg" data-pptx-role="background" href="../images/bg_content.jpg" x="0" y="0" width="1056" height="816" preserveAspectRatio="none"/>
+  <g id="barra-avance" data-pptx-role="decoration" data-pptx-bounds="0 0 251 7">
+    <rect x="0" y="0" width="251" height="7" fill="#B71C2C"/>
+  </g>
+  <g id="encabezado" data-pptx-bounds="48 40 960 90">
+    <text x="48" y="66" font-size="13" font-weight="bold" fill="#B71C2C" letter-spacing="1">PLAN DE TRABAJO · 16 SEMANAS</text>
+    <text x="48" y="104" font-size="30" font-weight="bold" fill="#1B2A5E">Seis etapas, del dato a la propuesta</text>
+    <text x="1008" y="66" font-size="13" font-weight="bold" fill="#8FA0D0" text-anchor="end">05</text>
+    <rect x="48" y="118" width="960" height="2" fill="#1B2A5E" fill-opacity="0.12"/>
+  </g>
+  <g id="linea" data-pptx-role="decoration" data-pptx-bounds="140 360 776 4">
+    <rect x="140" y="361" width="776" height="3" fill="#8FA0D0"/>
+  </g>
+  <g id="et1" data-pptx-bounds="54 190 156 330">
+    <circle cx="132" cy="362" r="24" fill="#1B2A5E"/><text x="132" y="370" font-size="18" font-weight="bold" fill="#FFFFFF" text-anchor="middle">1</text>
+    <circle cx="132" cy="268" r="34" fill="#FBE9EB"/><use data-icon="tabler-filled/clipboard-check" x="112" y="248" width="40" height="40" fill="#B71C2C"/>
+    <text x="132" y="416" font-size="16" font-weight="bold" fill="#1B2A5E" text-anchor="middle">Capacitación</text>
+    <text x="132" y="440" font-size="13" fill="#6B7186" text-anchor="middle">Inducción y<tspan x="132" dy="18">revisión normativa</tspan></text>
+  </g>
+  <g id="et2" data-pptx-bounds="214 190 156 330">
+    <circle cx="292" cy="362" r="24" fill="#1B2A5E"/><text x="292" y="370" font-size="18" font-weight="bold" fill="#FFFFFF" text-anchor="middle">2</text>
+    <circle cx="292" cy="268" r="34" fill="#FBE9EB"/><use data-icon="tabler-filled/search" x="272" y="248" width="40" height="40" fill="#B71C2C"/>
+    <text x="292" y="416" font-size="16" font-weight="bold" fill="#1B2A5E" text-anchor="middle">Diagnóstico</text>
+    <text x="292" y="440" font-size="13" fill="#6B7186" text-anchor="middle">Flujograma y<tspan x="292" dy="18">actores del proceso</tspan></text>
+  </g>
+  <g id="et3" data-pptx-bounds="374 190 156 330">
+    <circle cx="452" cy="362" r="24" fill="#1B2A5E"/><text x="452" y="370" font-size="18" font-weight="bold" fill="#FFFFFF" text-anchor="middle">3</text>
+    <circle cx="452" cy="268" r="34" fill="#FBE9EB"/><use data-icon="tabler-filled/list-check" x="432" y="248" width="40" height="40" fill="#B71C2C"/>
+    <text x="452" y="416" font-size="16" font-weight="bold" fill="#1B2A5E" text-anchor="middle">Selección</text>
+    <text x="452" y="440" font-size="13" fill="#6B7186" text-anchor="middle">Caracterizar<tspan x="452" dy="18">los 4 procesos</tspan></text>
+  </g>
+  <g id="et4" data-pptx-bounds="534 190 156 330">
+    <circle cx="612" cy="362" r="24" fill="#1B2A5E"/><text x="612" y="370" font-size="18" font-weight="bold" fill="#FFFFFF" text-anchor="middle">4</text>
+    <circle cx="612" cy="268" r="34" fill="#FBE9EB"/><use data-icon="tabler-filled/calendar" x="592" y="248" width="40" height="40" fill="#B71C2C"/>
+    <text x="612" y="416" font-size="16" font-weight="bold" fill="#1B2A5E" text-anchor="middle">Líneas de tiempo</text>
+    <text x="612" y="440" font-size="13" fill="#6B7186" text-anchor="middle">Hitos y días<tspan x="612" dy="18">hábiles por fase</tspan></text>
+  </g>
+  <g id="et5" data-pptx-bounds="694 190 156 330">
+    <circle cx="772" cy="362" r="24" fill="#1B2A5E"/><text x="772" y="370" font-size="18" font-weight="bold" fill="#FFFFFF" text-anchor="middle">5</text>
+    <circle cx="772" cy="268" r="34" fill="#FBE9EB"/><use data-icon="tabler-filled/chart-pie" x="752" y="248" width="40" height="40" fill="#B71C2C"/>
+    <text x="772" y="416" font-size="16" font-weight="bold" fill="#1B2A5E" text-anchor="middle">Análisis</text>
+    <text x="772" y="440" font-size="13" fill="#6B7186" text-anchor="middle">Gantt y Pareto<tspan x="772" dy="18">vs. tiempos de ley</tspan></text>
+  </g>
+  <g id="et6" data-pptx-bounds="854 190 156 330">
+    <circle cx="912" cy="362" r="24" fill="#B71C2C"/><text x="912" y="370" font-size="18" font-weight="bold" fill="#FFFFFF" text-anchor="middle">6</text>
+    <circle cx="912" cy="268" r="34" fill="#FBE9EB"/><use data-icon="tabler-filled/bulb" x="892" y="248" width="40" height="40" fill="#B71C2C"/>
+    <text x="912" y="416" font-size="16" font-weight="bold" fill="#1B2A5E" text-anchor="middle">Propuesta</text>
+    <text x="912" y="440" font-size="13" fill="#6B7186" text-anchor="middle">Indicadores y<tspan x="912" dy="18">optimización</tspan></text>
+  </g>
+  <g id="cierre-met" data-pptx-bounds="48 560 960 96">
+    <rect x="48" y="564" width="960" height="90" rx="10" fill="#FBE9EB"/>
+    <text x="80" y="606" font-size="16" fill="#333A4F">Cada actividad sirvió de base para la siguiente, desde la inducción inicial hasta la</text>
+    <text x="80" y="632" font-size="16" fill="#333A4F"><tspan font-weight="bold" fill="#1B2A5E">validación y socialización de la propuesta</tspan> con la Gerencia de Contratación.</text>
+  </g>
+</svg>

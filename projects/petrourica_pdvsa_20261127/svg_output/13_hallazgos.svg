@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1056 816" lang="es-VE" data-pptx-page-role="content" font-family="Arial, sans-serif">
+  <image id="bg" data-pptx-role="background" href="../images/bg_content.jpg" x="0" y="0" width="1056" height="816" preserveAspectRatio="none"/>
+  <g id="barra-avance" data-pptx-role="decoration" data-pptx-bounds="0 0 653 7">
+    <rect x="0" y="0" width="653" height="7" fill="#B71C2C"/>
+  </g>
+  <g id="encabezado" data-pptx-bounds="48 40 960 90">
+    <text x="48" y="66" font-size="13" font-weight="bold" fill="#B71C2C" letter-spacing="1">HALLAZGOS TRANSVERSALES</text>
+    <text x="48" y="104" font-size="30" font-weight="bold" fill="#1B2A5E">Seis patrones que se repiten</text>
+    <text x="1008" y="66" font-size="13" font-weight="bold" fill="#8FA0D0" text-anchor="end">13</text>
+    <rect x="48" y="118" width="960" height="2" fill="#1B2A5E" fill-opacity="0.12"/>
+  </g>
+  <g id="h1" data-pptx-bounds="48 150 306 196">
+    <rect x="48" y="154" width="306" height="188" rx="10" fill="#FFFFFF"/><rect x="48" y="154" width="6" height="188" fill="#B71C2C"/>
+    <use data-icon="tabler-filled/hourglass" x="76" y="178" width="28" height="28" fill="#B71C2C"/>
+    <text x="76" y="244" font-size="18" font-weight="bold" fill="#1B2A5E">La evaluación frena</text>
+    <text x="76" y="276" font-size="14" fill="#444B60">En transporte tomó 80 y 88<tspan x="76" dy="21">d.h.; la verificación SIEV</tspan><tspan x="76" dy="21">estuvo abierta 77–82 d.h.</tspan></text>
+  </g>
+  <g id="h2" data-pptx-bounds="375 150 306 196">
+    <rect x="375" y="154" width="306" height="188" rx="10" fill="#FFFFFF"/><rect x="375" y="154" width="6" height="188" fill="#1B2A5E"/>
+    <use data-icon="tabler-filled/clock" x="403" y="178" width="28" height="28" fill="#1B2A5E"/>
+    <text x="403" y="244" font-size="18" font-weight="bold" fill="#1B2A5E">Lo corto es posible</text>
+    <text x="403" y="276" font-size="14" fill="#444B60">Publicar tomó de 6 a 69 d.h.<tspan x="403" dy="21">Dos procesos lo hicieron en</tspan><tspan x="403" dy="21">6 y 10 d.h.: la meta es real.</tspan></text>
+  </g>
+  <g id="h3" data-pptx-bounds="702 150 306 196">
+    <rect x="702" y="154" width="306" height="188" rx="10" fill="#FFFFFF"/><rect x="702" y="154" width="6" height="188" fill="#ECAA22"/>
+    <use data-icon="tabler-filled/settings" x="730" y="178" width="28" height="28" fill="#C79A1A"/>
+    <text x="730" y="244" font-size="18" font-weight="bold" fill="#1B2A5E">Dependencias externas</text>
+    <text x="730" y="276" font-size="14" fill="#444B60">Junta, SIEV (DSI), análisis<tspan x="730" dy="21">técnico y Presupuesto Base</tspan><tspan x="730" dy="21">no los controla la Gerencia.</tspan></text>
+  </g>
+  <g id="h4" data-pptx-bounds="48 360 306 196">
+    <rect x="48" y="364" width="306" height="188" rx="10" fill="#FFFFFF"/><rect x="48" y="364" width="6" height="188" fill="#ECAA22"/>
+    <use data-icon="tabler-filled/file-text" x="76" y="388" width="28" height="28" fill="#C79A1A"/>
+    <text x="76" y="454" font-size="18" font-weight="bold" fill="#1B2A5E">Recaudos sin plazo</text>
+    <text x="76" y="486" font-size="14" fill="#444B60">Con listado tardaron 5 d.h.;<tspan x="76" dy="21">sin él, 17 y 19 d.h. en los</tspan><tspan x="76" dy="21">procesos de transporte.</tspan></text>
+  </g>
+  <g id="h5" data-pptx-bounds="375 360 306 196">
+    <rect x="375" y="364" width="306" height="188" rx="10" fill="#FFFFFF"/><rect x="375" y="364" width="6" height="188" fill="#B71C2C"/>
+    <use data-icon="tabler-filled/alert-triangle" x="403" y="388" width="28" height="28" fill="#B71C2C"/>
+    <text x="403" y="454" font-size="18" font-weight="bold" fill="#1B2A5E">Reprocesos y baja oferta</text>
+    <text x="403" y="486" font-size="14" fill="#444B60">9 ciclos de corrección en total;<tspan x="403" dy="21">se recibieron 0, 1, 1 y 2</tspan><tspan x="403" dy="21">ofertas: conocer el mercado.</tspan></text>
+  </g>
+  <g id="h6" data-pptx-bounds="702 360 306 196">
+    <rect x="702" y="364" width="306" height="188" rx="10" fill="#1B2A5E"/><rect x="702" y="364" width="6" height="188" fill="#ECAA22"/>
+    <use data-icon="tabler-filled/circle-check" x="730" y="388" width="28" height="28" fill="#8FA0D0"/>
+    <text x="730" y="454" font-size="18" font-weight="bold" fill="#FFFFFF">Hay prácticas que sirven</text>
+    <text x="730" y="486" font-size="14" fill="#C9D2E8">Revisión económica en 1 d.h.,<tspan x="730" dy="21">recaudos en 5 d.h. y firma en</tspan><tspan x="730" dy="21">4 d.h.: replicar lo que sirve.</tspan></text>
+  </g>
+</svg>

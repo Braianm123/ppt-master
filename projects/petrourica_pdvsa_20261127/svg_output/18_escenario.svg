@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1056 816" lang="es-VE" data-pptx-page-role="content" font-family="Arial, sans-serif">
+  <image id="bg" data-pptx-role="background" href="../images/bg_content.jpg" x="0" y="0" width="1056" height="816" preserveAspectRatio="none"/>
+  <g id="barra-avance" data-pptx-role="decoration" data-pptx-bounds="0 0 904 7">
+    <rect x="0" y="0" width="904" height="7" fill="#B71C2C"/>
+  </g>
+  <g id="encabezado" data-pptx-bounds="48 40 960 90">
+    <text x="48" y="66" font-size="13" font-weight="bold" fill="#B71C2C" letter-spacing="1">ESCENARIO PROYECTADO</text>
+    <text x="48" y="104" font-size="30" font-weight="bold" fill="#1B2A5E">Hasta 75 % menos tiempo de contratación</text>
+    <text x="1008" y="66" font-size="13" font-weight="bold" fill="#8FA0D0" text-anchor="end">18</text>
+    <rect x="48" y="118" width="960" height="2" fill="#1B2A5E" fill-opacity="0.12"/>
+  </g>
+  <g id="leyenda" data-pptx-bounds="48 142 700 28">
+    <rect x="48" y="150" width="15" height="15" rx="3" fill="#B71C2C"/><text x="70" y="163" font-size="14" fill="#444B60">Duración real</text>
+    <rect x="200" y="150" width="15" height="15" rx="3" fill="#1B2A5E"/><text x="222" y="163" font-size="14" fill="#444B60">Duración proyectada (si cada fase cumple su meta)</text>
+  </g>
+  <g id="grafico" data-pptx-bounds="48 184 652 380">
+    <g id="g1">
+      <text x="48" y="212" font-size="15" font-weight="bold" fill="#1B2A5E">A-127-23-0005 · Comidas</text>
+      <rect x="300" y="222" width="299" height="26" rx="4" fill="#B71C2C"/><text x="605" y="242" font-size="14" font-weight="bold" fill="#B71C2C">115</text>
+      <rect x="300" y="254" width="94" height="26" rx="4" fill="#1B2A5E"/><text x="402" y="274" font-size="14" font-weight="bold" fill="#1B2A5E">36 d.h.</text>
+    </g>
+    <g id="g2">
+      <text x="48" y="328" font-size="15" font-weight="bold" fill="#1B2A5E">A-127-25-0002 · Transporte San Félix</text>
+      <rect x="300" y="338" width="322" height="26" rx="4" fill="#B71C2C"/><text x="628" y="358" font-size="14" font-weight="bold" fill="#B71C2C">124</text>
+      <rect x="300" y="370" width="88" height="26" rx="4" fill="#1B2A5E"/><text x="396" y="390" font-size="14" font-weight="bold" fill="#1B2A5E">34 d.h.</text>
+    </g>
+    <g id="g3">
+      <text x="48" y="444" font-size="15" font-weight="bold" fill="#1B2A5E">A-127-25-0001 · Transporte Unare</text>
+      <rect x="300" y="454" width="359" height="26" rx="4" fill="#B71C2C"/><text x="665" y="474" font-size="14" font-weight="bold" fill="#B71C2C">138</text>
+      <rect x="300" y="486" width="88" height="26" rx="4" fill="#1B2A5E"/><text x="396" y="506" font-size="14" font-weight="bold" fill="#1B2A5E">34 d.h.</text>
+    </g>
+  </g>
+  <g id="reduccion" data-pptx-bounds="708 184 300 380">
+    <rect x="708" y="184" width="300" height="380" rx="10" fill="#1B2A5E"/>
+    <text x="736" y="232" font-size="13" font-weight="bold" fill="#8FA0D0" letter-spacing="1">REDUCCIÓN DEL TCC</text>
+    <text x="736" y="300" font-size="34" font-weight="bold" fill="#ECAA22">69 %</text><text x="980" y="300" font-size="15" fill="#C9D2E8" text-anchor="end">Comidas</text>
+    <text x="736" y="364" font-size="34" font-weight="bold" fill="#ECAA22">73 %</text><text x="980" y="364" font-size="15" fill="#C9D2E8" text-anchor="end">San Félix</text>
+    <text x="736" y="428" font-size="34" font-weight="bold" fill="#ECAA22">75 %</text><text x="980" y="428" font-size="15" fill="#C9D2E8" text-anchor="end">Unare</text>
+    <rect x="736" y="456" width="244" height="1" fill="#3A4670"/>
+    <text x="736" y="500" font-size="14" fill="#FFFFFF">Con las metas, el ICC y el</text>
+    <text x="736" y="522" font-size="14" fill="#FFFFFF">AFR llegarían a 100 %.</text>
+  </g>
+  <g id="nota" data-pptx-bounds="48 584 960 40">
+    <text x="48" y="610" font-size="14" fill="#6B7186">Estimación basada en las metas por fase; el valor proyectado (34–36 d.h.) incluye fases previas sin lapso de ley.</text>
+  </g>
+</svg>

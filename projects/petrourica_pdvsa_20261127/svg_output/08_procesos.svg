@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1056 816" lang="es-VE" data-pptx-page-role="content" font-family="Arial, sans-serif">
+  <image id="bg" data-pptx-role="background" href="../images/bg_content.jpg" x="0" y="0" width="1056" height="816" preserveAspectRatio="none"/>
+  <g id="barra-avance" data-pptx-role="decoration" data-pptx-bounds="0 0 402 7">
+    <rect x="0" y="0" width="402" height="7" fill="#B71C2C"/>
+  </g>
+  <g id="encabezado" data-pptx-bounds="48 40 960 90">
+    <text x="48" y="66" font-size="13" font-weight="bold" fill="#B71C2C" letter-spacing="1">LOS CUATRO PROCESOS ANALIZADOS</text>
+    <text x="48" y="104" font-size="30" font-weight="bold" fill="#1B2A5E">Ninguno cumplió el lapso de ley</text>
+    <text x="1008" y="66" font-size="13" font-weight="bold" fill="#8FA0D0" text-anchor="end">08</text>
+    <rect x="48" y="118" width="960" height="2" fill="#1B2A5E" fill-opacity="0.12"/>
+  </g>
+  <g id="leyenda" data-pptx-bounds="48 142 960 28">
+    <rect x="48" y="150" width="15" height="15" rx="3" fill="#B71C2C"/>
+    <text x="70" y="163" font-size="14" fill="#444B60">Duración real (d.h.)</text>
+    <rect x="236" y="150" width="15" height="15" rx="3" fill="#1B2A5E"/>
+    <text x="258" y="163" font-size="14" fill="#444B60">Tramo dentro del lapso de ley</text>
+  </g>
+  <g id="grafico" data-pptx-bounds="48 184 960 404">
+    <line x1="463" y1="188" x2="463" y2="560" stroke="#1B2A5E" stroke-width="2" stroke-dasharray="6,5"/>
+    <text x="463" y="582" font-size="13" font-weight="bold" fill="#1B2A5E" text-anchor="middle">Ley: 30 d.h.</text>
+    <g id="p1">
+      <text x="48" y="216" font-size="15" font-weight="bold" fill="#1B2A5E">A-127-24-0006</text>
+      <text x="48" y="236" font-size="12" fill="#6B7186">Comidas · desierto</text>
+      <rect x="320" y="204" width="268" height="40" rx="4" fill="#B71C2C"/>
+      <rect x="320" y="204" width="48" height="40" rx="4" fill="#1B2A5E"/>
+      <text x="602" y="230" font-size="16" font-weight="bold" fill="#B71C2C">56 d.h. · 5,6×</text>
+    </g>
+    <g id="p2">
+      <text x="48" y="306" font-size="15" font-weight="bold" fill="#1B2A5E">A-127-23-0005</text>
+      <text x="48" y="326" font-size="12" fill="#6B7186">Comidas + hidratación</text>
+      <rect x="320" y="294" width="550" height="40" rx="4" fill="#B71C2C"/>
+      <rect x="320" y="294" width="143" height="40" rx="4" fill="#1B2A5E"/>
+      <text x="884" y="320" font-size="16" font-weight="bold" fill="#B71C2C">115 · 3,8×</text>
+    </g>
+    <g id="p3">
+      <text x="48" y="396" font-size="15" font-weight="bold" fill="#1B2A5E">A-127-25-0002</text>
+      <text x="48" y="416" font-size="12" fill="#6B7186">Transporte · San Félix</text>
+      <rect x="320" y="384" width="593" height="40" rx="4" fill="#B71C2C"/>
+      <rect x="320" y="384" width="143" height="40" rx="4" fill="#1B2A5E"/>
+      <text x="820" y="452" font-size="16" font-weight="bold" fill="#B71C2C">124 · 4,1×</text>
+    </g>
+    <g id="p4">
+      <text x="48" y="486" font-size="15" font-weight="bold" fill="#1B2A5E">A-127-25-0001</text>
+      <text x="48" y="506" font-size="12" fill="#6B7186">Transporte · Unare</text>
+      <rect x="320" y="474" width="660" height="40" rx="4" fill="#B71C2C"/>
+      <rect x="320" y="474" width="143" height="40" rx="4" fill="#1B2A5E"/>
+      <text x="820" y="542" font-size="16" font-weight="bold" fill="#B71C2C">138 · 4,6×</text>
+    </g>
+  </g>
+  <g id="remate" data-pptx-bounds="48 598 960 58">
+    <rect x="48" y="602" width="960" height="54" rx="10" fill="#1B2A5E"/>
+    <text x="80" y="636" font-size="16" fill="#FFFFFF">La duración real fue entre <tspan font-weight="bold" fill="#ECAA22">3,8 y 5,6 veces</tspan> el tiempo de ley. Uno de cada cuatro procesos quedó desierto.</text>
+  </g>
+</svg>

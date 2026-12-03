@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" lang="es-VE" data-pptx-page-role="content" font-family="Segoe UI, Arial, sans-serif">
+  <rect id="bg" data-pptx-role="background" x="0" y="0" width="1280" height="720" fill="#F4F6F9" />
+  <g id="barra-avance" data-pptx-role="decoration" data-pptx-bounds="0 0 122 8">
+    <rect x="0" y="0" width="122" height="8" fill="#1595C9" />
+  </g>
+  <g id="titulo" data-pptx-bounds="60 40 1160 92" font-weight="bold">
+    <text x="64" y="68" font-size="15" fill="#1595C9" letter-spacing="2">INTRODUCCIÓN</text>
+    <text x="64" y="114" font-size="38" fill="#0E2E4D">Contratar a tiempo es parte del servicio</text>
+  </g>
+  <g id="intro-texto" data-pptx-bounds="60 158 560 180" fill="#3C4A5A" font-size="20">
+    <text x="64" y="192">La contratación en PDVSA y sus empresas<tspan x="64" dy="28">mixtas se rige por la Ley de Contrataciones</tspan><tspan x="64" dy="28">Públicas: modalidades, lapsos e instancias</tspan><tspan x="64" dy="28">para cada decisión.</tspan></text>
+    <text x="64" y="316">Dos servicios son críticos para la operación</text>
+  </g>
+  <g id="servicios" data-pptx-bounds="60 350 560 150">
+    <g id="serv-comidas">
+      <circle cx="96" cy="400" r="34" fill="#1595C9" fill-opacity="0.12" />
+      <use data-icon="tabler-filled/tools-kitchen-2" x="76" y="380" width="40" height="40" fill="#1595C9" />
+      <text x="152" y="394" font-size="22" font-weight="bold" fill="#0E2E4D">Comidas empacadas</text>
+      <text x="152" y="422" font-size="17" fill="#6B7A89">Alimentación del personal administrativo</text>
+    </g>
+    <g id="serv-transporte">
+      <circle cx="96" cy="470" r="34" fill="#1595C9" fill-opacity="0.12" />
+      <use data-icon="tabler-filled/truck" x="76" y="450" width="40" height="40" fill="#1595C9" />
+      <text x="152" y="464" font-size="22" font-weight="bold" fill="#0E2E4D">Transporte administrativo</text>
+      <text x="152" y="492" font-size="17" fill="#6B7A89">Traslado del personal, edificio PDVSA-CVP</text>
+    </g>
+  </g>
+  <g id="problema" data-pptx-bounds="660 158 560 400">
+    <rect x="660" y="158" width="560" height="400" rx="16" fill="#0E2E4D" />
+    <text x="696" y="212" font-size="16" font-weight="bold" fill="#6FC6EA" letter-spacing="2">EL PROBLEMA</text>
+    <text x="696" y="300" font-size="112" font-weight="bold" fill="#FFFFFF">30</text>
+    <text x="872" y="300" font-size="26" fill="#AEC2D6">días hábiles<tspan x="872" dy="34">es el lapso de ley</tspan></text>
+    <rect x="696" y="340" width="488" height="1" fill="#2A4A6A" />
+    <text x="696" y="394" font-size="24" font-weight="bold" fill="#FFFFFF">Pero los procesos reales</text>
+    <text x="696" y="430" font-size="24" font-weight="bold" fill="#FFFFFF">tardaron <tspan fill="#F0B64A">hasta 138 d.h.</tspan></text>
+    <text x="696" y="494" font-size="19" fill="#AEC2D6">La pasantía diagnosticó dónde se pierde</text>
+    <text x="696" y="520" font-size="19" fill="#AEC2D6">el tiempo y propuso cómo recuperarlo.</text>
+  </g>
+  <g id="pie" data-pptx-role="footer" data-pptx-bounds="60 678 1160 28" fill="#8392A2" font-size="13">
+    <text x="64" y="696">Wilfren Morales · Pasantía E.M. PetroUrica, S.A.</text>
+    <text x="1216" y="696" font-weight="bold" text-anchor="end">02</text>
+  </g>
+</svg>

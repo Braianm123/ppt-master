@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" lang="es-VE" data-pptx-page-role="content" font-family="Segoe UI, Arial, sans-serif">
+  <rect id="bg" data-pptx-role="background" x="0" y="0" width="1280" height="720" fill="#F4F6F9" />
+  <g id="barra-avance" data-pptx-role="decoration" data-pptx-bounds="0 0 732 8">
+    <rect x="0" y="0" width="732" height="8" fill="#1595C9" />
+  </g>
+  <g id="titulo" data-pptx-bounds="60 40 1160 92" font-weight="bold">
+    <text x="64" y="68" font-size="15" fill="#1595C9" letter-spacing="2">ANÁLISIS COMPARATIVO</text>
+    <text x="64" y="114" font-size="38" fill="#0E2E4D">Dónde se concentra el tiempo</text>
+  </g>
+  <g id="tabla" data-pptx-bounds="60 150 1160 420">
+    <rect x="60" y="150" width="1160" height="420" rx="14" fill="#FFFFFF" />
+    <rect x="60" y="150" width="1160" height="64" rx="14" fill="#0E2E4D" />
+    <rect x="60" y="188" width="1160" height="26" fill="#0E2E4D" />
+    <g font-size="15" font-weight="bold" fill="#FFFFFF" text-anchor="middle">
+      <text x="520" y="190">Desierto</text>
+      <text x="700" y="190">Comidas</text>
+      <text x="880" y="190">Transp. S. Félix</text>
+      <text x="1070" y="190">Transp. Unare</text>
+    </g>
+    <g font-size="13" fill="#8FB7D6" text-anchor="middle">
+      <text x="520" y="208">A-127-24-0006</text>
+      <text x="700" y="208">A-127-23-0005</text>
+      <text x="880" y="208">A-127-25-0002</text>
+      <text x="1070" y="208">A-127-25-0001</text>
+    </g>
+    <g fill="#1595C9" fill-opacity="0.05"><rect x="60" y="214" width="1160" height="84" /><rect x="60" y="382" width="1160" height="84" /></g>
+    <g font-size="15" font-weight="bold" fill="#0E2E4D"><text x="88" y="262">Fase crítica</text><text x="88" y="346">Intervalo más largo</text><text x="88" y="430">Zona vital (Pareto)</text><text x="88" y="520">Exceso sobre la ley</text></g>
+    <g font-size="15" fill="#4A5A6A" text-anchor="middle">
+      <text x="520" y="252">Revisión</text><text x="520" y="272">Comisión</text><text x="520" y="292" font-weight="bold" fill="#0E2E4D">21 d.h. (38 %)</text>
+      <text x="700" y="252">Preparación</text><text x="700" y="272">y publicación</text><text x="700" y="292" font-weight="bold" fill="#0E2E4D">63 d.h. (55 %)</text>
+      <text x="880" y="262">Evaluación</text><text x="880" y="292" font-weight="bold" fill="#0E2E4D">80 d.h. (65 %)</text>
+      <text x="1070" y="262">Evaluación</text><text x="1070" y="292" font-weight="bold" fill="#0E2E4D">88 d.h. (64 %)</text>
+      <text x="520" y="340">Nueva solicitud</text><text x="520" y="360" font-weight="bold" fill="#0E2E4D">MPB · 12 d.h.</text>
+      <text x="700" y="340">Aprobación</text><text x="700" y="360" font-weight="bold" fill="#0E2E4D">Junta Dir. · 56 d.h.</text>
+      <text x="880" y="340">Verificación</text><text x="880" y="360" font-weight="bold" fill="#C8362C">SIEV · 50 d.h.</text>
+      <text x="1070" y="340">Verificación</text><text x="1070" y="360" font-weight="bold" fill="#C8362C">SIEV · 59 d.h.</text>
+      <text x="520" y="430">7 de 14 · 82 %</text>
+      <text x="700" y="430">8 de 20 · 82 %</text>
+      <text x="880" y="430">5 de 16 · 80 %</text>
+      <text x="1070" y="430">6 de 19 · 83 %</text>
+    </g>
+    <g font-size="26" font-weight="bold" text-anchor="middle" fill="#C8362C">
+      <text x="520" y="524">+46</text>
+      <text x="700" y="524">+85</text>
+      <text x="880" y="524">+94</text>
+      <text x="1070" y="524">+108</text>
+    </g>
+    <line x1="340" y1="214" x2="340" y2="548" stroke="#0E2E4D" stroke-opacity="0.08" stroke-width="1" />
+  </g>
+  <g id="remate" data-pptx-bounds="60 584 1160 44">
+    <text x="64" y="614" font-size="19" fill="#3C4A5A">En cada proceso, <tspan font-weight="bold" fill="#0E2E4D">menos de la mitad de los intervalos explica el 80 %</tspan> de la duración: hay pocos puntos donde actuar.</text>
+  </g>
+  <g id="pie" data-pptx-role="footer" data-pptx-bounds="60 678 1160 28" fill="#8392A2" font-size="13">
+    <text x="64" y="696">Wilfren Morales · Pasantía E.M. PetroUrica, S.A.</text>
+    <text x="1216" y="696" font-weight="bold" text-anchor="end">12</text>
+  </g>
+</svg>

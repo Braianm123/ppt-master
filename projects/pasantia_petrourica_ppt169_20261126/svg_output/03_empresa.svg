@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" lang="es-VE" data-pptx-page-role="content" font-family="Segoe UI, Arial, sans-serif">
+  <rect id="bg" data-pptx-role="background" x="0" y="0" width="1280" height="720" fill="#F4F6F9"/>
+  <g id="barra-avance" data-pptx-role="decoration" data-pptx-bounds="0 0 183 8">
+    <rect x="0" y="0" width="183" height="8" fill="#1595C9"/>
+  </g>
+  <g id="titulo" data-pptx-bounds="60 40 1160 92" font-weight="bold">
+    <text x="64" y="68" font-size="15" fill="#1595C9" letter-spacing="2">DESCRIPCIÓN DE LA EMPRESA</text>
+    <text x="64" y="114" font-size="38" fill="#0E2E4D">Dónde se desarrolló la pasantía</text>
+  </g>
+  <g id="empresa" data-pptx-bounds="60 152 575 300">
+    <rect x="60" y="156" width="575" height="296" rx="16" fill="#FFFFFF"/>
+    <rect x="60" y="156" width="575" height="8" fill="#0E2E4D"/>
+    <use data-icon="tabler-filled/droplet" x="88" y="188" width="36" height="36" fill="#1D6FA3"/>
+    <text x="136" y="214" font-size="24" font-weight="bold" fill="#0E2E4D">E.M. PetroUrica, S.A.</text>
+    <text x="88" y="252" font-size="18" fill="#4A5A6A">Empresa mixta fundada en 2010 para explotar<tspan x="88" dy="26">el Bloque Junín 4 de la Faja del Orinoco.</tspan></text>
+    <g font-size="18">
+      <text x="88" y="332" fill="#0E2E4D" font-weight="bold">60 % PDVSA</text>
+      <text x="250" y="332" fill="#6B7A89">·</text>
+      <text x="272" y="332" fill="#0E2E4D" font-weight="bold">40 % CNPC</text>
+    </g>
+    <text x="88" y="374" font-size="18" fill="#4A5A6A">Crudo extrapesado · meta de 32° API</text>
+    <text x="88" y="414" font-size="18" fill="#4A5A6A">Sede: Edificio PDVSA-CVP, Puerto Ordaz</text>
+  </g>
+  <g id="gerencia" data-pptx-bounds="655 152 565 300">
+    <rect x="655" y="156" width="565" height="296" rx="16" fill="#0E2E4D"/>
+    <rect x="655" y="156" width="565" height="8" fill="#1595C9"/>
+    <use data-icon="tabler-filled/briefcase" x="683" y="188" width="36" height="36" fill="#6FC6EA"/>
+    <text x="731" y="214" font-size="24" font-weight="bold" fill="#FFFFFF">Gerencia de Contratación</text>
+    <text x="683" y="252" font-size="18" fill="#AEC2D6">Planifica, controla y gestiona los procesos<tspan x="683" dy="26">de contratación de servicios y obras.</tspan></text>
+    <text x="683" y="330" font-size="18" fill="#FFFFFF">Rige su gestión por la Ley de Contrataciones</text>
+    <text x="683" y="356" font-size="18" fill="#FFFFFF">Públicas y el Manual Corporativo de PDVSA.</text>
+    <rect x="683" y="384" width="509" height="1" fill="#2A4A6A"/>
+    <text x="683" y="424" font-size="19" fill="#F0B64A" font-weight="bold">Solo 4 de 10 posiciones ocupadas</text>
+  </g>
+  <g id="valores" data-pptx-bounds="60 486 1160 90">
+    <text x="64" y="512" font-size="15" font-weight="bold" fill="#6B7A89" letter-spacing="2">VALORES DE LA GESTIÓN</text>
+    <g font-size="18" fill="#0E2E4D">
+      <text x="64" y="552">Legalidad</text>
+      <text x="236" y="552">Transparencia</text>
+      <text x="456" y="552">Ética e integridad</text>
+      <text x="720" y="552">Oportunidad</text>
+      <text x="918" y="552">Eficiencia</text>
+      <text x="1064" y="552">Trabajo en equipo</text>
+    </g>
+    <rect x="64" y="566" width="1156" height="2" fill="#1595C9" fill-opacity="0.25"/>
+  </g>
+  <g id="pie" data-pptx-role="footer" data-pptx-bounds="60 678 1160 28" fill="#8392A2" font-size="13">
+    <text x="64" y="696">Wilfren Morales · Pasantía E.M. PetroUrica, S.A.</text>
+    <text x="1216" y="696" font-weight="bold" text-anchor="end">03</text>
+  </g>
+</svg>

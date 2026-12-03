@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1056 816" lang="es-VE" data-pptx-page-role="content" font-family="Arial, sans-serif">
+  <image id="bg" data-pptx-role="background" href="../images/bg_content.jpg" x="0" y="0" width="1056" height="816" preserveAspectRatio="none"/>
+  <g id="barra-avance" data-pptx-role="decoration" data-pptx-bounds="0 0 452 7">
+    <rect x="0" y="0" width="452" height="7" fill="#B71C2C"/>
+  </g>
+  <g id="encabezado" data-pptx-bounds="48 40 960 90">
+    <text x="48" y="66" font-size="13" font-weight="bold" fill="#B71C2C" letter-spacing="1">DIAGRAMA DE GANTT · A-127-24-0006 (COMIDAS, DESIERTO)</text>
+    <text x="48" y="104" font-size="30" font-weight="bold" fill="#1B2A5E">El proceso que quedó desierto</text>
+    <text x="1008" y="66" font-size="13" font-weight="bold" fill="#8FA0D0" text-anchor="end">09</text>
+    <rect x="48" y="118" width="960" height="2" fill="#1B2A5E" fill-opacity="0.12"/>
+  </g>
+  <g id="kpis" data-pptx-bounds="48 142 960 96">
+    <rect x="48" y="146" width="222" height="88" rx="8" fill="#FBE9EB"/>
+    <rect x="294" y="146" width="222" height="88" rx="8" fill="#FBE9EB"/>
+    <rect x="540" y="146" width="222" height="88" rx="8" fill="#FBE9EB"/>
+    <rect x="786" y="146" width="222" height="88" rx="8" fill="#FBE9EB"/>
+    <g font-size="11" font-weight="bold" fill="#8A6E72" letter-spacing="1"><text x="70" y="174">DURACIÓN REAL</text><text x="316" y="174">TIEMPO DE LEY</text><text x="562" y="174">EXCESO SOBRE LA LEY</text><text x="808" y="174">OFERTAS RECIBIDAS</text></g>
+    <text x="70" y="212" font-size="30" font-weight="bold" fill="#1B2A5E">56 <tspan font-size="15" font-weight="normal" fill="#535E85">d. hábiles</tspan></text>
+    <text x="316" y="212" font-size="30" font-weight="bold" fill="#1B2A5E">10 <tspan font-size="15" font-weight="normal" fill="#535E85">días</tspan></text>
+    <text x="562" y="212" font-size="30" font-weight="bold" fill="#B71C2C">+46 <tspan font-size="15" font-weight="normal" fill="#535E85">(5,6×)</tspan></text>
+    <text x="808" y="212" font-size="30" font-weight="bold" fill="#B71C2C">0</text>
+  </g>
+  <g id="gantt" data-pptx-bounds="48 256 960 324">
+    <g id="grid" stroke="#1B2A5E" stroke-opacity="0.12" stroke-width="1">
+      <line x1="360" y1="286" x2="360" y2="520"/><line x1="573" y1="286" x2="573" y2="520"/><line x1="787" y1="286" x2="787" y2="520"/><line x1="1000" y1="286" x2="1000" y2="520"/>
+    </g>
+    <g font-size="12" fill="#8A93A8" text-anchor="middle"><text x="360" y="540">0</text><text x="573" y="540">20</text><text x="787" y="540">40</text><text x="1000" y="540">60</text></g>
+    <text x="680" y="566" font-size="13" fill="#6B7186" text-anchor="middle">Días hábiles desde la Solicitud de Pedido</text>
+    <g font-size="14" fill="#333A4F">
+      <text x="48" y="305">1. Solicitud y Presupuesto Base</text>
+      <text x="48" y="345">2. Revisión Comisión y Junta</text>
+      <text x="48" y="385">3. Preparación y publicación</text>
+      <text x="48" y="425">4. Convocatoria y apertura</text>
+      <text x="48" y="465">5. Declaratoria de desierto</text>
+    </g>
+    <g id="barras">
+      <rect x="360" y="291" width="43" height="22" rx="2" fill="#1B2A5E"/>
+      <rect x="403" y="331" width="224" height="22" rx="2" fill="#B71C2C"/>
+      <rect x="627" y="371" width="139" height="22" rx="2" fill="#1B2A5E"/>
+      <rect x="766" y="411" width="160" height="22" rx="2" fill="#1B2A5E"/>
+      <rect x="925" y="451" width="22" height="22" rx="2" fill="#1B2A5E"/>
+    </g>
+    <g font-size="12" font-weight="bold" fill="#B71C2C"><text x="637" y="347">21 d.h. · fase crítica (38 %)</text></g>
+  </g>
+  <g id="leyenda-nota" data-pptx-bounds="48 584 960 72">
+    <rect x="48" y="588" width="15" height="15" rx="2" fill="#1B2A5E"/><text x="70" y="601" font-size="13" fill="#444B60">Fase</text>
+    <rect x="150" y="588" width="15" height="15" rx="2" fill="#B71C2C"/><text x="172" y="601" font-size="13" fill="#444B60">Fase crítica (mayor duración)</text>
+    <text x="48" y="638" font-size="14" fill="#333A4F">El proceso fue devuelto por observaciones y el Presupuesto Base se repidió <tspan font-weight="bold" fill="#1B2A5E">12 d.h.</tspan> después. Ninguna empresa presentó oferta.</text>
+  </g>
+</svg>

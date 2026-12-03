@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" lang="es-VE" data-pptx-page-role="ending" font-family="Georgia, 'Times New Roman', serif">
+  <rect id="bg" data-pptx-role="background" x="0" y="0" width="1280" height="720" fill="#FFFFFF"/>
+  <g id="cierre-mensaje" data-pptx-bounds="32 250 1216 230">
+    <text x="640" y="360" font-size="78" font-weight="bold" fill="#2E3566" text-anchor="middle">MUCHAS GRACIAS</text>
+    <rect x="540" y="398" width="200" height="3" fill="#6A7FC8" />
+    <text x="640" y="452" font-size="24" fill="#434A6B" text-anchor="middle">Promoción, difusión y evaluación de eventos</text>
+  </g>
+  <g id="cierre-autor" data-pptx-bounds="240 500 800 80" text-anchor="middle">
+    <text x="640" y="534" font-size="17" fill="#2E3566">Anielys Nieves · Maikedenie Ramírez · Ángela Yépez · Stefany Hernández</text>
+    <text x="640" y="560" font-size="15" fill="#434A6B">Cátedra: Gestión de Eventos · UDO Núcleo Bolívar · Diciembre 2026</text>
+  </g>
+</svg>

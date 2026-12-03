@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" lang="es-VE" data-pptx-page-role="content" font-family="Segoe UI, Arial, sans-serif">
+  <rect id="bg" data-pptx-role="background" x="0" y="0" width="1280" height="720" fill="#F4F6F9"/>
+  <g id="barra-avance" data-pptx-role="decoration" data-pptx-bounds="0 0 244 8">
+    <rect x="0" y="0" width="244" height="8" fill="#1595C9"/>
+  </g>
+  <g id="titulo" data-pptx-bounds="60 40 1160 92" font-weight="bold">
+    <text x="64" y="68" font-size="15" fill="#1595C9" letter-spacing="2">ACTIVIDAD ASIGNADA Y OBJETIVO</text>
+    <text x="64" y="114" font-size="38" fill="#0E2E4D">Una meta clara: medir para mejorar</text>
+  </g>
+  <g id="objetivo" data-pptx-bounds="60 158 700 230">
+    <circle cx="104" cy="208" r="40" fill="#1595C9"/>
+    <use data-icon="tabler-filled/flag" x="80" y="184" width="48" height="48" fill="#FFFFFF"/>
+    <text x="168" y="200" font-size="15" font-weight="bold" fill="#1595C9" letter-spacing="2">OBJETIVO GENERAL</text>
+    <text x="168" y="240" font-size="27" font-weight="bold" fill="#0E2E4D">Proponer mejoras en los tiempos</text>
+    <text x="168" y="274" font-size="27" font-weight="bold" fill="#0E2E4D">de contratación de los procesos</text>
+    <text x="168" y="308" font-size="27" font-weight="bold" fill="#0E2E4D">medulares de comidas y transporte.</text>
+    <text x="64" y="370" font-size="18" fill="#4A5A6A">Analizar y documentar cada fase, hasta la adjudicación del contrato.</text>
+  </g>
+  <g id="fuentes" data-pptx-bounds="60 412 700 260">
+    <text x="64" y="444" font-size="15" font-weight="bold" fill="#6B7A89" letter-spacing="2">FUENTES DE INFORMACIÓN</text>
+    <g id="f1"><use data-icon="tabler-filled/file-text" x="64" y="466" width="26" height="26" fill="#1D6FA3"/><text x="104" y="486" font-size="18" fill="#0E2E4D">Expedientes de contratación de los 4 procesos</text></g>
+    <g id="f2"><use data-icon="tabler-filled/scale" x="64" y="512" width="26" height="26" fill="#1D6FA3"/><text x="104" y="532" font-size="18" fill="#0E2E4D">Ley de Contrataciones Públicas y su Reglamento</text></g>
+    <g id="f3"><use data-icon="tabler-filled/clipboard-list" x="64" y="558" width="26" height="26" fill="#1D6FA3"/><text x="104" y="578" font-size="18" fill="#0E2E4D">Manual Corporativo de Contratación de PDVSA</text></g>
+    <g id="f4"><use data-icon="tabler-filled/settings" x="64" y="604" width="26" height="26" fill="#1D6FA3"/><text x="104" y="624" font-size="18" fill="#0E2E4D">Flujograma y tiempos de ley de la Gerencia</text></g>
+  </g>
+  <g id="alcance" data-pptx-bounds="800 158 420 514">
+    <rect x="800" y="158" width="420" height="514" rx="16" fill="#0E2E4D"/>
+    <text x="832" y="212" font-size="16" font-weight="bold" fill="#6FC6EA" letter-spacing="2">ALCANCE DEL ESTUDIO</text>
+    <text x="832" y="276" font-size="80" font-weight="bold" fill="#FFFFFF">4</text>
+    <text x="832" y="312" font-size="20" fill="#AEC2D6">procesos de Concurso Abierto<tspan x="832" dy="26">analizados en profundidad</tspan></text>
+    <rect x="832" y="356" width="356" height="1" fill="#2A4A6A"/>
+    <text x="832" y="404" font-size="19" fill="#FFFFFF">De la Solicitud de Pedido</text>
+    <text x="832" y="430" font-size="19" fill="#FFFFFF">a la firma del contrato</text>
+    <rect x="832" y="470" width="356" height="1" fill="#2A4A6A"/>
+    <text x="832" y="520" font-size="18" fill="#AEC2D6">Entrega: diagnóstico, indicadores</text>
+    <text x="832" y="546" font-size="18" fill="#AEC2D6">y propuesta de optimización,</text>
+    <text x="832" y="572" font-size="18" fill="#AEC2D6">validada y socializada.</text>
+    <text x="832" y="628" font-size="16" fill="#F0B64A" font-weight="bold">16 semanas de pasantía</text>
+  </g>
+  <g id="pie" data-pptx-role="footer" data-pptx-bounds="60 678 1160 28" fill="#8392A2" font-size="13">
+    <text x="64" y="696">Wilfren Morales · Pasantía E.M. PetroUrica, S.A.</text>
+    <text x="1216" y="696" font-weight="bold" text-anchor="end">04</text>
+  </g>
+</svg>

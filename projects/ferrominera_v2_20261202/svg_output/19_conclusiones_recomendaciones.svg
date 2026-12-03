@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" lang="es-VE" data-pptx-page-role="content" font-family="Segoe UI, Arial, sans-serif">
+  <rect id="bg" data-pptx-role="background" x="0" y="0" width="1280" height="720" fill="#F4F7FA"/>
+  <g id="barra-avance" data-pptx-role="decoration" data-pptx-bounds="0 0 1158 10">
+    <rect x="0" y="0" width="1158" height="10" fill="#1497C4"/>
+  </g>
+  <g id="titulo" data-pptx-bounds="60 40 1160 90" font-weight="bold">
+    <text x="64" y="66" font-size="16" fill="#1497C4" letter-spacing="3">CONCLUSIONES Y RECOMENDACIONES</text>
+    <text x="64" y="112" font-size="40" fill="#0B2545">Del diagnóstico a la acción</text>
+  </g>
+  <g id="conclusiones" data-pptx-bounds="60 150 560 510">
+    <rect x="60" y="154" width="560" height="502" rx="14" fill="#FFFFFF"/>
+    <rect x="60" y="154" width="560" height="7" fill="#0B2545"/>
+    <text x="88" y="198" font-size="15" font-weight="bold" fill="#1497C4" letter-spacing="2">CONCLUSIONES</text>
+    <g id="c1"><text x="88" y="252" font-size="30" font-weight="bold" fill="#1497C4">01</text><text x="150" y="240" font-size="19" font-weight="bold" fill="#0B2545">Objetivo cumplido</text><text x="150" y="266" font-size="15" fill="#4A5A6A">Una sola base de datos para el mantenimiento de frío</text></g>
+    <g id="c2"><text x="88" y="330" font-size="30" font-weight="bold" fill="#1497C4">02</text><text x="150" y="318" font-size="19" font-weight="bold" fill="#0B2545">Inventario depurado</text><text x="150" y="344" font-size="15" fill="#4A5A6A">690 equipos clasificados por tipo y criticidad</text></g>
+    <g id="c3"><text x="88" y="408" font-size="30" font-weight="bold" fill="#1497C4">03</text><text x="150" y="396" font-size="19" font-weight="bold" fill="#0B2545">Indicadores automáticos</text><text x="150" y="422" font-size="15" fill="#4A5A6A">Cumplimiento, MTBF, MTTR, disponibilidad y Pareto</text></g>
+    <g id="c4"><text x="88" y="486" font-size="30" font-weight="bold" fill="#1497C4">04</text><text x="150" y="474" font-size="19" font-weight="bold" fill="#0B2545">Recepción favorable</text><text x="150" y="500" font-size="15" fill="#4A5A6A">Personal y supervisión validaron la propuesta</text></g>
+    <rect x="88" y="528" width="504" height="100" rx="10" fill="#1497C4" fill-opacity="0.08"/>
+    <text x="112" y="566" font-size="16" fill="#0B2545">La mejora es alcanzable con los <tspan font-weight="bold">propios datos</tspan>: publicar</text>
+    <text x="112" y="592" font-size="16" fill="#0B2545">en 6–10 d.h. y recaudos en 5 d.h. ya se logran hoy.</text>
+  </g>
+  <g id="recomendaciones" data-pptx-bounds="645 150 575 510">
+    <rect x="645" y="154" width="575" height="502" rx="14" fill="#FFFFFF"/>
+    <rect x="645" y="154" width="575" height="7" fill="#1497C4"/>
+    <text x="673" y="198" font-size="15" font-weight="bold" fill="#1497C4" letter-spacing="2">RECOMENDACIONES</text>
+    <g font-size="17" font-weight="bold" fill="#FFFFFF"><circle cx="690" cy="238" r="16" fill="#0B2545"/><text x="690" y="244" text-anchor="middle">1</text><circle cx="690" cy="306" r="16" fill="#0B2545"/><text x="690" y="312" text-anchor="middle">2</text><circle cx="690" cy="374" r="16" fill="#0B2545"/><text x="690" y="380" text-anchor="middle">3</text><circle cx="690" cy="442" r="16" fill="#0B2545"/><text x="690" y="448" text-anchor="middle">4</text><circle cx="690" cy="510" r="16" fill="#0B2545"/><text x="690" y="516" text-anchor="middle">5</text><circle cx="690" cy="578" r="16" fill="#1497C4"/><text x="690" y="584" text-anchor="middle">6</text></g>
+    <g><text x="722" y="234" font-size="18" font-weight="bold" fill="#0B2545">Adoptar TPM FMO</text><text x="722" y="256" font-size="14" fill="#4A5A6A">De forma progresiva, como fuente oficial</text></g>
+    <g><text x="722" y="302" font-size="18" font-weight="bold" fill="#0B2545">Completar el año de instalación</text><text x="722" y="324" font-size="14" fill="#4A5A6A">Para medir antigüedad y planificar reemplazos</text></g>
+    <g><text x="722" y="370" font-size="18" font-weight="bold" fill="#0B2545">Registrar temperaturas</text><text x="722" y="392" font-size="14" fill="#4A5A6A">Detectar a tiempo el bajo desempeño</text></g>
+    <g><text x="722" y="438" font-size="18" font-weight="bold" fill="#0B2545">Priorizar la criticidad A</text><text x="722" y="460" font-size="14" fill="#4A5A6A">Atender primero sus preventivos vencidos</text></g>
+    <g><text x="722" y="506" font-size="18" font-weight="bold" fill="#0B2545">Atacar las causas vitales</text><text x="722" y="528" font-size="14" fill="#4A5A6A">Fugas, compresor y fallas eléctricas</text></g>
+    <g><text x="722" y="574" font-size="18" font-weight="bold" fill="#0B2545">Avanzar hacia TPM e ISO 55001</text><text x="722" y="596" font-size="14" fill="#4A5A6A">Gestión de activos alineada con la estrategia</text></g>
+  </g>
+  <g id="pie" data-pptx-role="footer" data-pptx-bounds="60 676 1160 28" fill="#6B7A89" font-size="14">
+    <text x="64" y="696">Braian Moreno · Pasantía CVG Ferrominera Orinoco</text>
+    <text x="1216" y="696" font-weight="bold" text-anchor="end">19</text>
+  </g>
+</svg>

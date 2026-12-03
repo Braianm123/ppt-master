@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" lang="es-VE" data-pptx-page-role="content" font-family="Segoe UI, Arial, sans-serif">
+  <rect id="bg" data-pptx-role="background" x="0" y="0" width="1280" height="720" fill="#F4F6F9"/>
+  <g id="barra-avance" data-pptx-role="decoration" data-pptx-bounds="0 0 1219 8">
+    <rect x="0" y="0" width="1219" height="8" fill="#1595C9"/>
+  </g>
+  <g id="titulo" data-pptx-bounds="60 40 1160 92" font-weight="bold">
+    <text x="64" y="68" font-size="15" fill="#1595C9" letter-spacing="2">RECOMENDACIONES</text>
+    <text x="64" y="114" font-size="38" fill="#0E2E4D">Qué hacer, y quién</text>
+  </g>
+  <g id="r1" data-pptx-bounds="60 154 373 462">
+    <rect x="60" y="158" width="373" height="458" rx="14" fill="#0E2E4D"/>
+    <use data-icon="tabler-filled/briefcase" x="88" y="188" width="34" height="34" fill="#6FC6EA"/>
+    <text x="88" y="256" font-size="22" font-weight="bold" fill="#FFFFFF">A la Gerencia</text>
+    <text x="88" y="280" font-size="22" font-weight="bold" fill="#FFFFFF">de Contratación</text>
+    <g font-size="16" fill="#AEC2D6">
+      <text x="88" y="326">Implementar el procedimiento,</text>
+      <text x="88" y="348">empezando por controles de bajo costo.</text>
+      <text x="88" y="388">Calcular los 7 indicadores al cierre</text>
+      <text x="88" y="410">de cada proceso y consolidarlos.</text>
+      <text x="88" y="450">Seguimiento semanal de la evaluación,</text>
+      <text x="88" y="472">con plazos para la SIEV (DSI).</text>
+      <text x="88" y="512">Enviar recaudos y pólizas con la</text>
+      <text x="88" y="534">notificación; sondeo de mercado en RNC.</text>
+      <text x="88" y="574">Formalizar el manual del proceso</text>
+      <text x="88" y="596">optimizado con metas e indicadores.</text>
+    </g>
+  </g>
+  <g id="r2" data-pptx-bounds="453 154 373 462">
+    <rect x="453" y="158" width="373" height="458" rx="14" fill="#FFFFFF"/>
+    <use data-icon="tabler-filled/droplet" x="481" y="188" width="34" height="34" fill="#1D6FA3"/>
+    <text x="481" y="256" font-size="22" font-weight="bold" fill="#0E2E4D">A la Empresa</text>
+    <text x="481" y="280" font-size="22" font-weight="bold" fill="#0E2E4D">PetroUrica</text>
+    <g font-size="16" fill="#4A5A6A">
+      <text x="481" y="330">Evaluar la ocupación de las</text>
+      <text x="481" y="352">posiciones vacantes de la Gerencia:</text>
+      <text x="481" y="374">solo 4 de 10 están cubiertas.</text>
+      <text x="481" y="432">Acordar plazos de respuesta con</text>
+      <text x="481" y="454">Ingeniería de Costos, Servicios</text>
+      <text x="481" y="476">Generales, la Gerencia de DSI y</text>
+      <text x="481" y="498">Asuntos Legales para sus</text>
+      <text x="481" y="520">actividades dentro del proceso.</text>
+    </g>
+  </g>
+  <g id="r3" data-pptx-bounds="846 154 374 462">
+    <rect x="846" y="158" width="374" height="458" rx="14" fill="#FFFFFF"/>
+    <use data-icon="tabler-filled/writing" x="874" y="188" width="34" height="34" fill="#1D6FA3"/>
+    <text x="874" y="256" font-size="22" font-weight="bold" fill="#0E2E4D">A pasantes y</text>
+    <text x="874" y="280" font-size="22" font-weight="bold" fill="#0E2E4D">a la Universidad</text>
+    <g font-size="16" fill="#4A5A6A">
+      <text x="874" y="330">Ampliar el análisis a otros servicios,</text>
+      <text x="874" y="352">modalidades y un mayor número de</text>
+      <text x="874" y="374">procesos, para comprobar los patrones.</text>
+      <text x="874" y="432">Validar con las unidades las causas</text>
+      <text x="874" y="454">de las demoras y medir el efecto de</text>
+      <text x="874" y="476">la propuesta una vez implementada,</text>
+      <text x="874" y="498">comparando los indicadores contra</text>
+      <text x="874" y="520">la línea base de este informe.</text>
+    </g>
+  </g>
+  <g id="pie" data-pptx-role="footer" data-pptx-bounds="60 678 1160 28" fill="#8392A2" font-size="13">
+    <text x="64" y="696">Wilfren Morales · Pasantía E.M. PetroUrica, S.A.</text>
+    <text x="1216" y="696" font-weight="bold" text-anchor="end">20</text>
+  </g>
+</svg>

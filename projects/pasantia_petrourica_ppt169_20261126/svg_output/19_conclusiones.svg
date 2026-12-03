@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" lang="es-VE" data-pptx-page-role="content" font-family="Segoe UI, Arial, sans-serif">
+  <rect id="bg" data-pptx-role="background" x="0" y="0" width="1280" height="720" fill="#F4F6F9"/>
+  <g id="barra-avance" data-pptx-role="decoration" data-pptx-bounds="0 0 1158 8">
+    <rect x="0" y="0" width="1158" height="8" fill="#1595C9"/>
+  </g>
+  <g id="titulo" data-pptx-bounds="60 40 1160 92" font-weight="bold">
+    <text x="64" y="68" font-size="15" fill="#1595C9" letter-spacing="2">CONCLUSIONES</text>
+    <text x="64" y="114" font-size="38" fill="#0E2E4D">Qué dejó el análisis</text>
+  </g>
+  <g id="c1" data-pptx-bounds="60 154 575 140">
+    <rect x="60" y="158" width="575" height="132" rx="12" fill="#FFFFFF"/>
+    <text x="88" y="196" font-size="44" font-weight="bold" fill="#C8362C">0 / 4</text>
+    <text x="88" y="238" font-size="19" font-weight="bold" fill="#0E2E4D">Ningún proceso cumplió la ley</text>
+    <text x="88" y="266" font-size="16" fill="#4A5A6A">115, 124 y 138 d.h. frente a 30; el desierto,</text>
+    <text x="88" y="286" font-size="16" fill="#4A5A6A">56 d.h. El TCC promedio fue 125,7 d.h.</text>
+  </g>
+  <g id="c2" data-pptx-bounds="645 154 575 140">
+    <rect x="645" y="158" width="575" height="132" rx="12" fill="#FFFFFF"/>
+    <text x="673" y="196" font-size="44" font-weight="bold" fill="#0E2E4D">80 %</text>
+    <text x="673" y="238" font-size="19" font-weight="bold" fill="#0E2E4D">El tiempo se concentra</text>
+    <text x="673" y="266" font-size="16" fill="#4A5A6A">En cada proceso, menos de la mitad de los</text>
+    <text x="673" y="286" font-size="16" fill="#4A5A6A">intervalos explica el 80 % de la duración.</text>
+  </g>
+  <g id="c3" data-pptx-bounds="60 306 575 140">
+    <rect x="60" y="310" width="575" height="132" rx="12" fill="#FFFFFF"/>
+    <use data-icon="tabler-filled/hourglass" x="88" y="334" width="34" height="34" fill="#C8362C"/>
+    <text x="136" y="360" font-size="19" font-weight="bold" fill="#0E2E4D">La evaluación es lo más crítico</text>
+    <text x="88" y="398" font-size="16" fill="#4A5A6A">La verificación SIEV abierta 77–82 d.h. en</text>
+    <text x="88" y="418" font-size="16" fill="#4A5A6A">transporte; la Junta tomó 56 d.h. en comidas.</text>
+  </g>
+  <g id="c4" data-pptx-bounds="645 306 575 140">
+    <rect x="645" y="310" width="575" height="132" rx="12" fill="#FFFFFF"/>
+    <use data-icon="tabler-filled/gauge" x="673" y="334" width="34" height="34" fill="#D08A1E"/>
+    <text x="721" y="360" font-size="19" font-weight="bold" fill="#0E2E4D">Los indicadores lo confirman</text>
+    <text x="673" y="398" font-size="16" fill="#4A5A6A">TPD 25 %, Eficacia 75 %, ICC 37,5 %, y solo</text>
+    <text x="673" y="418" font-size="16" fill="#4A5A6A">33,3 % de recaudos dentro de la meta.</text>
+  </g>
+  <g id="c5" data-pptx-bounds="60 458 1160 158">
+    <rect x="60" y="462" width="1160" height="154" rx="14" fill="#0E2E4D"/>
+    <use data-icon="tabler-filled/circle-check" x="92" y="494" width="34" height="34" fill="#6FC6EA"/>
+    <text x="140" y="520" font-size="21" font-weight="bold" fill="#FFFFFF">La mejora es alcanzable con los propios datos</text>
+    <text x="92" y="562" font-size="18" fill="#AEC2D6">Los procesos ya lograron publicar en 6–10 d.h., entregar recaudos en 5 d.h. y revisar lo económico en 1 d.h.</text>
+    <text x="92" y="592" font-size="18" fill="#AEC2D6">La propuesta, en 8 ejes y 12 etapas, proyecta reducir el ciclo de contratación entre <tspan font-weight="bold" fill="#8CE0AD">69 % y 75 %</tspan>.</text>
+  </g>
+  <g id="pie" data-pptx-role="footer" data-pptx-bounds="60 678 1160 28" fill="#8392A2" font-size="13">
+    <text x="64" y="696">Wilfren Morales · Pasantía E.M. PetroUrica, S.A.</text>
+    <text x="1216" y="696" font-weight="bold" text-anchor="end">19</text>
+  </g>
+</svg>

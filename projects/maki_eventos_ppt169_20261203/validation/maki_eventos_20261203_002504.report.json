@@ -1,0 +1,267 @@
+{
+  "schema": "ppt-master.pptx-postflight-report.v1",
+  "status": "passed-with-warnings",
+  "output": {
+    "path": "/home/user/ppt-master/projects/maki_eventos_ppt169_20261203/exports/maki_eventos_20261203_002504.pptx",
+    "bytes": 132853
+  },
+  "source": {
+    "svg_slide_count": 15,
+    "layout_definition_count": 0,
+    "fingerprint": {
+      "algorithm": "sha256",
+      "digest": "e2638873aec6661453a58056594b74afed6b68f6f4eb4fed25ac7a1f1db06a55",
+      "file_count": 15,
+      "files": [
+        {
+          "file": "01_portada.svg",
+          "sha256": "7a78c0334d19841271d31e4fe7974e646ea32cb48233bb70e98995d083ad6ae0"
+        },
+        {
+          "file": "02_introduccion.svg",
+          "sha256": "42355790132df6af7f0cbe4f7d75719aeaa2b52b7a38ef257ca8b54048d226ef"
+        },
+        {
+          "file": "03_peso.svg",
+          "sha256": "1162ac81f7a4021fd4dd3615dea44565abef0455642140401ad0b7f8946a8334"
+        },
+        {
+          "file": "04_herramientas_prensa.svg",
+          "sha256": "48b89bd2e2b6aaf22cea8fe2031099a3919bd43261831a54aa890328c8c695be"
+        },
+        {
+          "file": "05_herramientas_digitales.svg",
+          "sha256": "dc373ea1e3ce09eabfb4388d2df6e216e3861a18ab48bf52b11ee70de71a705e"
+        },
+        {
+          "file": "06_criterios_medios.svg",
+          "sha256": "6f4b38d869d790ce961fbb67d699b1a5f8165009d81326c7497d0e1c87d84975"
+        },
+        {
+          "file": "07_evaluacion_consiste.svg",
+          "sha256": "3a153c4d6dfd3eb8540d3c86619211784784f70a3113e9db68d7aa99de67ff71"
+        },
+        {
+          "file": "08_importancia.svg",
+          "sha256": "7622e99d1c5ede92bb7a0170b31a881f6d0d0c4bf0e5659a1bd6b03301598f17"
+        },
+        {
+          "file": "09_metodos_datos.svg",
+          "sha256": "c764cfbca916b4d38772d689f3ada0e887b3c6d8a927129b351bac247b2c978a"
+        },
+        {
+          "file": "10_criterios_metodo.svg",
+          "sha256": "488386e8a63a76f2b8ae2349ee2949238cb9fa63c43ee81c45a10d4c0c437ea8"
+        },
+        {
+          "file": "11_cuantitativos.svg",
+          "sha256": "db69f7cf7cdd733dfe08827e0f81bf5e48597128ab9aeabb7ccb8b84e2f282dd"
+        },
+        {
+          "file": "12_cualitativos.svg",
+          "sha256": "f71dff417615806614a08776d0f75035917c45835b9b1ab4caa644e505bbac7d"
+        },
+        {
+          "file": "13_instrumento_tipo.svg",
+          "sha256": "fe05ff4358c7c957cd6290a82ac8a23ff84cd9773a05697750c6d0eb8664672d"
+        },
+        {
+          "file": "14_practicas_errores.svg",
+          "sha256": "74dbe85cf7c2957b8d4038a556f17f3409588d195425c8903a7f854914bc69f3"
+        },
+        {
+          "file": "15_cierre.svg",
+          "sha256": "6da755c3928d2bc00d438ba65a6c943f3b47d5bd6465ba88e0f97a408b708df0"
+        }
+      ]
+    },
+    "authoring_roundtrip": null
+  },
+  "package": {
+    "zip_integrity": "passed",
+    "corrupt_member": null,
+    "slides": 15,
+    "notes": 0,
+    "masters": 1,
+    "layouts": 1
+  },
+  "checks": {
+    "zip_integrity": "passed",
+    "slide_count": "passed",
+    "internal_relationships": "enforced-at-build",
+    "structured_package": "not-applicable",
+    "transitions": "enforced-at-build",
+    "animations": "enforced-at-build",
+    "project_svg_contract": "enforced-at-build",
+    "compatibility_normalization": "not-applicable",
+    "authoring_roundtrip": "not-applicable",
+    "quality_gate": "passed",
+    "quality_warnings": "warning",
+    "template_tokens": "passed",
+    "external_images": "passed",
+    "font_portability": "passed"
+  },
+  "quality": {
+    "status": "loaded",
+    "path": "/home/user/ppt-master/projects/maki_eventos_ppt169_20261203/validation/svg_quality_report.json",
+    "schema": "ppt-master.svg-quality-report.v1",
+    "stage": "final",
+    "source_match": "passed",
+    "source_fingerprint": {
+      "algorithm": "sha256",
+      "digest": "e2638873aec6661453a58056594b74afed6b68f6f4eb4fed25ac7a1f1db06a55",
+      "file_count": 15,
+      "files": [
+        {
+          "file": "01_portada.svg",
+          "sha256": "7a78c0334d19841271d31e4fe7974e646ea32cb48233bb70e98995d083ad6ae0"
+        },
+        {
+          "file": "02_introduccion.svg",
+          "sha256": "42355790132df6af7f0cbe4f7d75719aeaa2b52b7a38ef257ca8b54048d226ef"
+        },
+        {
+          "file": "03_peso.svg",
+          "sha256": "1162ac81f7a4021fd4dd3615dea44565abef0455642140401ad0b7f8946a8334"
+        },
+        {
+          "file": "04_herramientas_prensa.svg",
+          "sha256": "48b89bd2e2b6aaf22cea8fe2031099a3919bd43261831a54aa890328c8c695be"
+        },
+        {
+          "file": "05_herramientas_digitales.svg",
+          "sha256": "dc373ea1e3ce09eabfb4388d2df6e216e3861a18ab48bf52b11ee70de71a705e"
+        },
+        {
+          "file": "06_criterios_medios.svg",
+          "sha256": "6f4b38d869d790ce961fbb67d699b1a5f8165009d81326c7497d0e1c87d84975"
+        },
+        {
+          "file": "07_evaluacion_consiste.svg",
+          "sha256": "3a153c4d6dfd3eb8540d3c86619211784784f70a3113e9db68d7aa99de67ff71"
+        },
+        {
+          "file": "08_importancia.svg",
+          "sha256": "7622e99d1c5ede92bb7a0170b31a881f6d0d0c4bf0e5659a1bd6b03301598f17"
+        },
+        {
+          "file": "09_metodos_datos.svg",
+          "sha256": "c764cfbca916b4d38772d689f3ada0e887b3c6d8a927129b351bac247b2c978a"
+        },
+        {
+          "file": "10_criterios_metodo.svg",
+          "sha256": "488386e8a63a76f2b8ae2349ee2949238cb9fa63c43ee81c45a10d4c0c437ea8"
+        },
+        {
+          "file": "11_cuantitativos.svg",
+          "sha256": "db69f7cf7cdd733dfe08827e0f81bf5e48597128ab9aeabb7ccb8b84e2f282dd"
+        },
+        {
+          "file": "12_cualitativos.svg",
+          "sha256": "f71dff417615806614a08776d0f75035917c45835b9b1ab4caa644e505bbac7d"
+        },
+        {
+          "file": "13_instrumento_tipo.svg",
+          "sha256": "fe05ff4358c7c957cd6290a82ac8a23ff84cd9773a05697750c6d0eb8664672d"
+        },
+        {
+          "file": "14_practicas_errores.svg",
+          "sha256": "74dbe85cf7c2957b8d4038a556f17f3409588d195425c8903a7f854914bc69f3"
+        },
+        {
+          "file": "15_cierre.svg",
+          "sha256": "6da755c3928d2bc00d438ba65a6c943f3b47d5bd6465ba88e0f97a408b708df0"
+        }
+      ]
+    },
+    "summary": {
+      "total": 15,
+      "passed": 12,
+      "warnings": 3,
+      "errors": 0
+    },
+    "categories": {
+      "blocking": {
+        "count": 0,
+        "issues": []
+      },
+      "introduced": {
+        "count": 3,
+        "issues": [
+          {
+            "file": "09_metodos_datos.svg",
+            "message": "Detected 2 paragraph-like line run(s) split across sibling <text> elements (<g id=\"t1\"> x=192.0, y=244.0..270.0, 2 lines; <g id=\"t2\"> x=580.0, y=244.0..270.0, 2 lines). If each run is one prose paragraph, combine it into one <text>: keep its first line as direct text and use direct <tspan> children with the parent x and positive relative dy values for later lines. An all-<tspan> form may start with dy=\"0\". Keep semantically independent text frames separate."
+          },
+          {
+            "file": "10_criterios_metodo.svg",
+            "message": "Detected 3 paragraph-like line run(s) split across sibling <text> elements (<g id=\"t1\"> x=192.0, y=244.0..270.0, 2 lines; <g id=\"t2\"> x=580.0, y=244.0..270.0, 2 lines; <g id=\"t3\"> x=968.0, y=244.0..270.0, 2 lines). If each run is one prose paragraph, combine it into one <text>: keep its first line as direct text and use direct <tspan> children with the parent x and positive relative dy values for later lines. An all-<tspan> form may start with dy=\"0\". Keep semantically independent text frames separate."
+          },
+          {
+            "file": "13_instrumento_tipo.svg",
+            "message": "Detected 1 paragraph-like line run(s) split across sibling <text> elements (<g id=\"frase\"> x=104.0, y=250.0..272.0, 2 lines). If each run is one prose paragraph, combine it into one <text>: keep its first line as direct text and use direct <tspan> children with the parent x and positive relative dy values for later lines. An all-<tspan> form may start with dy=\"0\". Keep semantically independent text frames separate."
+          }
+        ]
+      },
+      "inherited": {
+        "count": 0,
+        "issues": []
+      },
+      "source-import": {
+        "count": 0,
+        "summary": {
+          "warning_count": 0,
+          "by_code": {}
+        }
+      }
+    }
+  },
+  "resources": {
+    "unresolved_template_tokens": [],
+    "fonts": {
+      "stacks": [
+        "Georgia, 'Times New Roman', serif"
+      ],
+      "generic_only_stacks": [],
+      "unsafe_exported_faces": []
+    },
+    "images": {
+      "data_uri": 0,
+      "local": 16,
+      "external": 0,
+      "external_references": []
+    }
+  },
+  "export_policy": {
+    "project_svg_contract": "strict",
+    "dangerous_normalization_count": 0
+  },
+  "deck_motion": {
+    "transition": {
+      "effect": "fade",
+      "effect_options": {},
+      "duration": 0.6,
+      "auto_advance": null,
+      "sound": null
+    },
+    "animation": {
+      "effect": "none",
+      "effect_request": null,
+      "duration": 0.4,
+      "stagger": 0.12,
+      "trigger": "after-previous"
+    },
+    "cli_overrides": {
+      "transition": false,
+      "transition_duration": false,
+      "auto_advance": false,
+      "transition_sound": false,
+      "animation": false,
+      "animation_duration": false,
+      "animation_stagger": false,
+      "animation_trigger": false
+    },
+    "narration_timings": false
+  },
+  "backup_path": "/home/user/ppt-master/projects/maki_eventos_ppt169_20261203/backup/20261203_002504/svg_output",
+  "conversion_trace_path": null
+}

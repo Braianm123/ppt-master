@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" lang="es-VE" data-pptx-page-role="content" font-family="Segoe UI, Arial, sans-serif">
+  <rect id="bg" data-pptx-role="background" x="0" y="0" width="1280" height="720" fill="#F4F6F9"/>
+  <g id="barra-avance" data-pptx-role="decoration" data-pptx-bounds="0 0 793 8">
+    <rect x="0" y="0" width="793" height="8" fill="#1595C9"/>
+  </g>
+  <g id="titulo" data-pptx-bounds="60 40 1160 92" font-weight="bold">
+    <text x="64" y="68" font-size="15" fill="#1595C9" letter-spacing="2">HALLAZGOS TRANSVERSALES</text>
+    <text x="64" y="114" font-size="38" fill="#0E2E4D">Seis patrones que se repiten</text>
+  </g>
+  <g id="h1" data-pptx-bounds="60 154 373 218">
+    <rect x="60" y="158" width="373" height="210" rx="14" fill="#FFFFFF"/>
+    <use data-icon="tabler-filled/hourglass" x="88" y="186" width="30" height="30" fill="#C8362C"/>
+    <text x="88" y="250" font-size="21" font-weight="bold" fill="#0E2E4D">La evaluación frena</text>
+    <text x="88" y="286" font-size="17" fill="#4A5A6A">En transporte tomó 80 y 88 d.h.;<tspan x="88" dy="24">la verificación SIEV estuvo</tspan><tspan x="88" dy="24">abierta entre 77 y 82 d.h.</tspan></text>
+  </g>
+  <g id="h2" data-pptx-bounds="453 154 373 218">
+    <rect x="453" y="158" width="373" height="210" rx="14" fill="#FFFFFF"/>
+    <use data-icon="tabler-filled/clock" x="481" y="186" width="30" height="30" fill="#2E8B57"/>
+    <text x="481" y="250" font-size="21" font-weight="bold" fill="#0E2E4D">Lo corto es posible</text>
+    <text x="481" y="286" font-size="17" fill="#4A5A6A">Publicar tomó entre 6 y 69 d.h.<tspan x="481" dy="24">Dos procesos lo hicieron en</tspan><tspan x="481" dy="24">6 y 10 d.h.: la meta es real.</tspan></text>
+  </g>
+  <g id="h3" data-pptx-bounds="846 154 374 218">
+    <rect x="846" y="158" width="374" height="210" rx="14" fill="#FFFFFF"/>
+    <use data-icon="tabler-filled/settings" x="874" y="186" width="30" height="30" fill="#D08A1E"/>
+    <text x="874" y="250" font-size="21" font-weight="bold" fill="#0E2E4D">Dependencias externas</text>
+    <text x="874" y="286" font-size="17" fill="#4A5A6A">Junta Directiva, SIEV (DSI),<tspan x="874" dy="24">análisis técnico y Presupuesto</tspan><tspan x="874" dy="24">Base no los controla la Gerencia.</tspan></text>
+  </g>
+  <g id="h4" data-pptx-bounds="60 384 373 218">
+    <rect x="60" y="388" width="373" height="210" rx="14" fill="#FFFFFF"/>
+    <use data-icon="tabler-filled/file-text" x="88" y="416" width="30" height="30" fill="#D08A1E"/>
+    <text x="88" y="480" font-size="21" font-weight="bold" fill="#0E2E4D">Recaudos sin plazo</text>
+    <text x="88" y="516" font-size="17" fill="#4A5A6A">Con listado tardaron 5 d.h.;<tspan x="88" dy="24">sin él, 17 y 19 d.h. en los</tspan><tspan x="88" dy="24">procesos de transporte.</tspan></text>
+  </g>
+  <g id="h5" data-pptx-bounds="453 384 373 218">
+    <rect x="453" y="388" width="373" height="210" rx="14" fill="#FFFFFF"/>
+    <use data-icon="tabler-filled/alert-triangle" x="481" y="416" width="30" height="30" fill="#C8362C"/>
+    <text x="481" y="480" font-size="21" font-weight="bold" fill="#0E2E4D">Reprocesos y baja oferta</text>
+    <text x="481" y="516" font-size="17" fill="#4A5A6A">9 ciclos de corrección en total;<tspan x="481" dy="24">se recibieron 0, 1, 1 y 2 ofertas:</tspan><tspan x="481" dy="24">hay que conocer el mercado.</tspan></text>
+  </g>
+  <g id="h6" data-pptx-bounds="846 384 374 218">
+    <rect x="846" y="388" width="374" height="210" rx="14" fill="#0E2E4D"/>
+    <use data-icon="tabler-filled/circle-check" x="874" y="416" width="30" height="30" fill="#6FC6EA"/>
+    <text x="874" y="480" font-size="21" font-weight="bold" fill="#FFFFFF">Hay prácticas que sirven</text>
+    <text x="874" y="516" font-size="17" fill="#AEC2D6">Revisión económica en 1 d.h.,<tspan x="874" dy="24">recaudos en 5 d.h. y firma en</tspan><tspan x="874" dy="24">4 d.h.: replicar lo que funcionó.</tspan></text>
+  </g>
+  <g id="pie" data-pptx-role="footer" data-pptx-bounds="60 678 1160 28" fill="#8392A2" font-size="13">
+    <text x="64" y="696">Wilfren Morales · Pasantía E.M. PetroUrica, S.A.</text>
+    <text x="1216" y="696" font-weight="bold" text-anchor="end">13</text>
+  </g>
+</svg>

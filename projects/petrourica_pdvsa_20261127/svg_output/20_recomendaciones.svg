@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1056 816" lang="es-VE" data-pptx-page-role="content" font-family="Arial, sans-serif">
+  <image id="bg" data-pptx-role="background" href="../images/bg_content.jpg" x="0" y="0" width="1056" height="816" preserveAspectRatio="none"/>
+  <g id="barra-avance" data-pptx-role="decoration" data-pptx-bounds="0 0 1004 7">
+    <rect x="0" y="0" width="1004" height="7" fill="#B71C2C"/>
+  </g>
+  <g id="encabezado" data-pptx-bounds="48 40 960 90">
+    <text x="48" y="66" font-size="13" font-weight="bold" fill="#B71C2C" letter-spacing="1">RECOMENDACIONES</text>
+    <text x="48" y="104" font-size="30" font-weight="bold" fill="#1B2A5E">Qué hacer, y quién</text>
+    <text x="1008" y="66" font-size="13" font-weight="bold" fill="#8FA0D0" text-anchor="end">20</text>
+    <rect x="48" y="118" width="960" height="2" fill="#1B2A5E" fill-opacity="0.12"/>
+  </g>
+  <g id="r1" data-pptx-bounds="48 150 306 468">
+    <rect x="48" y="154" width="306" height="462" rx="10" fill="#1B2A5E"/>
+    <rect x="48" y="154" width="306" height="7" fill="#B71C2C"/>
+    <use data-icon="tabler-filled/briefcase" x="74" y="182" width="30" height="30" fill="#8FA0D0"/>
+    <text x="74" y="246" font-size="19" font-weight="bold" fill="#FFFFFF">A la Gerencia</text>
+    <text x="74" y="270" font-size="19" font-weight="bold" fill="#FFFFFF">de Contratación</text>
+    <g font-size="14" fill="#C9D2E8">
+      <text x="74" y="316">Implementar el procedimiento,</text>
+      <text x="74" y="337">empezando por controles de bajo costo.</text>
+      <text x="74" y="376">Calcular los 7 indicadores al cierre</text>
+      <text x="74" y="397">de cada proceso y consolidarlos.</text>
+      <text x="74" y="436">Seguimiento semanal de la evaluación,</text>
+      <text x="74" y="457">con plazos para la SIEV (DSI).</text>
+      <text x="74" y="496">Enviar recaudos y pólizas con la</text>
+      <text x="74" y="517">notificación; sondeo de mercado en RNC.</text>
+      <text x="74" y="556">Formalizar el manual del proceso</text>
+      <text x="74" y="577">optimizado con metas e indicadores.</text>
+    </g>
+  </g>
+  <g id="r2" data-pptx-bounds="375 150 306 468">
+    <rect x="375" y="154" width="306" height="462" rx="10" fill="#FFFFFF"/>
+    <rect x="375" y="154" width="306" height="7" fill="#1B2A5E"/>
+    <use data-icon="tabler-filled/droplet" x="401" y="182" width="30" height="30" fill="#B71C2C"/>
+    <text x="401" y="246" font-size="19" font-weight="bold" fill="#1B2A5E">A la Empresa</text>
+    <text x="401" y="270" font-size="19" font-weight="bold" fill="#1B2A5E">PetroUrica</text>
+    <g font-size="14" fill="#444B60">
+      <text x="401" y="320">Evaluar la ocupación de las</text>
+      <text x="401" y="341">posiciones vacantes de la Gerencia:</text>
+      <text x="401" y="362">solo 4 de 10 están cubiertas.</text>
+      <text x="401" y="422">Acordar plazos de respuesta con</text>
+      <text x="401" y="443">Ingeniería de Costos, Servicios</text>
+      <text x="401" y="464">Generales, la Gerencia de DSI y</text>
+      <text x="401" y="485">Asuntos Legales para sus</text>
+      <text x="401" y="506">actividades dentro del proceso.</text>
+    </g>
+  </g>
+  <g id="r3" data-pptx-bounds="702 150 306 468">
+    <rect x="702" y="154" width="306" height="462" rx="10" fill="#FFFFFF"/>
+    <rect x="702" y="154" width="306" height="7" fill="#1B2A5E"/>
+    <use data-icon="tabler-filled/writing" x="728" y="182" width="30" height="30" fill="#B71C2C"/>
+    <text x="728" y="246" font-size="19" font-weight="bold" fill="#1B2A5E">A pasantes y</text>
+    <text x="728" y="270" font-size="19" font-weight="bold" fill="#1B2A5E">a la Universidad</text>
+    <g font-size="14" fill="#444B60">
+      <text x="728" y="320">Ampliar el análisis a otros servicios,</text>
+      <text x="728" y="341">modalidades y un mayor número de</text>
+      <text x="728" y="362">procesos, para comprobar los patrones.</text>
+      <text x="728" y="422">Validar con las unidades las causas</text>
+      <text x="728" y="443">de las demoras y medir el efecto de</text>
+      <text x="728" y="464">la propuesta una vez implementada,</text>
+      <text x="728" y="485">comparando los indicadores contra</text>
+      <text x="728" y="506">la línea base de este informe.</text>
+    </g>
+  </g>
+</svg>

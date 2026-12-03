@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" lang="es-VE" data-pptx-page-role="content" font-family="Segoe UI, Arial, sans-serif">
+  <rect id="bg" data-pptx-role="background" x="0" y="0" width="1280" height="720" fill="#F4F6F9"/>
+  <g id="barra-avance" data-pptx-role="decoration" data-pptx-bounds="0 0 1036 8">
+    <rect x="0" y="0" width="1036" height="8" fill="#1595C9"/>
+  </g>
+  <g id="titulo" data-pptx-bounds="60 40 1160 92" font-weight="bold">
+    <text x="64" y="68" font-size="15" fill="#1595C9" letter-spacing="2">PROCEDIMIENTO OPTIMIZADO · CONCURSO ABIERTO</text>
+    <text x="64" y="114" font-size="38" fill="#0E2E4D">Doce etapas con un control en cada una</text>
+  </g>
+  <g id="colA" data-pptx-bounds="60 150 575 456">
+    <rect x="60" y="154" width="575" height="450" rx="14" fill="#FFFFFF"/>
+    <g id="pasos-a" font-size="17">
+      <g><text x="90" y="196" font-weight="bold" fill="#1595C9">01</text><text x="134" y="196" font-weight="bold" fill="#0E2E4D">SOLPED y Presupuesto Base</text><text x="134" y="218" font-size="14" fill="#6B7A89">MPB junto con la SOLPED (máx. 2 d.h.)</text></g>
+      <g><text x="90" y="266" font-weight="bold" fill="#1595C9">02</text><text x="134" y="266" font-weight="bold" fill="#0E2E4D">Revisión del expediente</text><text x="134" y="288" font-size="14" fill="#6B7A89">Lista de verificación antes de someter</text></g>
+      <g><text x="90" y="336" font-weight="bold" fill="#1595C9">03</text><text x="134" y="336" font-weight="bold" fill="#0E2E4D">Recomendación de inicio</text><text x="134" y="358" font-size="14" fill="#6B7A89">Sesión de la Comisión agendada</text></g>
+      <g><text x="90" y="406" font-weight="bold" fill="#1595C9">04</text><text x="134" y="406" font-weight="bold" fill="#0E2E4D">Aviso de prensa y pliegos</text><text x="134" y="428" font-size="14" fill="#6B7A89">Pliego validado antes de la Junta</text></g>
+      <g><text x="90" y="476" font-weight="bold" fill="#1595C9">05</text><text x="134" y="476" font-weight="bold" fill="#0E2E4D">Reunión aclaratoria</text><text x="134" y="498" font-size="14" fill="#6B7A89">Fechas fijadas en el aviso</text></g>
+      <g><text x="90" y="546" font-weight="bold" fill="#1595C9">06</text><text x="134" y="546" font-weight="bold" fill="#0E2E4D">Manifiesto y apertura</text><text x="134" y="568" font-size="14" fill="#6B7A89">Solicitud inmediata de la SIEV</text></g>
+    </g>
+    <g font-size="15" font-weight="bold" fill="#1D6FA3" text-anchor="end">
+      <text x="606" y="196">— d.h.</text><text x="606" y="266">— d.h.</text><text x="606" y="336">2 d.h.</text><text x="606" y="406">2 d.h.</text><text x="606" y="476">3 d.h.</text><text x="606" y="546">1 d.h.</text>
+    </g>
+  </g>
+  <g id="colB" data-pptx-bounds="645 150 575 456">
+    <rect x="645" y="154" width="575" height="450" rx="14" fill="#FFFFFF"/>
+    <g id="pasos-b" font-size="17">
+      <g><text x="675" y="196" font-weight="bold" fill="#1595C9">07</text><text x="719" y="196" font-weight="bold" fill="#0E2E4D">Calificación técnica y económica</text><text x="719" y="218" font-size="14" fill="#6B7A89">Entregables parciales y plazo acordado</text></g>
+      <g><text x="675" y="266" font-weight="bold" fill="#1595C9">08</text><text x="719" y="266" font-weight="bold" fill="#0E2E4D">Evaluación y calificación</text><text x="719" y="288" font-size="14" fill="#6B7A89">Seguimiento semanal y escalamiento</text></g>
+      <g><text x="675" y="336" font-weight="bold" fill="#1595C9">09</text><text x="719" y="336" font-weight="bold" fill="#0E2E4D">Recomendación de adjudicación</text><text x="719" y="358" font-size="14" fill="#6B7A89">Sesión reservada al cerrar la evaluación</text></g>
+      <g><text x="675" y="406" font-weight="bold" fill="#1595C9">10</text><text x="719" y="406" font-weight="bold" fill="#0E2E4D">Adjudicación</text><text x="719" y="428" font-size="14" fill="#6B7A89">Decisión de Gerencia ya preparada</text></g>
+      <g><text x="675" y="476" font-weight="bold" fill="#D08A1E">11</text><text x="719" y="476" font-weight="bold" fill="#0E2E4D">Recaudos del contratista</text><text x="719" y="498" font-size="14" fill="#6B7A89">Listado y pólizas con la notificación</text></g>
+      <g><text x="675" y="546" font-weight="bold" fill="#1595C9">12</text><text x="719" y="546" font-weight="bold" fill="#0E2E4D">Revisión legal y firma</text><text x="719" y="568" font-size="14" fill="#6B7A89">Firma programada al recibir el visado</text></g>
+    </g>
+    <g font-size="15" font-weight="bold" text-anchor="end">
+      <text x="1192" y="196" fill="#1D6FA3">2 d.h.</text><text x="1192" y="266" fill="#1D6FA3">8 d.h.</text><text x="1192" y="336" fill="#1D6FA3">2 d.h.</text><text x="1192" y="406" fill="#1D6FA3">2 d.h.</text><text x="1192" y="476" fill="#D08A1E">meta 5</text><text x="1192" y="546" fill="#1D6FA3">8 d.h.</text>
+    </g>
+  </g>
+  <g id="pie" data-pptx-role="footer" data-pptx-bounds="60 678 1160 28" fill="#8392A2" font-size="13">
+    <text x="64" y="696">Wilfren Morales · Pasantía E.M. PetroUrica, S.A.</text>
+    <text x="1216" y="696" font-weight="bold" text-anchor="end">17</text>
+  </g>
+</svg>
