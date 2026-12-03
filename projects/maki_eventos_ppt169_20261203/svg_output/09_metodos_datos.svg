@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" lang="es-VE" data-pptx-page-role="content" font-family="Georgia, 'Times New Roman', serif">
+  <defs>
+    <filter id="softShadow" x="-15%" y="-20%" width="130%" height="150%">
+      <feDropShadow dx="0" dy="5" stdDeviation="7" flood-color="#2E3566" flood-opacity="0.12"/>
+    </filter>
+  </defs>
+  <image id="bg" data-pptx-role="background" href="../images/bg_content.jpg" x="0" y="0" width="1280" height="720" preserveAspectRatio="none"/>
+  <g id="encabezado" data-pptx-bounds="72 56 1136 90">
+    <text x="72" y="82" font-size="15" font-weight="bold" fill="#6A7FC8" letter-spacing="2">RECOLECCIÓN DE DATOS</text>
+    <text x="72" y="122" font-size="34" font-weight="bold" fill="#2E3566">Métodos para reunir la información</text>
+    <rect x="72" y="136" width="1136" height="2" fill="#6A7FC8" fill-opacity="0.35"/>
+  </g>
+  <g id="t1" data-pptx-bounds="72 170 360 390">
+    <rect x="72" y="174" width="360" height="382" rx="14" fill="#FFFFFF" filter="url(#softShadow)"/>
+    <rect x="72" y="174" width="360" height="8" rx="4" fill="#8E9FD6"/>
+    <circle cx="132" cy="248" r="34" fill="#E6EAF8"/><use data-icon="tabler-filled/clipboard-list" x="110" y="226" width="44" height="44" fill="#6A7FC8"/>
+    <text x="192" y="244" font-size="22" font-weight="bold" fill="#2E3566">Encuestas y</text>
+    <text x="192" y="270" font-size="22" font-weight="bold" fill="#2E3566">cuestionarios</text>
+    <text x="104" y="334" font-size="16" fill="#3A3F55">Preguntas estructuradas,<tspan x="104" dy="25">físicas o digitales (QR y</tspan><tspan x="104" dy="25">correo), a asistentes,</tspan><tspan x="104" dy="25">ponentes y</tspan><tspan x="104" dy="25">patrocinadores.</tspan></text>
+  </g>
+  <g id="t2" data-pptx-bounds="460 170 360 390">
+    <rect x="460" y="174" width="360" height="382" rx="14" fill="#FFFFFF" filter="url(#softShadow)"/>
+    <rect x="460" y="174" width="360" height="8" rx="4" fill="#6A7FC8"/>
+    <circle cx="520" cy="248" r="34" fill="#E6EAF8"/><use data-icon="tabler-filled/eye" x="498" y="226" width="44" height="44" fill="#6A7FC8"/>
+    <text x="580" y="244" font-size="22" font-weight="bold" fill="#2E3566">Observación</text>
+    <text x="580" y="270" font-size="22" font-weight="bold" fill="#2E3566">directa</text>
+    <text x="492" y="334" font-size="16" fill="#3A3F55">Registro sistemático del<tspan x="492" dy="25">comportamiento, los flujos</tspan><tspan x="492" dy="25">de circulación, los tiempos</tspan><tspan x="492" dy="25">de espera y el cumplimiento</tspan><tspan x="492" dy="25">de horarios.</tspan></text>
+  </g>
+  <g id="t3" data-pptx-bounds="848 170 360 390">
+    <rect x="848" y="174" width="360" height="382" rx="14" fill="#FFFFFF" filter="url(#softShadow)"/>
+    <rect x="848" y="174" width="360" height="8" rx="4" fill="#8A6E78"/>
+    <circle cx="908" cy="248" r="34" fill="#EFE7EA"/><use data-icon="tabler-filled/message" x="886" y="226" width="44" height="44" fill="#8A6E78"/>
+    <text x="968" y="244" font-size="22" font-weight="bold" fill="#2E3566">Grupos focales</text>
+    <text x="968" y="270" font-size="15" fill="#8A6E78">Focus groups</text>
+    <text x="880" y="334" font-size="16" fill="#3A3F55">Reuniones moderadas con<tspan x="880" dy="25">un grupo reducido (6 a 12</tspan><tspan x="880" dy="25">personas) para explorar</tspan><tspan x="880" dy="25">percepciones, emociones</tspan><tspan x="880" dy="25">y sugerencias.</tspan></text>
+  </g>
+</svg>

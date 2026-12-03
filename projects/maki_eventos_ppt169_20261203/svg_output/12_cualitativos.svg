@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" lang="es-VE" data-pptx-page-role="content" font-family="Georgia, 'Times New Roman', serif">
+  <defs>
+    <filter id="softShadow" x="-15%" y="-20%" width="130%" height="150%">
+      <feDropShadow dx="0" dy="5" stdDeviation="7" flood-color="#2E3566" flood-opacity="0.12"/>
+    </filter>
+  </defs>
+  <image id="bg" data-pptx-role="background" href="../images/bg_content.jpg" x="0" y="0" width="1280" height="720" preserveAspectRatio="none"/>
+  <g id="encabezado" data-pptx-bounds="72 56 1136 90">
+    <text x="72" y="82" font-size="15" font-weight="bold" fill="#6A7FC8" letter-spacing="2">INSTRUMENTOS · 2 DE 2</text>
+    <text x="72" y="122" font-size="34" font-weight="bold" fill="#2E3566">Evaluación cualitativa</text>
+    <rect x="72" y="136" width="1136" height="2" fill="#6A7FC8" fill-opacity="0.35"/>
+  </g>
+  <g id="lista" data-pptx-bounds="72 162 1136 408">
+    <rect x="72" y="166" width="1136" height="400" rx="14" fill="#FFFFFF" filter="url(#softShadow)"/>
+    <g id="c1"><circle cx="128" cy="216" r="24" fill="#8E9FD6"/><text x="128" y="224" font-size="20" font-weight="bold" fill="#FFFFFF" text-anchor="middle">1</text><text x="176" y="210" font-size="21" font-weight="bold" fill="#2E3566">Preguntas abiertas</text><text x="176" y="236" font-size="16" fill="#3A3F55">Comentarios espontáneos, sugerencias de mejora y aspectos memorables.</text></g>
+    <rect x="104" y="256" width="1072" height="1" fill="#2E3566" fill-opacity="0.1"/>
+    <g id="c2"><circle cx="128" cy="296" r="24" fill="#8E9FD6"/><text x="128" y="304" font-size="20" font-weight="bold" fill="#FFFFFF" text-anchor="middle">2</text><text x="176" y="290" font-size="21" font-weight="bold" fill="#2E3566">Grupos focales y entrevistas</text><text x="176" y="316" font-size="16" fill="#3A3F55">Explorar a fondo la experiencia de asistentes clave, ponentes y patrocinadores.</text></g>
+    <rect x="104" y="336" width="1072" height="1" fill="#2E3566" fill-opacity="0.1"/>
+    <g id="c3"><circle cx="128" cy="376" r="24" fill="#8E9FD6"/><text x="128" y="384" font-size="20" font-weight="bold" fill="#FFFFFF" text-anchor="middle">3</text><text x="176" y="370" font-size="21" font-weight="bold" fill="#2E3566">Observación y listas de chequeo</text><text x="176" y="396" font-size="16" fill="#3A3F55">Ambiente, fluidez de la circulación, atención del público y desempeño del staff.</text></g>
+    <rect x="104" y="416" width="1072" height="1" fill="#2E3566" fill-opacity="0.1"/>
+    <g id="c4"><circle cx="128" cy="456" r="24" fill="#8E9FD6"/><text x="128" y="464" font-size="20" font-weight="bold" fill="#FFFFFF" text-anchor="middle">4</text><text x="176" y="450" font-size="21" font-weight="bold" fill="#2E3566">Análisis de comentarios y sentimiento</text><text x="176" y="476" font-size="16" fill="#3A3F55">Temas recurrentes, percepción de marca y reacciones emocionales en redes.</text></g>
+    <rect x="104" y="496" width="1072" height="1" fill="#2E3566" fill-opacity="0.1"/>
+    <g id="c5"><circle cx="128" cy="536" r="24" fill="#2E3566"/><text x="128" y="544" font-size="20" font-weight="bold" fill="#FFFFFF" text-anchor="middle">5</text><text x="176" y="530" font-size="21" font-weight="bold" fill="#2E3566">Reuniones de lecciones aprendidas</text><text x="176" y="552" font-size="16" fill="#3A3F55">Diagnósticos operativos y soluciones prácticas desde la organización.</text></g>
+  </g>
+</svg>

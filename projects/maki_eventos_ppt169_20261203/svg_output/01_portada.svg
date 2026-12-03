@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" lang="es-VE" data-pptx-page-role="cover" font-family="Georgia, 'Times New Roman', serif">
+  <image id="bg" data-pptx-role="background" href="../images/bg_cover.jpg" x="0" y="0" width="1280" height="720" preserveAspectRatio="none" />
+  <g id="institucion" data-pptx-bounds="72 44 1136 190">
+    <image href="../images/logo_udo.jpg" x="596" y="44" width="88" height="88" preserveAspectRatio="xMidYMid meet" />
+    <g font-size="16" fill="#2E3566" text-anchor="middle">
+      <text x="640" y="158" font-weight="bold">UNIVERSIDAD DE ORIENTE</text>
+      <text x="640" y="180">NÚCLEO BOLÍVAR · UNIDAD EXPERIMENTAL PUERTO ORDAZ</text>
+      <text x="640" y="202">CÁTEDRA: GESTIÓN DE EVENTOS</text>
+    </g>
+  </g>
+  <g id="titulo" data-pptx-bounds="120 262 1040 180">
+    <text x="640" y="320" font-size="46" font-weight="bold" fill="#2E3566" text-anchor="middle">PROMOCIÓN, DIFUSIÓN Y</text>
+    <text x="640" y="382" font-size="46" font-weight="bold" fill="#2E3566" text-anchor="middle">EVALUACIÓN DE EVENTOS</text>
+    <rect x="540" y="408" width="200" height="3" fill="#6A7FC8" />
+  </g>
+  <g id="autoria" data-pptx-bounds="150 470 980 150" text-anchor="middle">
+    <text x="300" y="502" font-size="15" font-weight="bold" fill="#6A7FC8" letter-spacing="1">PROFESORA</text>
+    <text x="300" y="534" font-size="19" fill="#2E3566">Adriana Hernay</text>
+    <text x="920" y="502" font-size="15" font-weight="bold" fill="#6A7FC8" letter-spacing="1">BACHILLERES</text>
+    <g font-size="18" fill="#2E3566">
+      <text x="920" y="532">Anielys Nieves · Maikedenie Ramírez</text>
+      <text x="920" y="558">Ángela Yépez · Stefany Hernández</text>
+    </g>
+  </g>
+  <g id="fecha" data-pptx-bounds="440 626 400 40">
+    <text x="640" y="652" font-size="16" fill="#5A6088" text-anchor="middle">Ciudad Guayana · Diciembre de 2026</text>
+  </g>
+</svg>

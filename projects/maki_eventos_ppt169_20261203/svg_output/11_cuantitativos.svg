@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" lang="es-VE" data-pptx-page-role="content" font-family="Georgia, 'Times New Roman', serif">
+  <defs>
+    <filter id="softShadow" x="-15%" y="-20%" width="130%" height="150%">
+      <feDropShadow dx="0" dy="5" stdDeviation="7" flood-color="#2E3566" flood-opacity="0.12"/>
+    </filter>
+  </defs>
+  <image id="bg" data-pptx-role="background" href="../images/bg_content.jpg" x="0" y="0" width="1280" height="720" preserveAspectRatio="none"/>
+  <g id="encabezado" data-pptx-bounds="72 56 1136 90">
+    <text x="72" y="82" font-size="15" font-weight="bold" fill="#6A7FC8" letter-spacing="2">INSTRUMENTOS · 1 DE 2</text>
+    <text x="72" y="122" font-size="34" font-weight="bold" fill="#2E3566">Evaluación cuantitativa</text>
+    <rect x="72" y="136" width="1136" height="2" fill="#6A7FC8" fill-opacity="0.35"/>
+  </g>
+  <g id="nota" data-pptx-bounds="72 148 1136 32">
+    <text x="72" y="172" font-size="16" font-style="italic" fill="#5A6088">Miden, cuentan y calculan datos numéricos: asistencia, rendimiento y retorno.</text>
+  </g>
+  <g id="q1" data-pptx-bounds="72 184 268 386">
+    <rect x="72" y="188" width="268" height="380" rx="14" fill="#FFFFFF" filter="url(#softShadow)"/>
+    <rect x="72" y="188" width="268" height="8" rx="4" fill="#8E9FD6"/>
+    <circle cx="206" cy="254" r="32" fill="#E6EAF8"/><use data-icon="tabler-filled/clipboard-check" x="186" y="234" width="40" height="40" fill="#6A7FC8"/>
+    <text x="206" y="316" font-size="19" font-weight="bold" fill="#2E3566" text-anchor="middle">Encuestas</text>
+    <text x="206" y="340" font-size="19" font-weight="bold" fill="#2E3566" text-anchor="middle">estructuradas</text>
+    <text x="100" y="384" font-size="15" fill="#3A3F55">Escalas Likert, opción<tspan x="100" dy="23">múltiple y NPS para</tspan><tspan x="100" dy="23">medir satisfacción y</tspan><tspan x="100" dy="23">recomendación.</tspan></text>
+  </g>
+  <g id="q2" data-pptx-bounds="356 184 268 386">
+    <rect x="356" y="188" width="268" height="380" rx="14" fill="#FFFFFF" filter="url(#softShadow)"/>
+    <rect x="356" y="188" width="268" height="8" rx="4" fill="#6A7FC8"/>
+    <circle cx="490" cy="254" r="32" fill="#E6EAF8"/><use data-icon="tabler-filled/ticket" x="470" y="234" width="40" height="40" fill="#6A7FC8"/>
+    <text x="490" y="316" font-size="19" font-weight="bold" fill="#2E3566" text-anchor="middle">Registros de</text>
+    <text x="490" y="340" font-size="19" font-weight="bold" fill="#2E3566" text-anchor="middle">asistencia</text>
+    <text x="384" y="384" font-size="15" fill="#3A3F55">Tickets y QR: asistentes<tspan x="384" dy="23">totales, tasa vs. inscritos,</tspan><tspan x="384" dy="23">horas pico y flujo</tspan><tspan x="384" dy="23">por áreas.</tspan></text>
+  </g>
+  <g id="q3" data-pptx-bounds="640 184 268 386">
+    <rect x="640" y="188" width="268" height="380" rx="14" fill="#FFFFFF" filter="url(#softShadow)"/>
+    <rect x="640" y="188" width="268" height="8" rx="4" fill="#8A6E78"/>
+    <circle cx="774" cy="254" r="32" fill="#EFE7EA"/><use data-icon="tabler-filled/chart-pie" x="754" y="234" width="40" height="40" fill="#8A6E78"/>
+    <text x="774" y="316" font-size="19" font-weight="bold" fill="#2E3566" text-anchor="middle">Indicadores</text>
+    <text x="774" y="340" font-size="19" font-weight="bold" fill="#2E3566" text-anchor="middle">financieros</text>
+    <text x="668" y="384" font-size="15" fill="#3A3F55">ROI, presupuesto vs.<tspan x="668" dy="23">real: ingresos, costo por</tspan><tspan x="668" dy="23">asistente, ventas y</tspan><tspan x="668" dy="23">rentabilidad.</tspan></text>
+  </g>
+  <g id="q4" data-pptx-bounds="924 184 284 386">
+    <rect x="924" y="188" width="284" height="380" rx="14" fill="#FFFFFF" filter="url(#softShadow)"/>
+    <rect x="924" y="188" width="284" height="8" rx="4" fill="#2E3566"/>
+    <circle cx="1066" cy="254" r="32" fill="#E6EAF8"/><use data-icon="tabler-filled/device-tv" x="1046" y="234" width="40" height="40" fill="#2E3566"/>
+    <text x="1066" y="316" font-size="19" font-weight="bold" fill="#2E3566" text-anchor="middle">Métricas</text>
+    <text x="1066" y="340" font-size="19" font-weight="bold" fill="#2E3566" text-anchor="middle">digitales</text>
+    <text x="952" y="384" font-size="15" fill="#3A3F55">Registros en línea,<tspan x="952" dy="23">descargas de app,</tspan><tspan x="952" dy="23">interacciones en vivo</tspan><tspan x="952" dy="23">y alcance en redes.</tspan></text>
+  </g>
+</svg>
